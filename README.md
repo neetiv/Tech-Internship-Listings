@@ -30,186 +30,123 @@ one list.
 <!-- JOBS_TABLE_START -->
 | Company | Role | Location | Posted |
 |---|---|---|---|
-| Unisys | [Software Engineer Intern](https://zapply.jobs/l/d/workday-unisys-external-REQ575422?s=gh-internships-2027) | Eagan, MN, United States of America | 2026-12-16 |
-| Motorola Solutions | [Communications Systems Engineering Intern (2027 Internship) - In Office](https://zapply.jobs/l/d/workday-motorolasolutions-careers-R70065?s=gh-internships-2027) | Allen, TX | 2026-12-16 |
-| Motorola Solutions | [Software Development Intern - Summer 2027 Internship](https://zapply.jobs/l/d/workday-motorolasolutions-careers-R70446?s=gh-internships-2027) | Utah Remote Work | 2026-12-16 |
-| The Toro Company | [Test Engineering Intern - Ditch Witch](https://zapply.jobs/l/d/workday-ttc-toro-external-careers-JR17320?s=gh-internships-2027) | Perry, OK | 2026-12-16 |
-| Plains GP Holdings | [Intern, Cybersecurity and Risk](https://zapply.jobs/l/d/workday-plains-plains-R0015348?s=gh-internships-2027) | Houston, TX | 2026-12-16 |
-| KLA | [AI/ML Software Engineer - Intern](https://zapply.jobs/l/d/workday-kla-search-2641701?s=gh-internships-2027) | Ann Arbor, MI | 2026-12-16 |
+| TikTok | [Software Engineer Intern, Video-on-Demand Algorithm](https://go.vansh.nyc/22F?s=y) | San Jose, CA | 2026-12-16 |
+| Synopsys | [AI Engineering Intern](https://go.vansh.nyc/22B?s=y) | Mississauga, Canada | 2026-12-16 |
+| Arthrex | [3D Application Developer Intern](https://go.vansh.nyc/22D?s=y) | Naples, FL | 2026-12-16 |
+| Rivian | [Software Engineering Intern - AI Platform - Autonomy - Summer 2027](https://us-careers-rivian.icims.com/jobs/37339/job) | Palo Alto, CA | 2026-12-16 |
+| KLA | [Software Engineering Intern](https://zapply.jobs/l/d/workday-kla-search-2641821?s=gh-internships-2027) | Ann Arbor, MI | 2026-12-16 |
+| State Street | [Software Engineering Intern - Full-time Internship (Jan - June 2027)](https://zapply.jobs/l/d/workday-statestreet-global-R-801241?s=gh-internships-2027) | Quincy, Massachusetts | 2026-12-16 |
+| Lockheed Martin | [Software Engineer Intern - Summer 2027](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477783255?s=gh-internships-2027) | Huntsville, AL | 2026-12-16 |
+| Lockheed Martin | [Software Engineer Intern - Summer 2027](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477783263?s=gh-internships-2027) | Huntsville, AL | 2026-12-16 |
 | Booz Allen Hamilton | [University - 2027 Summer Games Software Developer Intern - Albuquerque, NM](https://zapply.jobs/l/d/workday-bah-bah-jobs-R0252335?s=gh-internships-2027) | Albuquerque, NM | 2026-12-16 |
 | Booz Allen Hamilton | [University - 2027 Summer Games Software Developer Intern - Honolulu, HI](https://zapply.jobs/l/d/workday-bah-bah-jobs-R0248393?s=gh-internships-2027) | Honolulu, HI | 2026-12-16 |
-| CACI | [Application Developer Intern - Summer 2027](https://zapply.jobs/l/d/workday-caci-external-336149?s=gh-internships-2027) | King George, VA, US | 2026-12-16 |
-| CACI | [Software Development/Engineer Intern - Summer 2027](https://zapply.jobs/l/d/workday-caci-external-334752?s=gh-internships-2027) | Remote | 2026-12-16 |
 | Intuitive | [Manufacturing Software Engineering Intern](https://zapply.jobs/l/d/sr-Intuitive-744000167342199?s=gh-internships-2027) | Sunnyvale, CA | 2026-12-16 |
 | CoBot | [SWE Intern, Agentic Robotics - Rising Senior Undergraduate](https://zapply.jobs/l/d/ashby-cobot-413b33ca-8093-484e-9fc7-a434ed1e2686?s=gh-internships-2027) | Santa Clara | 2026-12-16 |
 | CoBot | [SWE Intern, Autonomy - Rising Senior](https://zapply.jobs/l/d/ashby-cobot-bd756ea5-7cd6-4c43-b9ea-2fc3bce3cca0?s=gh-internships-2027) | Santa Clara | 2026-12-16 |
 | CoBot | [SWE Intern, Autonomy](https://zapply.jobs/l/d/ashby-cobot-bd9e3402-4d7f-48ad-8ce8-febb81364b56?s=gh-internships-2027) | Santa Clara | 2026-12-16 |
-| Northrop Grumman | [2027 Cyber Systems Engineer Intern - Roy UT](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10249471?s=gh-internships-2027) | United States-Utah-Roy | 2026-12-16 |
-| LLNL | [National Security Engineering Division (NSED) Graduate Intern - Summer 2027](https://zapply.jobs/l/d/sr-llnl-3743990017471956?s=gh-internships-2027) | Livermore, CA | 2026-12-16 |
-| LLNL | [National Security Engineering Division (NSED) Undergraduate Intern - Summer 2027](https://zapply.jobs/l/d/sr-llnl-3743990017471946?s=gh-internships-2027) | Livermore, CA | 2026-12-16 |
-| Moog | [Intern, IT Computer Science - Data Analytics](https://zapply.jobs/l/d/workday-moog-moog-external-career-site-R-26-21766?s=gh-internships-2027) | Buffalo, NY | 2026-12-16 |
-| Radiance Technologies | [2027 Modeling, Analytics, & Simulation Sciences (MASS) Engineer Intern](https://zapply.jobs/l/d/workday-radiancetech-radiance-external-HR102441?s=gh-internships-2027) | Beavercreek, OH | 2026-12-16 |
-| Radiance Technologies | [2027 Modeling, Analytics, & Simulation Sciences (MASS) Engineer Intern](https://zapply.jobs/l/d/workday-radiancetech-radiance-external-HR102438?s=gh-internships-2027) | Beavercreek, OH | 2026-12-16 |
-| Radiance Technologies | [2027 Modeling, Analytics, & Simulation Sciences (MASS) Engineer Intern](https://zapply.jobs/l/d/workday-radiancetech-radiance-external-HR102440?s=gh-internships-2027) | Beavercreek, OH | 2026-12-16 |
-| CVS Health | [Medicare Business Analytics Corporate Internship – Summer 2027 (Undergraduate)](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1052378?s=gh-internships-2027) | CT - Hartford | 2026-12-16 |
-| CVS Health | [Analytics Consulting Services Corporate Internship – Summer 2027 (Undergraduate)](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1110959?s=gh-internships-2027) | IL - Northbrook | 2026-12-16 |
-| Intel | [Agentic AI - Data Science & Analytics (Graduate Intern)](https://zapply.jobs/l/d/workday-intel-external-JR0290044?s=gh-internships-2027) | US, Oregon, Hillsboro | 2026-12-16 |
-| Home Depot | [2027 Summer Internship - Data Science & Analytics](https://zapply.jobs/l/d/workday-homedepot-careerdepot-Req191968?s=gh-internships-2027) | STORE SUPPORT | 2026-12-16 |
-| NVIDIA | [Applied Physics ML Research Intern - Summer 2027](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2031239?s=gh-internships-2027) | US, CA, Santa Clara | 2026-12-16 |
-| M&T Bank | [2027 Corporate Summer Internship Program- Mortgage Servicing Analytics](https://zapply.jobs/l/d/workday-mtb-campus-R92326?s=gh-internships-2027) | Amherst, NY | 2026-12-16 |
-| Genentech | [2027 Summer Intern - AI Biology & Translation, Data Science & Statistics](https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-131986?s=gh-internships-2027) | South San Francisco | 2026-12-16 |
-| Motorola Solutions | [Upgrade Operations Engineering Intern - Summer 2027](https://zapply.jobs/l/d/workday-motorolasolutions-careers-R71548?s=gh-internships-2027) | Greater Chicago Area, More... | 2026-12-16 |
-| RTX | [Electrical Engineering Intern (Summer 2027)(Onsite)](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01890554?s=gh-internships-2027) | CT-EAST HARTFORD-G | 2026-12-16 |
-| Amentum | [Mechanical Engineering Intern - Summer 2027](https://zapply.jobs/l/d/workday-pae-amentum-careers-R0178240?s=gh-internships-2027) | TN-Oak Ridge | 2026-12-16 |
-| NVIDIA | [Materials Testing and Validation Intern, Liquid Cooling Lab - Summer 2027](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2031621?s=gh-internships-2027) | US, CA, Santa Clara | 2026-12-16 |
-| Nidec | [Electrical Engineering Intern](https://zapply.jobs/l/d/workday-nidec-nidec-R0018875?s=gh-internships-2027) | North... | 2026-12-16 |
-| Oshkosh Corporation | [Advanced Manufacturing Intern](https://zapply.jobs/l/d/workday-oshkoshcorporation-oshkosh-R49614?s=gh-internships-2027) | McConnellsburg, Pennsylvania,... | 2026-12-16 |
+| Johnson & Johnson | [Quality Data Science Co-Op , Summer 2027](https://zapply.jobs/l/d/workday-jj-jj-R-103629?s=gh-internships-2027) | Cincinnati, Ohio, United States... | 2026-12-16 |
+| Aerospace Corporation | [2027 Space Industry Market & Business Analyst Graduate Intern](https://zapply.jobs/l/d/workday-aero-external-R017491?s=gh-internships-2027) | El Segundo, CA | 2026-12-16 |
+| Bloomberg Industry Group | [Data Analyst Intern](https://zapply.jobs/l/d/workday-bloomberg-bloombergindustrygroup-externa-145487?s=gh-internships-2027) | Arlington, VA | 2026-12-16 |
+| Marmon Holdings | [Fleet Engineering Intern](https://zapply.jobs/l/d/workday-marmon-marmon-internships-JR0000047571?s=gh-internships-2027) | Chicago, IL | 2026-12-16 |
+| Zebra | [2027 Summer Internship (US) - Electrical Engineer](https://zapply.jobs/l/d/workday-zebra-zebra-careers-JR103628?s=gh-internships-2027) | Holtsville, New York | 2026-12-16 |
 | Oshkosh Corporation | [Advanced Manufacturing Intern - Masters](https://zapply.jobs/l/d/workday-oshkoshcorporation-oshkosh-R49617?s=gh-internships-2027) | McConnellsburg, Pennsylvania,... | 2026-12-16 |
-| Oshkosh Corporation | [Mechanical Engineer Intern](https://zapply.jobs/l/d/workday-oshkoshcorporation-oshkosh-R52016?s=gh-internships-2027) | Oshkosh, Wisconsin, United States | 2026-12-16 |
-| AeroVironment | [Electrical Engineering Intern](https://zapply.jobs/l/d/workday-avav-avav-9633?s=gh-internships-2027) | Moorpark, CA | 2026-12-16 |
+| GlobalFoundries | [Advanced Manufacturing Engineering Intern, Process & Equipment (Summer 2027)](https://zapply.jobs/l/d/workday-globalfoundries-external-JR-2604617?s=gh-internships-2027) | USA - New York - Malta | 2026-12-16 |
+| GlobalFoundries | [Advanced Manufacturing Engineering Intern, Process & Equipment (Summer 2027)](https://zapply.jobs/l/d/workday-globalfoundries-external-JR-2604613?s=gh-internships-2027) | USA - New York - Malta | 2026-12-16 |
+| Entrust | [Mechanical Engineering Co-Op](https://zapply.jobs/l/d/workday-entrust-entrustcareers-R004415?s=gh-internships-2027) | MN | 2026-12-16 |
+| Johnson Controls | [Mechanical Engineering Intern](https://zapply.jobs/l/d/workday-jci-jci-WD30287910?s=gh-internships-2027) | Marinette-Wisconsin-United... | 2026-12-16 |
 | Cisco | [Firmware Engineer II (Co-op) - United States](https://zapply.jobs/l/d/workday-cisco-cisco-careers-2026913?s=gh-internships-2027) | Maynard, Massachusetts, US | 2026-12-16 |
 | Cisco | [Mechanical Engineer II (Co-op) - United States](https://zapply.jobs/l/d/workday-cisco-cisco-careers-2026912?s=gh-internships-2027) | Maynard, Massachusetts, US | 2026-12-16 |
-| ASML | [Internship - Mechanical Engineer](https://zapply.jobs/l/d/workday-asml-asmlext1-J-00360020?s=gh-internships-2027) | Wilton, CT, USA | 2026-12-16 |
-| Marmon Holdings | [Process Engineering Intern](https://zapply.jobs/l/d/workday-marmon-marmon-internships-JR0000047380?s=gh-internships-2027) | Mt. Pleasant, TX | 2026-12-16 |
-| BorgWarner | [Engineering Intern - Powdered Metal Manfacturing](https://zapply.jobs/l/d/workday-borgwarner-borgwarner-careers-R2026-4874?s=gh-internships-2027) | Livonia - Michigan - USA | 2026-12-16 |
-| Northrop Grumman | [2027 Mechanical Engineer Intern – Woodland Hills CA](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10249483?s=gh-internships-2027) | United... | 2026-12-16 |
-| Trinzic | [Mechanical Engineer Summer Intern](https://zapply.jobs/l/d/workday-trinzic-trinzic-careers-R3002124?s=gh-internships-2027) | Greenbelt, Maryland | 2026-12-16 |
 | Johnson Controls | [Air Handling Product Management & Engineering Intern](https://zapply.jobs/l/d/workday-jci-jci-WD30285140?s=gh-internships-2027) | York-Pennsylvania-United States... | 2026-12-16 |
-| Northrop Grumman | [2027 Network Automation Intern](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10262921?s=gh-internships-2027) | United... | 2026-12-16 |
-| Northrop Grumman | [2027 Mechanical or Facilities Engineering Intern- Commerce CA](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10264189?s=gh-internships-2027) | United States-California-Commerce | 2026-12-16 |
 | CoBot | [Mechanical Engineering Intern – Rising Freshmen, Sophomores & Juniors](https://zapply.jobs/l/d/ashby-cobot-f4dc3335-555e-4b6e-9b47-5340cd8bafe1?s=gh-internships-2027) | Santa Clara | 2026-12-16 |
 | CoBot | [Mechanical Engineer Intern, Design & Validation](https://zapply.jobs/l/d/ashby-cobot-55e5c261-148e-4447-b1e9-b0cdb4f3df9a?s=gh-internships-2027) | Santa Clara | 2026-12-16 |
 | CoBot | [Mechanical Engineer Intern — Rising Senior](https://zapply.jobs/l/d/ashby-cobot-bf3aded4-d792-4ad1-b3c8-af21f642a494?s=gh-internships-2027) | Santa Clara | 2026-12-16 |
-| Copart | [Technology Product Analyst Intern](https://zapply.jobs/l/d/workday-copart-copart-JR113316?s=gh-internships-2027) | Dallas, TX - Headquarters | 2026-12-16 |
-| Carnegie Mellon University | [Undergraduate Research Intern - College of Engineering - Department of Biomedical Engineering](https://zapply.jobs/l/d/workday-cmu-cmu-2025457?s=gh-internships-2027) | Pittsburgh, PA | 2026-12-16 |
+| Sony | [Research Intern – Self-evolving Multimodal Foundation Models](https://zapply.jobs/l/d/workday-sonyglobal-sonyglobalcareers-JR-120022?s=gh-internships-2027) | Remote - Virginia | 2026-12-16 |
+| Sony | [Research Engineer Intern (Ethical Creative and Protective AI Lab)](https://zapply.jobs/l/d/workday-sonyglobal-sonyglobalcareers-JR-119784?s=gh-internships-2027) | New York | 2026-12-16 |
+| GlobalFoundries | [CPU IP Design & Verification Intern – RISC-V Processor Development (Summer 2027)](https://zapply.jobs/l/d/workday-globalfoundries-external-JR-2604031?s=gh-internships-2027) | USA - California - Santa Clara | 2026-12-16 |
 | CoBot | [AI Research Engineer Intern](https://zapply.jobs/l/d/ashby-cobot-4ebb8088-8efe-4944-b8fd-08747ef7db27?s=gh-internships-2027) | Santa Clara | 2026-12-16 |
-| Motorola Solutions | [Public Safety Product Operations Intern - Summer 2027 Internship](https://zapply.jobs/l/d/workday-motorolasolutions-careers-R70225?s=gh-internships-2027) | Chicago, IL, More... | 2026-12-16 |
-| RTX | [Global Supply Chain Intern](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01894939?s=gh-internships-2027) | CT-EAST HARTFORD-ETC | 2026-12-16 |
-| GE Vernova | [GE Vernova Finance Intern - Summer 2027](https://zapply.jobs/l/d/workday-gevernova-vernova-externalsite-R5062114?s=gh-internships-2027) | Wilmington NC USA | 2026-12-16 |
-| GE Vernova | [GE Vernova Gas Power Supply Chain & Manufacturing  Internship/Co-op – Summer 2027 (Bangor, Maine)](https://zapply.jobs/l/d/workday-gevernova-vernova-externalsite-R5056308?s=gh-internships-2027) | Bangor | 2026-12-16 |
-| Bristol Myers Squibb | [Devens Fall Co-Op (Supply Chain / Operational Excellence/ Quality Compliance)](https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1609599?s=gh-internships-2027) | Devens - MA - US | 2026-12-16 |
-| Trane Technologies | [2027 Marketing Intern](https://zapply.jobs/l/d/workday-tranetechnologies-trane-technologies-car-JR-7597?s=gh-internships-2027) | Davidson North Carolina | 2026-12-16 |
-| Trane Technologies | [2027 Accounting and Finance Intern](https://zapply.jobs/l/d/workday-tranetechnologies-trane-technologies-car-JR-7603?s=gh-internships-2027) | Davidson North Carolina | 2026-12-16 |
-| NVIDIA | [Global Communications Intern- Summer 2027](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2030497?s=gh-internships-2027) | US, CA, Santa Clara | 2026-12-16 |
-| NVIDIA | [Global Marketing Intern- Summer 2027](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2030498?s=gh-internships-2027) | US, CA, Santa Clara | 2026-12-16 |
-| NVIDIA | [Marketing Communications Intern- Local AI Summer 2027](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2030499?s=gh-internships-2027) | US, CA, Santa Clara | 2026-12-16 |
-| Nelnet | [Accounting and Finance Intern](https://zapply.jobs/l/d/workday-nelnet-mynelnet-R23518?s=gh-internships-2027) | Lincoln, NE | 2026-12-16 |
-| Avis Budget Group | [Accelerate - Marketing Intern, Paid Media - Summer 2027](https://zapply.jobs/l/d/workday-avisbudget-abg-careers-R0191819?s=gh-internships-2027) | 379 Interpace Pkwy, Parsippany,... | 2026-12-16 |
-| TransUnion | [Business Operations Internship - Summer 2027](https://zapply.jobs/l/d/workday-transunion-transunion-19043782?s=gh-internships-2027) | Chicago, Illinois | 2026-12-16 |
-| Daimler Truck | [Supply Chain Artificial Intelligence & Digital Transformation Intern](https://zapply.jobs/l/d/workday-dtna-dtna-external-DT-21054?s=gh-internships-2027) | Portland, OR US | 2026-12-16 |
-| Daimler Truck | [Aftermarket Procurement Intern](https://zapply.jobs/l/d/workday-dtna-dtna-external-DT-21103?s=gh-internships-2027) | Portland, OR US | 2026-12-16 |
-| ASML | [Internship - Industrial Engineer / Supply Chain](https://zapply.jobs/l/d/workday-asml-asmlext1-J-00359463?s=gh-internships-2027) | San Diego, CA, USA | 2026-12-16 |
-| RaceTrac | [Supply Chain Intern](https://zapply.jobs/l/d/workday-racetrac-ssc-R10021027?s=gh-internships-2027) | 200 Galleria Parkway SE Suite... | 2026-12-16 |
+| Nokia | [Nokia Bell Labs Thermal Research Intern](https://zapply.jobs/l/d/oracle-nokia-42821?s=gh-internships-2027) | United States | 2026-12-16 |
+| BorgWarner | [HR Intern](https://zapply.jobs/l/d/workday-borgwarner-borgwarner-careers-R2026-3968?s=gh-internships-2027) | Auburn Hills - Michigan - USA | 2026-12-16 |
+| CACI | [Supply Chain Intern - Summer 2027](https://zapply.jobs/l/d/workday-caci-external-331621?s=gh-internships-2027) | 448 FLORHAM PARK, NJ | 2026-12-16 |
+| Brown & Brown Insurance | [Accounting Intern](https://zapply.jobs/l/d/workday-bbinsurance-careers-R26_0000004150?s=gh-internships-2027) | San Diego, CA, USA | 2026-12-16 |
 | Lockheed Martin | [Finance Intern](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477576167?s=gh-internships-2027) | King of Prussia, PA | 2026-12-16 |
-| Symbotic | [Intern- Automation Maintenance Technician](https://zapply.jobs/l/d/workday-symbotic-symbotic-R8790?s=gh-internships-2027) | USA Manchester, PA | 2026-12-16 |
-| University of Texas at Austin | [Part-Time Intern](https://zapply.jobs/l/d/workday-utaustin-utstaff-R_00047726?s=gh-internships-2027) | PORT ARANSAS, TX | 2026-12-16 |
-| Motorola Solutions | [Upgrade Operations Engineering 2027 Intern](https://zapply.jobs/l/d/workday-motorolasolutions-careers-R71544?s=gh-internships-2027) | Greater Chicago Area, More... | 2026-12-16 |
+| Marmon Holdings | [ERP Data Reporting Intern](https://zapply.jobs/l/d/workday-marmon-marmon-internships-JR0000047462?s=gh-internships-2027) | Chicago, IL | 2026-12-16 |
+| Salesforce | [Summer 2027 Intern - Finance Operations Associate](https://zapply.jobs/l/d/workday-salesforce-external-career-site-JR359638?s=gh-internships-2027) | Indiana Indianapolis | 2026-12-16 |
+| State Street | [State Street Alpha - Summer Internship 2027](https://zapply.jobs/l/d/workday-statestreet-global-R-802438?s=gh-internships-2027) | Boston, Massachusetts | 2026-12-16 |
+| Rocket Companies | [Securitization Intern - Summer 2027](https://zapply.jobs/l/d/workday-quickenloans-rocket-careers-R-084949?s=gh-internships-2027) | Detroit, MI | 2026-12-16 |
+| General Motors | [2027 Summer Intern - Research and Development - Magnetic Materials](https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202621629?s=gh-internships-2027) | Warren, Michigan, United States... | 2026-12-16 |
+| CVS Health | [Pharmacy Intern](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1133533?s=gh-internships-2027) | OH - Mayfield Heights | 2026-12-16 |
+| CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1133457?s=gh-internships-2027) | MD - Westminster | 2026-12-16 |
+| CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1133346?s=gh-internships-2027) | IL - Rock Island | 2026-12-16 |
+| Genentech | [Intern](https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-131963?s=gh-internships-2027) | South San Francisco | 2026-12-16 |
+| GE Aerospace | [GE Aerospace Research - Mechanical Components and Systems Internship, 2027](https://zapply.jobs/l/d/workday-geaerospace-ge-externalsite-R5044741?s=gh-internships-2027) | Niskayuna | 2026-12-16 |
+| Aerospace Corporation | [2027 Space Policy and Strategy Graduate Intern](https://zapply.jobs/l/d/workday-aero-external-R017370?s=gh-internships-2027) | Crystal City, VA | 2026-12-16 |
+| Bristol Myers Squibb | [Devens Fall Co-op Program (Engineering)](https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1609601?s=gh-internships-2027) | Devens - MA - US | 2026-12-16 |
+| NREL | [Undergraduate/graduate Intern](https://zapply.jobs/l/d/workday-nrel-nlr-R14704?s=gh-internships-2027) | Golden, CO | 2026-12-16 |
+| Micron Technology | [Intern - TSE KEG Engineer](https://zapply.jobs/l/d/workday-micron-external-JR119358?s=gh-internships-2027) | Boise, ID - Main Site | 2026-12-16 |
+| Bloomberg Industry Group | [2027 Summer News Internship](https://zapply.jobs/l/d/workday-bloomberg-bloombergindustrygroup-externa-144774?s=gh-internships-2027) | Arlington, VA | 2026-12-16 |
+| InterDigital | [Intern, WIFI - Wireless Researcher](https://zapply.jobs/l/d/workday-interdigital-interdigital-intern-REQ26-1182?s=gh-internships-2027) | Melville, NY | 2026-12-16 |
+| Lockheed Martin | [Reliability Engineer Intern - N5](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477028575?s=gh-internships-2027) | Orlando, FL | 2026-12-16 |
+| Northrop Grumman | [2027 Contract Administration Intern - Oklahoma City (OK)](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263466?s=gh-internships-2027) | United States-Oklahoma-Oklahoma... | 2026-12-16 |
+| Johnson & Johnson | [Production Engineering Co-op](https://zapply.jobs/l/d/workday-jj-jj-R-099226?s=gh-internships-2027) | Danvers, Massachusetts, United... | 2026-12-16 |
 | RTX | [System Engineering Co-op (Remote)](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01868902?s=gh-internships-2027) | CO-AURORA-S75 | 2026-12-16 |
-| Philips | [Intern - R&D NPI Intern, Disposables – San Diego, CA – 2027](https://zapply.jobs/l/d/workday-philips-jobs-and-careers-590830?s=gh-internships-2027) | San Diego, California, United... | 2026-12-16 |
-| Live Nation | [Brand Partnerships Intern](https://zapply.jobs/l/d/workday-livenation-lnexternalsite-JR-94960?s=gh-internships-2027) | Beverly Hills, CA | 2026-12-16 |
-| Morgan Stanley | [Intern](https://zapply.jobs/l/d/workday-ms-external-JR047510?s=gh-internships-2027) | Chicago, Illinois, United... | 2026-12-16 |
-| Conagra Brands | [R&D Intern - Summer 2027](https://zapply.jobs/l/d/workday-conagrabrands-careers-us-Req-039360?s=gh-internships-2027) | Omaha, Nebraska | 2026-12-16 |
-| Conagra Brands | [R&D Intern - Summer 2027 (Chicago)](https://zapply.jobs/l/d/workday-conagrabrands-careers-us-Req-039361?s=gh-internships-2027) | Chicago, Illinois | 2026-12-16 |
-| GE Vernova | [SUMMER INTERN CORES AND CASTINGS - 2](https://zapply.jobs/l/d/workday-gevernova-vernova-externalsite-R5061806?s=gh-internships-2027) | Schenectady | 2026-12-16 |
-| GE Vernova | [Product Management Leadership Program - Summer Internship](https://zapply.jobs/l/d/workday-gevernova-vernova-externalsite-R5061936?s=gh-internships-2027) | Schenectady | 2026-12-16 |
-| AstraZeneca | [Summer 2027 Lab Operations & Insights Intern](https://zapply.jobs/l/d/workday-astrazeneca-careers-R-266653?s=gh-internships-2027) | Cambridge Kendall SQ - MA | 2026-12-16 |
-| Cardinal Health | [Nuclear Pharmacy Summer Intern](https://zapply.jobs/l/d/workday-cardinalhealth-ext-20191670?s=gh-internships-2027) | Indianapolis, IN | 2026-12-16 |
-| BlackRock | [2027 Quantitative Masters Internship Program - Sales & Relationship Management - Institutional...](https://zapply.jobs/l/d/workday-blackrock-blackrock-professional-R266475?s=gh-internships-2027) | Chicago, IL | 2026-12-16 |
-| Bristol Myers Squibb | [Spring Co-op, Early Talent Engagement](https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1609617?s=gh-internships-2027) | United States US | 2026-12-16 |
-| Bristol Myers Squibb | [Devens Fall Co-op Program (STEM)](https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1609601?s=gh-internships-2027) | Devens - MA - US | 2026-12-16 |
-| Bristol Myers Squibb | [Reference Standard and Critical Reagents Scientist Co-Op](https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1609598?s=gh-internships-2027) | New Brunswick - NJ - US | 2026-12-16 |
-| Barclays | [Banking Analyst Summer Internship Program 2028 Houston](https://zapply.jobs/l/d/workday-barclays-external-career-site-barclays-JR-0000137789?s=gh-internships-2027) | Houston, 609 Main Street | 2026-12-16 |
-| ICF | [2027 Summer Intern, Program Operations (Atlanta, GA; South Carolina)](https://zapply.jobs/l/d/workday-icf-icfexternal-career-site-R2603472?s=gh-internships-2027) | Atlanta, GA | 2026-12-16 |
-| Trane Technologies | [Controls Engineer Co-op](https://zapply.jobs/l/d/workday-tranetechnologies-trane-technologies-car-JR-21542?s=gh-internships-2027) | Grand Rapids, Michigan | 2026-12-16 |
-| Micron Technology | [Intern - TSE, DRAM](https://zapply.jobs/l/d/workday-micron-external-JR120137?s=gh-internships-2027) | Boise, ID - Main Site | 2026-12-16 |
-| Micron Technology | [Intern - HIG PSE Component Validation](https://zapply.jobs/l/d/workday-micron-external-JR119814?s=gh-internships-2027) | Boise, ID - Main Site | 2026-12-16 |
-| CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1133004?s=gh-internships-2027) | MD - Gaithersburg | 2026-12-16 |
-| CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1133001?s=gh-internships-2027) | MD - Taneytown | 2026-12-16 |
-| CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1132994?s=gh-internships-2027) | MD - Westminster | 2026-12-16 |
-| Merck & Co. | [2027 Future Talent Program – Manufacturing and Reliability Engineering Co-Op](https://zapply.jobs/l/d/workday-msd-searchjobs-R422487?s=gh-internships-2027) | USA - Pennsylvania - West Point | 2026-12-16 |
-| Merck & Co. | [2027 Future Talent Program - Value and Implementation Outcomes Research Oncology - Co-op](https://zapply.jobs/l/d/workday-msd-searchjobs-R426937?s=gh-internships-2027) | New Jersey Rahway | 2026-12-16 |
-| Merck & Co. | [2027 Future Talent Program -  Global SQM Intern](https://zapply.jobs/l/d/workday-msd-searchjobs-R413659?s=gh-internships-2027) | Pennsylvania West Point | 2026-12-16 |
-| NVIDIA | [Heat Recovery and Acoustics Intern - Summer 2027](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2031619?s=gh-internships-2027) | US, CA, Santa Clara | 2026-12-16 |
-| NVIDIA | [Industrial Automation and Simulation Intern, Omniverse Product Management - Summer 2027](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2030977?s=gh-internships-2027) | US, CA, Santa Clara | 2026-12-16 |
+| Johnson Controls | [Controls Tech Intern](https://zapply.jobs/l/d/workday-jci-jci-WD30286956?s=gh-internships-2027) | Columbia-South Carolina-United... | 2026-12-16 |
 | NVIDIA | [Flow Network Modeling and CFD Digital Twins Intern- Summer 2027 - Heat Rejection](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2031622?s=gh-internships-2027) | CA Santa Clara | 2026-12-16 |
-| Marvell | [Switch Architecture Intern, MS - Summer 2027](https://zapply.jobs/l/d/workday-marvell-marvellcareers-2604422?s=gh-internships-2027) | Santa Clara, CA | 2026-12-16 |
-| The Travelers Companies | [Claim Professional Development Program Internship (CPDP Intern)](https://zapply.jobs/l/d/workday-travelers-external-R-52831?s=gh-internships-2027) | NV - Las Vegas | 2026-12-16 |
-| The Travelers Companies | [Claim Professional Development Program Internship (CPDP Intern)](https://zapply.jobs/l/d/workday-travelers-external-R-52592?s=gh-internships-2027) | CA - Rancho Cordova | 2026-12-16 |
-| Moderna | [2027 Co-Op, Technical Development](https://zapply.jobs/l/d/workday-modernatx-m-tx-R20404?s=gh-internships-2027) | Norwood, Massachusetts,... | 2026-12-16 |
-| NREL | [Undergraduate/Graduate Intern (year-round) –Chemical Engineering/Biomass conversion/Catalytic...](https://zapply.jobs/l/d/workday-nrel-nlr-R14725?s=gh-internships-2027) | Golden, CO | 2026-12-16 |
-| NREL | [Graduate Year Round Intern  - Agentic SI for Power System EMT Modeling and Simulations](https://zapply.jobs/l/d/workday-nrel-nlr-R14674?s=gh-internships-2027) | Golden, CO | 2026-12-16 |
-| NREL | [Graduate Year Round Intern : Bulk Grid Monitoring and Dynamic Security Assessment](https://zapply.jobs/l/d/workday-nrel-nlr-R14673?s=gh-internships-2027) | Golden, CO | 2026-12-16 |
-| Intel | [Graduate Technical Intern - Foundry Construction Engineering](https://zapply.jobs/l/d/workday-intel-external-JR0290004?s=gh-internships-2027) | US, Arizona, Phoenix | 2026-12-16 |
-| Intel | [Facilities Services Undergraduate Intern](https://zapply.jobs/l/d/workday-intel-external-JR0290065?s=gh-internships-2027) | US, Arizona, Phoenix | 2026-12-16 |
-| Baker Hughes | [Engineering & Technology - Summer 2027 Opportunities](https://zapply.jobs/l/d/workday-bakerhughes-bakerhughes-R169853?s=gh-internships-2027) | NV-MINDEN | 2026-12-16 |
-| Avis Budget Group | [Accelerate - eCommerce Intern - Summer 2027](https://zapply.jobs/l/d/workday-avisbudget-abg-careers-R0191820?s=gh-internships-2027) | 379 Interpace Pkwy, Parsippany,... | 2026-12-16 |
-| Baxter International | [Intern, R&D](https://zapply.jobs/l/d/workday-baxter-baxter-JR-215117?s=gh-internships-2027) | Round Lake, Illinois | 2026-12-16 |
-| Baxter International | [Intern - Advanced Surgery In-Market Innovations R&D](https://zapply.jobs/l/d/workday-baxter-baxter-JR-215205?s=gh-internships-2027) | Deerfield, Illinois | 2026-12-16 |
-| Clarios | [Product Engineering: Modeling Intern (Summer 2027)](https://zapply.jobs/l/d/workday-clarios-clarioscareers-WD49904?s=gh-internships-2027) | WI | 2026-12-16 |
-| Generac | [Intern Engineering](https://zapply.jobs/l/d/workday-generac-external-JR16473?s=gh-internships-2027) | Waukesha, WI - USA | 2026-12-16 |
-| Bloom Energy | [Sales Development Analyst Intern](https://zapply.jobs/l/d/workday-bloomenergy-bloomenergycareers-JR-25272?s=gh-internships-2027) | San Jose, California | 2026-12-16 |
-| Bloom Energy | [Structured Finance Summer Associate (MBA Intern)](https://zapply.jobs/l/d/workday-bloomenergy-bloomenergycareers-JR-25367?s=gh-internships-2027) | San Jose, California | 2026-12-16 |
-| SWBC | [IT Intern - Business Continuity & Disaster Recovery (Spring 2027)](https://zapply.jobs/l/d/workday-swbc-swbccareers-R0015917?s=gh-internships-2027) | San Antonio, TX | 2026-12-16 |
-| Draper | [Contracts Closeout Intern (Summer 2027)](https://zapply.jobs/l/d/workday-draper-draper-careers-JR003269?s=gh-internships-2027) | Cambridge, MA | 2026-12-16 |
-| Draper | [Contracts Intern (Summer 2027)](https://zapply.jobs/l/d/workday-draper-draper-careers-JR003270?s=gh-internships-2027) | Cambridge, MA | 2026-12-16 |
-| ASML | [Internship - Diagnostics and Data Intelligence](https://zapply.jobs/l/d/workday-asml-asmlext1-J-00361195?s=gh-internships-2027) | Austin, TX, USA | 2026-12-16 |
-| ASML | [Internship - Finance Analyst](https://zapply.jobs/l/d/workday-asml-asmlext1-J-00358071?s=gh-internships-2027) | Wilton, CT, USA | 2026-12-16 |
-| ASML | [Internship - Sequence Engineer](https://zapply.jobs/l/d/workday-asml-asmlext1-J-00360399?s=gh-internships-2027) | Wilton, CT, USA | 2026-12-16 |
-| Arch Capital Group | [Professional Liability Underwriting Intern](https://zapply.jobs/l/d/workday-archgroup-careers-R26_1052?s=gh-internships-2027) | Chicago, IL United States of... | 2026-12-16 |
-| Axos Bank | [Legal Intern](https://zapply.jobs/l/d/workday-axos-axos-JR6114?s=gh-internships-2027) | — | 2026-12-16 |
-| M&T Bank | [2027 Corporate Summer Internship Program- Banking Services: Insurance Services](https://zapply.jobs/l/d/workday-mtb-campus-R92510?s=gh-internships-2027) | Buffalo, NY | 2026-12-16 |
-| M&T Bank | [2027 Corporate Summer Internship Program- Banking Services: Print  Services](https://zapply.jobs/l/d/workday-mtb-campus-R92509?s=gh-internships-2027) | Buffalo, NY | 2026-12-16 |
-| RaceTrac | [Strategic Sourcing Intern](https://zapply.jobs/l/d/workday-racetrac-ssc-R10021024?s=gh-internships-2027) | 200 Galleria Parkway SE Suite... | 2026-12-16 |
-| CrowdStrike | [Threat Intelligence Launch Intern (Summer 2027)](https://zapply.jobs/l/d/workday-crowdstrike-crowdstrikecareers-R30616?s=gh-internships-2027) | USA - Arlington, VA | 2026-12-16 |
-| CrowdStrike | [Rev Ops Launch Intern (Summer 2027)](https://zapply.jobs/l/d/workday-crowdstrike-crowdstrikecareers-R30625?s=gh-internships-2027) | USA - Sunnyvale, CA | 2026-12-16 |
-| Genentech | [Intern](https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-131322?s=gh-internships-2027) | South San Francisco | 2026-12-16 |
-| Genentech | [Clinical Pharmacology Intern](https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-130862?s=gh-internships-2027) | South San Francisco | 2026-12-16 |
-| Genentech | [Intern2025 Summer Intern - Discovery Chemistry](https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-131970?s=gh-internships-2027) | South San Francisco | 2026-12-16 |
-| FactSet | [Client Solutions Internship - New York, Summer 2027](https://zapply.jobs/l/d/workday-factset-factsetcareers-R32706?s=gh-internships-2027) | New York, NY, USA | 2026-12-16 |
-| Manulife | [Summer Intern 2027 - Fixed Income Intern](https://zapply.jobs/l/d/workday-manulife-mfcjh-jobs-JR26120326?s=gh-internships-2027) | Boston, Massachusetts | 2026-12-16 |
-| Invesco | [Early Career Intern – Offensive Security](https://zapply.jobs/l/d/workday-invesco-ivz-R-16145?s=gh-internships-2027) | Houston, Texas | 2026-12-16 |
-| Aerospace Corporation | [2027 Sensor Modeling and Simulation Engineer Grad Intern](https://zapply.jobs/l/d/workday-aero-external-R017482?s=gh-internships-2027) | Chantilly, VA | 2026-12-16 |
-| Trinzic | [Planetary Sampling Automation Development Internship](https://zapply.jobs/l/d/workday-trinzic-trinzic-careers-R3002285?s=gh-internships-2027) | Moffett Field, California | 2026-12-16 |
-| Morgan Stanley | [PWM Intern](https://zapply.jobs/l/d/workday-ms-external-JR047770?s=gh-internships-2027) | Denver, Colorado, United States... | 2026-12-16 |
 | AbbVie | [2027 Epidemiology Intern (PhD)](https://zapply.jobs/l/d/sr-AbbVie-3743990017473776?s=gh-internships-2027) | North Chicago, IL | 2026-12-16 |
 | AbbVie | [2027 Bioinformatics Intern - Spatial Transcriptomics & LLM-based Spatial-Analysis (PhD)](https://zapply.jobs/l/d/sr-AbbVie-3743990017473736?s=gh-internships-2027) | South San Francisco, CA | 2026-12-16 |
-| CACI | [Cyber Security Intern - Summer 2027](https://zapply.jobs/l/d/workday-caci-external-336141?s=gh-internships-2027) | Sterling, VA, US | 2026-12-16 |
 | Tyson Foods | [Cobb Microbiology Year Round Intern - Siloam Springs, AR](https://zapply.jobs/l/d/workday-tysonfoods-tsn-R0486869?s=gh-internships-2027) | Cobb Vantress Corporate -... | 2026-12-16 |
-| Thermo Fisher Scientific | [Manufacturing Engineering Co-op](https://zapply.jobs/l/d/workday-thermofisher-thermofishercareers-R-01366628?s=gh-internships-2027) | Marietta, Ohio, USA | 2026-12-16 |
 | Lucid Motors | [Intern, IT Applications Engineering, Summer 2027](https://zapply.jobs/l/d/greenhouse-lucidmotors-5290760007?s=gh-internships-2027) | Newark, CA | 2026-12-16 |
-| Ascension | [Student Nurse Intern Med Surg](https://zapply.jobs/l/d/phenom-ascension-27844?s=gh-internships-2027) | Anderson, IN | 2026-12-16 |
+| Autodesk | [Legal Intern](https://zapply.jobs/l/d/eightfold-autodesk-1443155121187?s=gh-internships-2027) | AMER - United States -... | 2026-12-16 |
+| Autodesk | [Legal Intern](https://zapply.jobs/l/d/eightfold-autodesk-1443155121202?s=gh-internships-2027) | AMER - United States -... | 2026-12-16 |
+| Autodesk | [Legal Intern](https://zapply.jobs/l/d/eightfold-autodesk-1443155121223?s=gh-internships-2027) | AMER - United States -... | 2026-12-16 |
+| Nokia | [Nokia Bell Labs RFIC Research Co-op](https://zapply.jobs/l/d/oracle-nokia-42879?s=gh-internships-2027) | United States | 2026-12-16 |
+| Nokia | [Bell Labs Fiber Optics Intl. Co-op](https://zapply.jobs/l/d/oracle-nokia-42880?s=gh-internships-2027) | United States | 2026-12-16 |
+| Nokia | [Bell Labs Fiber Optics Co-op](https://zapply.jobs/l/d/oracle-nokia-42883?s=gh-internships-2027) | United States | 2026-12-16 |
+| Sherwin-Williams | [HR Co-Op - Learning  & Organizational Development](https://zapply.jobs/l/d/oracle-sherwin-williams-2631289?s=gh-internships-2027) | Cleveland, OH, United States | 2026-12-16 |
 | WSP | [Field Services Intern](https://zapply.jobs/l/d/oracle-wsp-TRCR_2026-25029?s=gh-internships-2027) | Lancaster, PA, United States | 2026-12-16 |
-| Ascension | [Nurse Intern Medical ICU](https://zapply.jobs/l/d/phenom-ascension-40461?s=gh-internships-2027) | Wichita, KS | 2026-12-16 |
-| Ascension | [Imaging Intern](https://zapply.jobs/l/d/phenom-ascension-1313014?s=gh-internships-2027) | Milwaukee, WI | 2026-12-16 |
+| Ascension | [Nurse Intern Ortho Neuro](https://zapply.jobs/l/d/phenom-ascension-40496?s=gh-internships-2027) | Wichita, KS | 2026-12-16 |
+| Ascension | [Nurse Intern Ortho Neuro](https://zapply.jobs/l/d/phenom-ascension-40497?s=gh-internships-2027) | Wichita, KS | 2026-12-16 |
+| Ascension | [Nurse Intern General Surgery Trauma](https://zapply.jobs/l/d/phenom-ascension-40493?s=gh-internships-2027) | Wichita, KS | 2026-12-16 |
 | LLNL | [Extreme Light, Matter, and Fusion Undergraduate Intern - Summer 2027](https://zapply.jobs/l/d/sr-llnl-3743990017471976?s=gh-internships-2027) | Livermore, CA | 2026-12-16 |
 | LLNL | [Extreme Light, Matter, and Fusion Graduate Intern - Summer 2027](https://zapply.jobs/l/d/sr-llnl-3743990017471707?s=gh-internships-2027) | Livermore, CA | 2026-12-16 |
+| Arthrex | [3D Application Developer Intern](https://careers.arthrex.com/NorthAmerica/job/Naples-3D-Application-Developer-Intern-FL-34108/1373643257/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Naples, FL | 2026-12-16 |
+| CareSource | [AI Healthcare Operations Intern](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126?utm_source=Simplify&ref=Simplify) | Remote in USA | 2026-12-16 |
+| Synopsys | [AI Engineering Intern](https://synopsys.avature.net/careers/JobDetail/20043?utm_source=Simplify&ref=Simplify) | Mississauga, ON, Canada | 2026-12-16 |
+| Cencora | [IT Software Development Intern](https://myhrabc.wd5.myworkdayjobs.com/Global/job/Conshohocken-PA/IT-Software-Development-Intern_R2614039?utm_source=Simplify&ref=Simplify) | Conshohocken, PA | 2026-12-16 |
 | Intuitive Surgical | [Manufacturing Software Engineer Intern](https://jobs.smartrecruiters.com/Intuitive/744000167342199?utm_source=Simplify&ref=Simplify) | Sunnyvale, CA | 2026-12-16 |
+| TD Bank | [Technology Industry Placement Intern](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Belfast-United-Kingdom/XMLNAME-2027-Technology-Industry-Placement---Belfast--12-Month-Placement-_R_1528160?utm_source=Simplify&ref=Simplify) | Belfast, UK | 2026-12-16 |
+| T-Mobile | [AI Product Innovation Intern 🎓](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Product-Innovation-Internship_REQ385135?utm_source=Simplify&ref=Simplify) | Bellevue, WA | 2026-12-16 |
 | Collaborative Robotics | [Software Engineer Intern - Rising Senior Undergraduate - Agentic Robotics](https://jobs.ashbyhq.com/cobot/413b33ca-8093-484e-9fc7-a434ed1e2686/application?embed=true&utm_source=Simplify&ref=Simplify) | Santa Clara, CA | 2026-12-16 |
 | ↳ | [Software Engineer Intern - Agentic Robotics 🎓](https://jobs.ashbyhq.com/cobot/dccda7eb-ecb0-4b68-ad18-cc974c6904a5/application?embed=true&utm_source=Simplify&ref=Simplify) | Santa Clara, CA | 2026-12-16 |
 | ↳ | [Software Engineer Intern - Autonomy](https://jobs.ashbyhq.com/cobot/bd9e3402-4d7f-48ad-8ce8-febb81364b56/application?embed=true&utm_source=Simplify&ref=Simplify) | Santa Clara, CA | 2026-12-16 |
 | Empire State Realty Trust | [AI Intern](https://jobs.lever.co/esrtreit/86ac6ccc-33d8-4130-8cf2-969a9a78c18d/apply?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-16 |
 | Ralliant | [AI Product Quality & Innovation Intern](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11333?utm_source=Simplify&ref=Simplify) | Beaverton, OR | 2026-12-16 |
 | Scotiabank | [GBM Trade Floor Technology Consultant Full Stack Developer Co-op Intern](https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-(12-16-Months)-ON/605898017/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-16 |
+| Caterpillar | [Product Management Intern](https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Peterborough-United-Kingdom/Product-Management---12-Month-Placement-Scheme_R0000388673?utm_source=Simplify&ref=Simplify) | Peterborough, UK | 2026-12-16 |
 | Akamai Technologies | [Product Management Intern](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4888?utm_source=Simplify&ref=Simplify) | Remote in USA | 2026-12-16 |
+| Nokia | [Summer Research Intern 🎓](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42875?utm_source=Simplify&ref=Simplify) | United Kingdom | 2026-12-16 |
 | WPS Health Solutions | [Data Analyst Intern](https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=9a7f02a8-b34f-4fe3-b231-f8e57cf7b7e8&utm_source=Simplify&ref=Simplify) | Madison, WI | 2026-12-16 |
+| T-Mobile | [AI Engineering Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-AI-Engineering-Intern_REQ385419?utm_source=Simplify&ref=Simplify) | Overland Park, KS | 2026-12-16 |
+| HUD | [Research Engineer Intern](https://jobs.ashbyhq.com/hud/5e86e5e2-6b0a-41fd-b186-631b267a9cb6/application?embed=true&utm_source=Simplify&ref=Simplify) | SF; Singapore | 2026-12-16 |
 | Collaborative Robotics | [AI Research Engineer Intern](https://jobs.ashbyhq.com/cobot/4ebb8088-8efe-4944-b8fd-08747ef7db27/application?embed=true&utm_source=Simplify&ref=Simplify) | Seattle, WA | 2026-12-16 |
 | 🔥 Tesla | [Software Engineer Intern - SI Infrastructure](https://www.tesla.com/careers/search/job/293013?utm_source=Simplify&ref=Simplify) | Palo Alto, CA | 2026-12-16 |
 | Metropolitan Transportation Authority | [Open Data Engineer Intern](https://jobs.jobvite.com/metropolitantransportationauthority/job/otDdBfwE?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify) | NYC | 2026-12-16 |
 | AbbVie | [Global Patient Safety Advanced Capabilities & AI Acceleration Intern](https://jobs.smartrecruiters.com/AbbVie/3743990017463056?utm_source=Simplify&ref=Simplify) | North Chicago, IL | 2026-12-16 |
 | Corcept Therapeutics | [Data Science & Engineering Intern - Market Planning & Operations](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290310004&utm_source=Simplify&ref=Simplify) | Redwood City, CA | 2026-12-16 |
-| 🔥 Microsoft | [Applied Scientist Intern - Spoken-Language Text Generation 🎓](https://apply.careers.microsoft.com/careers/job/1970393557138179?utm_source=Simplify&ref=Simplify) | Cambridge, UK | 2026-12-16 |
-| ↳ | [Applied Scientist Intern - Robust Multi-Person Detection 🎓](https://apply.careers.microsoft.com/careers/job/1970393557138162?utm_source=Simplify&ref=Simplify) | Cambridge, UK | 2026-12-16 |
-| Lands' End | [Master's Level Intern - Data Science & AI 🎓](https://recruiting2.ultipro.com/lan1015lande/JobBoard/0f579f73-6154-4f97-bd67-af9997c0dc18/OpportunityDetail?opportunityId=2b0dc50a-5138-4ca6-81bc-cd73b9e9e97e&utm_source=Simplify&ref=Simplify) | Dodgeville, WI | 2026-12-16 |
-| Whisker | [Machine Learning Engineer Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4734206?utm_source=Simplify&ref=Simplify) | Auburn Hills, MI | 2026-12-16 |
-| Siemens | [Graduate Research and Software Development Intern - Ops-Sw 🎓](https://siemens.avature.net/en_US/externaljobs/JobDetail/533027?utm_source=Simplify&ref=Simplify) | Livonia, MI | 2026-12-16 |
-| Red Bull | [Data Science Intern](https://jobs.smartrecruiters.com/RedBull/744000167090889?utm_source=Simplify&ref=Simplify) | Morristown, NJ | 2026-12-16 |
+| Cantor Fitzgerald | [UK Technology Intern - FMX](https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250937?utm_source=Simplify&ref=Simplify) | London, UK | 2026-12-16 |
+| Nokia | [Radio Frequency Integrated Circuit Research Co-op 🎓](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42879?utm_source=Simplify&ref=Simplify) | New Providence, NJ | 2026-12-16 |
 | onsemi | [Semiconductor Device Engineering Intern 🎓](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506291?utm_source=Simplify&ref=Simplify) | Scottsdale, AZ | 2026-12-16 |
+| Crane Co. | [Test Engineer Intern - Electrical Test](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Burbank-California/Test-Engineering-Intern--Electrical-Test-_JR103012?utm_source=Simplify&ref=Simplify) | Burbank, CA | 2026-12-16 |
 | Collaborative Robotics | [Software Engineer Intern - Autonomy](https://jobs.ashbyhq.com/cobot/bd756ea5-7cd6-4c43-b9ea-2fc3bce3cca0/application?embed=true&utm_source=Simplify&ref=Simplify) | Santa Clara, CA | 2026-12-16 |
 | nLIGHT | [Electrical Engineering Intern](https://jobs.jobvite.com/nlight/job/oYfaBfwI?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify) | Camas, WA | 2026-12-16 |
 | Pacific Northwest National Laboratory | [NSIP Undergraduate Intern - Physical Detection Systems & Deployment](https://careers.pnnl.gov/jobs/16091?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Seattle, WA; Richland, WA | 2026-12-16 |
 | onsemi | [Mask Design Automation Intern](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2507474?utm_source=Simplify&ref=Simplify) | Allen, TX | 2026-12-16 |
-| RFA Engineering | [Software Engineer Intern](https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=1037753a-6f29-4796-93b0-ca64925643cc&utm_source=Simplify&ref=Simplify) | Dubuque, IA | 2026-12-16 |
-| Renesas Electronics | [Embedded Electronics Intern](https://jobs.smartrecruiters.com/RenesasElectronics/744000167214530?utm_source=Simplify&ref=Simplify) | Bourne End, UK | 2026-12-16 |
+| T-Mobile | [Summer 2027 AI Product Innovation Internship](https://www.builtinseattle.com/job/summer-2027-ai-product-innovation-internship/13625318) | Bellevue, Washington | 2026-12-16 |
+| Microsoft | [Research Intern - OneDrive and SharePoint](https://www.builtinseattle.com/job/research-intern-onedrive-and-sharepoint/13213785) | Redmond, Washington | 2026-12-16 |
+| Microsoft | [Research Intern - AI GPU Optimization for Inference](https://www.builtinseattle.com/job/research-intern-ai-gpu-optimization-inference/13627142) | Redmond, Washington | 2026-12-16 |
+| Parsons Corporation | [Bridge and Structural Intern](https://www.builtinseattle.com/job/bridge-and-structural-intern/13624254) | Seattle, Washington | 2026-12-16 |
+| Salesforce | [Summer 2027 Intern - Finance Operations Associate](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-2) | 2 Locations | 2026-12-16 |
+| Salesforce | [Data Analyst Interns](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/France---Paris/Data-Analyst-Interns_JR372193) | France - Paris | 2026-12-16 |
+| Salesforce | [Summer 2027 Intern - Software Engineer](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern---Software-Engineer_JR337715) | 2 Locations | 2026-12-16 |
 | Instacart | [Machine Learning Engineer, PhD Intern](https://instacart.careers/job/?gh_jid=8487902) | United States - Remote | 2026-12-15T16:28:46-05:00 |
 | Instacart | [Machine Learning PhD Intern, Economics](https://instacart.careers/job/?gh_jid=8487972) | United States - Remote | 2026-12-15T16:28:15-05:00 |
 | WPS Health Solutions | [Data Analyst Intern](https://go.vansh.nyc/22g?s=y) | Madison, WI | 2026-12-15 |
@@ -218,35 +155,49 @@ one list.
 | W.R. Berkley | [Software Developer Intern, Java](https://go.vansh.nyc/21I?s=y) | Urbandale, IA | 2026-12-15 |
 | Shield | [Software Engineer Co-op, Hardware Test](https://go.vansh.nyc/21D?s=y) | Seattle, WA | 2026-12-15 |
 | Scotiabank | [Full Stack Developer Co-op, GBM Trade Floor Technology Consultant](https://go.vansh.nyc/21B?s=y) | Toronto, Canada | 2026-12-15 |
+| Mouser | [ERP Software Engineer Intern](https://go.vansh.nyc/22A?s=y) | Mansfield, TX | 2026-12-15 |
 | Lucid Motors | [IT Applications Engineering Intern](https://go.vansh.nyc/22a?s=y) | Newark, CA | 2026-12-15 |
+| Lockheed Martin | [Data Engineer Intern](https://go.vansh.nyc/22C?s=y) | Colorado Springs, CO | 2026-12-15 |
 | Lands' End | [IT Security and AI Intern](https://go.vansh.nyc/21u?s=y) | Dodgeville, WI | 2026-12-15 |
 | Keysight Technologies | [Software Verification Engineering Intern](https://go.vansh.nyc/21G?s=y) | Santa Rosa, CA | 2026-12-15 |
 | Intuitive | [Manufacturing Software Engineering Intern](https://go.vansh.nyc/22h?s=y) | Sunnyvale, CA | 2026-12-15 |
+| HUD | [Research Engineer Intern](https://go.vansh.nyc/22y?s=y) | San Francisco, CA | 2026-12-15 |
 | General Dynamics Mission Systems, Inc. | [Software Engineer Intern 🇺🇸](https://go.vansh.nyc/21r?s=y) | Dedham, MA | 2026-12-15 |
 | Empire State Realty Trust | [AI Intern](https://go.vansh.nyc/224?s=y) | New York, NY | 2026-12-15 |
-| Corcept Therapeutics | [Data Science & Engineering Intern, Market Planning & Operations](https://go.vansh.nyc/21A?s=y) | Redwood City, CA | 2026-12-15 |
+| Corcept Therapeutics | [Biostatistics Intern](https://go.vansh.nyc/22v?s=y) | Redwood City, CA | 2026-12-15 |
+| ↳ | [Data Science & Engineering Intern, Market Planning & Operations](https://go.vansh.nyc/21A?s=y) | Redwood City, CA | 2026-12-15 |
+| CohnReznick | [Back-End Developer Intern 🇺🇸](https://go.vansh.nyc/22o?s=y) | **4 locations**Boca Raton, FL; Jupiter, FL; Miami, FL; Sunrise, FL | 2026-12-15 |
+| ↳ | [Front-End Developer Intern 🇺🇸](https://go.vansh.nyc/22p?s=y) | Austin, TX; Dallas, TX | 2026-12-15 |
 | CoBot | [SWE Intern, Agentic Robotics - Rising Senior Undergraduate](https://go.vansh.nyc/226?s=y) | Santa Clara, CA | 2026-12-15 |
 | ↳ | [SWE Intern, Autonomy - Rising Senior](https://go.vansh.nyc/227?s=y) | Santa Clara, CA | 2026-12-15 |
 | ↳ | [SWE Intern, Autonomy](https://go.vansh.nyc/228?s=y) | Santa Clara, CA | 2026-12-15 |
 | ↳ | [AI Research Engineer Intern](https://go.vansh.nyc/229?s=y) | Santa Clara, CA | 2026-12-15 |
 | ↳ | [SWE Intern, Platform](https://go.vansh.nyc/21H?s=y) | Santa Clara, CA | 2026-12-15 |
 | Businessolver | [Software Engineer Intern](https://go.vansh.nyc/21z?s=y) | Remote; United States | 2026-12-15 |
+| B. Braun Group | [Software Engineering Intern, Active Devices Pump](https://go.vansh.nyc/22E?s=y) | Allentown, PA | 2026-12-15 |
 | ATSG | [Enterprise Data Analytics Intern, ATG](https://go.vansh.nyc/21s?s=y) | Wilmington, OH | 2026-12-15 |
 | Amazon | [Software Engineer Intern](https://go.vansh.nyc/225?s=y) | San Francisco, CA | 2026-12-15 |
-| Snap | [Software Engineer Intern - Summer 2027](https://snapchat.wd1.myworkdayjobs.com/en-US/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI) | Los Angeles, CA +3 | 2026-12-15 |
+| NVIDIA | [Developer Relations Intern - Physical AI - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Relations-Intern--Physical-AI---Summer-2027_JR2031603) | Santa Clara, CA | 2026-12-15 |
+| LLNL | [National Security Engineering Division (NSED) Graduate Intern - Summer 2027](https://zapply.jobs/l/d/sr-llnl-3743990017471956?s=gh-internships-2027) | Livermore, CA | 2026-12-15 |
+| LLNL | [National Security Engineering Division (NSED) Undergraduate Intern - Summer 2027](https://zapply.jobs/l/d/sr-llnl-3743990017471946?s=gh-internships-2027) | Livermore, CA | 2026-12-15 |
 | Booz Allen Hamilton | [University - 2027 Summer Games Systems Engineer Intern - McLean, VA](https://zapply.jobs/l/d/workday-bah-bah-jobs-R0255229?s=gh-internships-2027) | McLean, VA | 2026-12-15 |
 | Lockheed Martin | [Flight Test Engineering Intern](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477358272?s=gh-internships-2027) | Patuxent River, MD | 2026-12-15 |
 | Shield AI | [June 2027 Co-Op Software Engineer - Hardware Test - 6381](https://zapply.jobs/l/d/ashby-shield-489116f1-7611-4c12-949e-b03bfc36b333?s=gh-internships-2027) | Seattle, WA, US | 2026-12-15 |
 | Woven by Toyota | [Machine Learning Platform Engineer (Internship)](https://zapply.jobs/l/d/lever-woven-by-toyota-bdfc9bba-b623-4c73-a45e-88341a15bc4c?s=gh-internships-2027) | Palo Alto, CA | 2026-12-15 |
+| CVS Health | [Innovation & Technology Internship-Software Engineering:Platform & Applications-Summer2027 Undergrad](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1081193?s=gh-internships-2027) | AZ Scottsdale | 2026-12-15 |
+| Plains GP Holdings | [Intern, Cybersecurity and Risk](https://zapply.jobs/l/d/workday-plains-plains-R0015348?s=gh-internships-2027) | Houston, TX | 2026-12-15 |
+| KLA | [AI/ML Software Engineer - Intern](https://zapply.jobs/l/d/workday-kla-search-2641701?s=gh-internships-2027) | Ann Arbor, MI | 2026-12-15 |
+| CACI | [Application Developer Intern - Summer 2027](https://zapply.jobs/l/d/workday-caci-external-336149?s=gh-internships-2027) | King George, VA, US | 2026-12-15 |
+| CACI | [Software Development/Engineer Intern - Summer 2027](https://zapply.jobs/l/d/workday-caci-external-334752?s=gh-internships-2027) | Remote | 2026-12-15 |
+| Motorola Solutions | [Communications Systems Engineering Intern (2027 Internship) - In Office](https://zapply.jobs/l/d/workday-motorolasolutions-careers-R70065?s=gh-internships-2027) | Allen, TX | 2026-12-15 |
+| The Toro Company | [Test Engineering Intern - Ditch Witch](https://zapply.jobs/l/d/workday-ttc-toro-external-careers-JR17320?s=gh-internships-2027) | Perry, OK | 2026-12-15 |
+| Motorola Solutions | [Software Development Intern - Summer 2027 Internship](https://zapply.jobs/l/d/workday-motorolasolutions-careers-R70446?s=gh-internships-2027) | Utah Remote Work | 2026-12-15 |
+| Northrop Grumman | [2027 Cyber Systems Engineer Intern - Roy UT](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10249471?s=gh-internships-2027) | United States-Utah-Roy | 2026-12-15 |
+| Intel | [Software Engineer Undergraduate Intern](https://zapply.jobs/l/d/workday-intel-external-JR0290009?s=gh-internships-2027) | US, Oregon, Hillsboro | 2026-12-15 |
 | RTX | [Part-Time Software Engineer Co-op(Remote)](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01883451?s=gh-internships-2027) | CO-AURORA-S77 | 2026-12-15 |
 | RTX | [Part time Software Engineer Co-op (Remote)](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01883452?s=gh-internships-2027) | CO-AURORA-S75 | 2026-12-15 |
-| Freddie Mac | [Software Engineering and Data Intern - Summer 2027](https://zapply.jobs/l/d/workday-freddiemac-external-JR17892?s=gh-internships-2027) | McLean, VA | 2026-12-15 |
 | Leidos | [Missile Systems Engineer Intern](https://zapply.jobs/l/d/workday-leidos-external-R-00199060?s=gh-internships-2027) | Huntsville, AL | 2026-12-15 |
-| Intel | [Software Engineer Undergraduate Intern](https://zapply.jobs/l/d/workday-intel-external-JR0290009?s=gh-internships-2027) | US, Oregon, Hillsboro | 2026-12-15 |
-| Oshkosh Corporation | [Supplier Quality Engineer Intern](https://zapply.jobs/l/d/workday-oshkoshcorporation-oshkosh-R50855?s=gh-internships-2027) | Oshkosh, Wisconsin, United States | 2026-12-15 |
-| HP Inc | [Software Internship Roles - HP Solutions (HPS)](https://zapply.jobs/l/d/workday-hp-externalcareersite-3167906?s=gh-internships-2027) | Spring Texas United States | 2026-12-15 |
 | KLA | [Software Engineering Intern – Tooling Analytics & Automation](https://zapply.jobs/l/d/workday-kla-search-2643517?s=gh-internships-2027) | Ann Arbor, MI | 2026-12-15 |
-| Baxter International | [Intern - Software Systems Engineer](https://zapply.jobs/l/d/workday-baxter-baxter-JR-214592?s=gh-internships-2027) | Raleigh, North Carolina | 2026-12-15 |
 | Skydio | [Camera Systems Engineering Intern - Summer 2027](https://zapply.jobs/l/d/ashby-skydio-d0434556-f668-45f5-a20f-8cebc9565a52?s=gh-internships-2027) | San Mateo, California, United... | 2026-12-15 |
 | Northrop Grumman | [2027 Software Engineer Intern - Baltimore MD](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10264008?s=gh-internships-2027) | United States-Maryland-Linthicum | 2026-12-15 |
 | Twitch Interactive, Inc. | [Software Engineering Intern](https://zapply.jobs/l/d/amazon-b3bc4ee2-482c-4181-adeb-4cb1474737e2?s=gh-internships-2027) | San Francisco, CA | 2026-12-15 |
@@ -258,48 +209,58 @@ one list.
 | Amperesand | [Quality Engineering Internship Spring 2027](https://zapply.jobs/l/d/greenhouse-amperesand-4548479009?s=gh-internships-2027) | Reno, Nevada, United States | 2026-12-15 |
 | Skydio | [Wireless Software Engineer Intern - Summer 2027](https://zapply.jobs/l/d/ashby-skydio-2282be30-b1b5-41d5-b0b3-d72215338639?s=gh-internships-2027) | San Mateo, California, United... | 2026-12-15 |
 | Xcimer Energy | [Summer 2027 Internship - Systems Engineering](https://zapply.jobs/l/d/lever-xcimer-90cbe0ea-243b-452a-b132-5806fdcf0e84?s=gh-internships-2027) | Denver, CO | 2026-12-15 |
-| RTX | [Software Engineering Co-op (Fall/Spring 2027)](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01872683?s=gh-internships-2027) | IA-CEDAR RAPIDS | 2026-12-15 |
 | Instacart | [Machine Learning Engineer, PhD Intern](https://zapply.jobs/l/d/greenhouse-instacart-8487902?s=gh-internships-2027) | United States - Remote | 2026-12-15 |
+| CVS Health | [Medicare Business Analytics Corporate Internship – Summer 2027 (Undergraduate)](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1052378?s=gh-internships-2027) | CT - Hartford | 2026-12-15 |
+| CVS Health | [Analytics Consulting Services Corporate Internship – Summer 2027 (Undergraduate)](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1110959?s=gh-internships-2027) | IL - Northbrook | 2026-12-15 |
+| Genentech | [2027 Summer Intern - AI Biology & Translation, Data Science & Statistics](https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-131986?s=gh-internships-2027) | South San Francisco | 2026-12-15 |
+| M&T Bank | [2027 Corporate Summer Internship Program- Mortgage Servicing Analytics](https://zapply.jobs/l/d/workday-mtb-campus-R92326?s=gh-internships-2027) | Amherst, NY | 2026-12-15 |
+| Home Depot | [2027 Summer Internship - Data Science & Analytics](https://zapply.jobs/l/d/workday-homedepot-careerdepot-Req191968?s=gh-internships-2027) | STORE SUPPORT | 2026-12-15 |
+| Moog | [Intern, IT Computer Science - Data Analytics](https://zapply.jobs/l/d/workday-moog-moog-external-career-site-R-26-21766?s=gh-internships-2027) | Buffalo, NY | 2026-12-15 |
+| Radiance Technologies | [2027 Modeling, Analytics, & Simulation Sciences (MASS) Engineer Intern](https://zapply.jobs/l/d/workday-radiancetech-radiance-external-HR102441?s=gh-internships-2027) | Beavercreek, OH | 2026-12-15 |
+| Radiance Technologies | [2027 Modeling, Analytics, & Simulation Sciences (MASS) Engineer Intern](https://zapply.jobs/l/d/workday-radiancetech-radiance-external-HR102438?s=gh-internships-2027) | Beavercreek, OH | 2026-12-15 |
+| Radiance Technologies | [2027 Modeling, Analytics, & Simulation Sciences (MASS) Engineer Intern](https://zapply.jobs/l/d/workday-radiancetech-radiance-external-HR102440?s=gh-internships-2027) | Beavercreek, OH | 2026-12-15 |
 | Lockheed Martin | [Data Engineer-Intern](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478360352?s=gh-internships-2027) | Virtual Two, CO | 2026-12-15 |
 | Lockheed Martin | [Data Engineer- Intern](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478360115?s=gh-internships-2027) | Colorado Springs, CO | 2026-12-15 |
+| Intel | [Agentic AI - Data Science & Analytics (Graduate Intern)](https://zapply.jobs/l/d/workday-intel-external-JR0290044?s=gh-internships-2027) | US, Oregon, Hillsboro | 2026-12-15 |
+| NVIDIA | [Applied Physics ML Research Intern - Summer 2027](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2031239?s=gh-internships-2027) | US, CA, Santa Clara | 2026-12-15 |
 | Red Bull | [2027 Internship, Summer - Data Science](https://zapply.jobs/l/d/sr-RedBull-744000167090889?s=gh-internships-2027) | Morristown, NJ | 2026-12-15 |
-| Crowe | [AI Engineering Intern](https://zapply.jobs/l/d/workday-crowe-external-careers-R-51782?s=gh-internships-2027) | Chicago IL USA | 2026-12-15 |
-| Crowe | [Data Analytics Developer Intern](https://zapply.jobs/l/d/workday-crowe-external-careers-R-71041?s=gh-internships-2027) | Chicago IL USA | 2026-12-15 |
-| Crowe | [Machine Learning Intern](https://zapply.jobs/l/d/workday-crowe-external-careers-R-71005?s=gh-internships-2027) | Chicago, IL | 2026-12-15 |
-| Bloom Energy | [Procurement Data Analyst Intern](https://zapply.jobs/l/d/workday-bloomenergy-bloomenergycareers-JR-26063?s=gh-internships-2027) | San Jose, California | 2026-12-15 |
+| Booz Allen Hamilton | [University, 2027 Summer Games Data Scientist Intern - Atlanta, GA](https://zapply.jobs/l/d/workday-bah-bah-jobs-R0248140?s=gh-internships-2027) | Atlanta, GA | 2026-12-15 |
 | CIBC | [2027 Summer Intern  Data Science and Reporting](https://zapply.jobs/l/d/workday-cibc-search-2620124?s=gh-internships-2027) | Chicago, IL | 2026-12-15 |
 | T-Mobile | [Summer 2027 AI Engineering Internship](https://zapply.jobs/l/d/workday-tmobile-external-REQ384737?s=gh-internships-2027) | Bellevue, Washington | 2026-12-15 |
 | T-Mobile | [Summer 2027 AI Engineering Internship](https://zapply.jobs/l/d/workday-tmobile-external-REQ384639?s=gh-internships-2027) | Bellevue, Washington | 2026-12-15 |
-| Baxter International | [Intern - Commercial Analytics](https://zapply.jobs/l/d/workday-baxter-baxter-JR-214598?s=gh-internships-2027) | Deerfield, Illinois | 2026-12-15 |
-| Analog Devices | [AI/ML Research Intern, Physical Intelligence (PhD)](https://zapply.jobs/l/d/workday-analogdevices-external-R269545?s=gh-internships-2027) | MA Boston | 2026-12-15 |
-| Booz Allen Hamilton | [University, 2027 Summer Games Data Scientist Intern - Atlanta, GA](https://zapply.jobs/l/d/workday-bah-bah-jobs-R0248140?s=gh-internships-2027) | Atlanta, GA | 2026-12-15 |
 | Leidos | [Business Systems AI Intern](https://zapply.jobs/l/d/workday-leidos-external-R-00199000?s=gh-internships-2027) | 6314 Remote/Teleworker US | 2026-12-15 |
 | Boston Scientific | [Supplier Engineering Internship](https://zapply.jobs/l/d/eightfold-bostonscientific-563602813620654?s=gh-internships-2027) | United States  US-MN-Arden Hills | 2026-12-15 |
 | Lockheed Martin | [Electrical Engineering Intern](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478042280?s=gh-internships-2027) | Littleton, CO | 2026-12-15 |
 | Olsson | [Civil Engineering Internship - Rail Traffic](https://zapply.jobs/l/d/greenhouse-olsson-5511437008?s=gh-internships-2027) | Irvine, CA | 2026-12-15 |
-| Viavi Solutions | [Engineering Intern - MS Level](https://zapply.jobs/l/d/workday-viavisolutions-careers-260005459?s=gh-internships-2027) | Bothell, WA USA | 2026-12-15 |
+| Marmon Holdings | [Process Engineering Intern](https://zapply.jobs/l/d/workday-marmon-marmon-internships-JR0000047380?s=gh-internships-2027) | Mt. Pleasant, TX | 2026-12-15 |
+| NVIDIA | [Materials Testing and Validation Intern, Liquid Cooling Lab - Summer 2027](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2031621?s=gh-internships-2027) | US, CA, Santa Clara | 2026-12-15 |
+| Oshkosh Corporation | [Advanced Manufacturing Intern](https://zapply.jobs/l/d/workday-oshkoshcorporation-oshkosh-R49614?s=gh-internships-2027) | McConnellsburg, Pennsylvania,... | 2026-12-15 |
+| Oshkosh Corporation | [Mechanical Engineer Intern](https://zapply.jobs/l/d/workday-oshkoshcorporation-oshkosh-R52016?s=gh-internships-2027) | Oshkosh, Wisconsin, United States | 2026-12-15 |
+| BorgWarner | [Engineering Intern - Powdered Metal Manfacturing](https://zapply.jobs/l/d/workday-borgwarner-borgwarner-careers-R2026-4874?s=gh-internships-2027) | Livonia - Michigan - USA | 2026-12-15 |
+| Motorola Solutions | [Upgrade Operations Engineering Intern - Summer 2027](https://zapply.jobs/l/d/workday-motorolasolutions-careers-R71548?s=gh-internships-2027) | Greater Chicago Area, More... | 2026-12-15 |
+| Trinzic | [Mechanical Engineer Summer Intern](https://zapply.jobs/l/d/workday-trinzic-trinzic-careers-R3002124?s=gh-internships-2027) | Greenbelt, Maryland | 2026-12-15 |
+| Nidec | [Electrical Engineering Intern](https://zapply.jobs/l/d/workday-nidec-nidec-R0018875?s=gh-internships-2027) | North... | 2026-12-15 |
+| AeroVironment | [Electrical Engineering Intern](https://zapply.jobs/l/d/workday-avav-avav-9633?s=gh-internships-2027) | Moorpark, CA | 2026-12-15 |
+| RTX | [Electrical Engineering Intern (Summer 2027)(Onsite)](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01890554?s=gh-internships-2027) | CT-EAST HARTFORD-G | 2026-12-15 |
+| ASML | [Internship - Mechanical Engineer](https://zapply.jobs/l/d/workday-asml-asmlext1-J-00360020?s=gh-internships-2027) | Wilton, CT, USA | 2026-12-15 |
+| Amentum | [Mechanical Engineering Intern - Summer 2027](https://zapply.jobs/l/d/workday-pae-amentum-careers-R0178240?s=gh-internships-2027) | TN-Oak Ridge | 2026-12-15 |
+| Northrop Grumman | [2027 Network Automation Intern](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10262921?s=gh-internships-2027) | United... | 2026-12-15 |
+| Northrop Grumman | [2027 Mechanical or Facilities Engineering Intern- Commerce CA](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10264189?s=gh-internships-2027) | United States-California-Commerce | 2026-12-15 |
+| Northrop Grumman | [2027 Mechanical Engineer Intern – Woodland Hills CA](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10249483?s=gh-internships-2027) | United... | 2026-12-15 |
 | RTX | [Plant Engineering Intern (Summer 2027)](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01893041?s=gh-internships-2027) | CT-WINDSOR LOCKS-B1 | 2026-12-15 |
 | RTX | [Electrical Engineer Intern (Summer 2027)(Onsite)](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01865484?s=gh-internships-2027) | MN-BURNSVILLE-WEST | 2026-12-15 |
-| Brunswick | [Mercury Marine: Software Controls Engineering Intern](https://zapply.jobs/l/d/workday-brunswick-search-JR-051436?s=gh-internships-2027) | Fond du Lac, WI | 2026-12-15 |
-| Clarios | [OE Quality Intern - Florence, SC (Summer 2027)](https://zapply.jobs/l/d/workday-clarios-clarioscareers-WD51559?s=gh-internships-2027) | SC | 2026-12-15 |
-| BorgWarner | [Manufacturing Process Engineering Intern (Year-Round)](https://zapply.jobs/l/d/workday-borgwarner-borgwarner-careers-R2026-4913?s=gh-internships-2027) | Kokomo Technical | 2026-12-15 |
-| Moog | [Intern, Electrical Engineering](https://zapply.jobs/l/d/workday-moog-moog-external-career-site-R-26-21567?s=gh-internships-2027) | Buffalo, NY | 2026-12-15 |
-| Eversource Energy | [2027 Summer P&C Engineering Intern (CT)](https://zapply.jobs/l/d/workday-eversource-externalsite-R-032773?s=gh-internships-2027) | Berlin, CT | 2026-12-15 |
-| KION Group | [Quality Intern](https://zapply.jobs/l/d/workday-kiongroup-kiongroup-JR-0099334?s=gh-internships-2027) | Grand Rapids, MI, United States | 2026-12-15 |
-| KION Group | [Controls Engineering Intern/Co-op](https://zapply.jobs/l/d/workday-kiongroup-kiongroup-JR-0095911?s=gh-internships-2027) | Grand Rapids, MI, United States | 2026-12-15 |
+| Johnson Controls | [Digital Engineering Intern](https://zapply.jobs/l/d/workday-jci-jci-WD30286512?s=gh-internships-2027) | New Freedom-Pennsylvania-United... | 2026-12-15 |
 | ColdQuanta | [Summer 2027 Mechanical Engineering Intern](https://zapply.jobs/l/d/workable-coldquanta-5A1FD11CDA?s=gh-internships-2027) | Louisville, Colorado | 2026-12-15 |
 | ColdQuanta | [Summer 2027 Opto-Mechanical Engineer Intern](https://zapply.jobs/l/d/workable-coldquanta-175ACD2F04?s=gh-internships-2027) | Louisville, Colorado | 2026-12-15 |
 | WSP | [Water Resources Engineering Intern- Summer 2027](https://zapply.jobs/l/d/oracle-wsp-100727?s=gh-internships-2027) | Las Vegas, NV, United States | 2026-12-15 |
 | WSP | [Civil Engineering Intern- Spring 2027](https://zapply.jobs/l/d/oracle-wsp-101219?s=gh-internships-2027) | Boston, MA, United States | 2026-12-15 |
 | WSP | [Structural Engineering Intern- Summer 2027](https://zapply.jobs/l/d/oracle-wsp-101249?s=gh-internships-2027) | New York, NY, United States | 2026-12-15 |
 | Stantec | [Structural Engineering Intern - Mining (Summer 2027)](https://zapply.jobs/l/d/oracle-hdhl-1009205?s=gh-internships-2027) | Bakersfield, CA, United States | 2026-12-15 |
-| Texas Instruments | [Applications Engineering Intern](https://zapply.jobs/l/d/oracle-texas-instruments-25017537?s=gh-internships-2027) | Dallas, TX, United States | 2026-12-15 |
 | onsemi | [Summer 2027 - Device and Layout Engineering Intern](https://zapply.jobs/l/d/oracle-onsemi-2506291?s=gh-internships-2027) | Scottsdale, AZ, United States | 2026-12-15 |
 | onsemi | [Summer 2027 Mask Design Automation Intern](https://zapply.jobs/l/d/oracle-onsemi-2507474?s=gh-internships-2027) | Allen, TX, United States | 2026-12-15 |
+| Texas Instruments | [Applications Engineering Intern](https://zapply.jobs/l/d/oracle-texas-instruments-25017537?s=gh-internships-2027) | Dallas, TX, United States | 2026-12-15 |
 | Cisco | [Mechanical Engineer II (Co-op) - United States](https://zapply.jobs/l/d/phenom-cisco-2026912?s=gh-internships-2027) | Maynard, Massachusetts | 2026-12-15 |
 | Leidos | [FPGA Engineer Intern](https://zapply.jobs/l/d/workday-leidos-external-R-00198750?s=gh-internships-2027) | Arlington, VA | 2026-12-15 |
-| Johnson Controls | [Digital Engineering Intern](https://zapply.jobs/l/d/workday-jci-jci-WD30286512?s=gh-internships-2027) | New Freedom-Pennsylvania-United... | 2026-12-15 |
-| Johnson Controls | [Air Cooled Chiller Engineering Intern](https://zapply.jobs/l/d/workday-jci-jci-WD30287314?s=gh-internships-2027) | New Freedom-Pennsylvania-United... | 2026-12-15 |
 | Danaher | [Computer Systems Validation Intern](https://zapply.jobs/l/d/workday-danaher-danaherjobs-R1316905?s=gh-internships-2027) | Fargo, North Dakota, United States | 2026-12-15 |
 | ABB | [Quality Intern](https://zapply.jobs/l/d/workday-abb-external-career-page-JR00052688?s=gh-internships-2027) | USA, NJ, Hackettstown | 2026-12-15 |
 | ABB | [Manufacturing Engineering Intern](https://zapply.jobs/l/d/workday-abb-external-career-page-JR00052686?s=gh-internships-2027) | USA, AR, Jonesboro | 2026-12-15 |
@@ -309,35 +270,40 @@ one list.
 | Oscar Health | [Technical Product Manager Intern](https://zapply.jobs/l/d/greenhouse-oscar-8484122?s=gh-internships-2027) | New York, New York, United States | 2026-12-15 |
 | Eaton | [Co-op: Design Engineer Fall 2027](https://zapply.jobs/l/d/eightfold-eaton-687240740625?s=gh-internships-2027) | Jackson, Mississippi, USA, 39206 | 2026-12-15 |
 | Microsoft | [Research Intern - AI GPU Optimization for Inference](https://zapply.jobs/l/d/microsoft-200071344?s=gh-internships-2027) | Redmond, Washington, United States | 2026-12-15 |
+| Copart | [Technology Product Analyst Intern](https://zapply.jobs/l/d/workday-copart-copart-JR113316?s=gh-internships-2027) | Dallas, TX - Headquarters | 2026-12-15 |
+| Carnegie Mellon University | [Undergraduate Research Intern - College of Engineering - Department of Biomedical Engineering](https://zapply.jobs/l/d/workday-cmu-cmu-2025457?s=gh-internships-2027) | Pittsburgh, PA | 2026-12-15 |
 | Renesas Electronics | [Mixed-Signal System Design Intern](https://zapply.jobs/l/d/sr-RenesasElectronics-744000167244609?s=gh-internships-2027) | Morrisville, North Carolina | 2026-12-15 |
-| AstraZeneca | [Summer 2027 ADC Design and Mechanistic Modeling PhD Intern](https://zapply.jobs/l/d/workday-astrazeneca-careers-R-266534?s=gh-internships-2027) | Cambridge Kendall SQ - MA | 2026-12-15 |
-| Genentech | [2027 Summer Machine Learning Scientist Intern - AI for Drug Discovery (AIDD)](https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-130852?s=gh-internships-2027) | South San Francisco | 2026-12-15 |
-| Adobe | [2027 Intern - Design Program Manager, Internal Communications](https://zapply.jobs/l/d/workday-adobe-external-experienced-R173608?s=gh-internships-2027) | Seattle | 2026-12-15 |
-| Baxter International | [UI/UX Industrial Design Co-op](https://zapply.jobs/l/d/workday-baxter-baxter-JR-213561?s=gh-internships-2027) | Batesville, Indiana | 2026-12-15 |
-| Booz Allen Hamilton | [University - Summer 2027 - Quantum Research Intern](https://zapply.jobs/l/d/workday-bah-bah-jobs-R0250129?s=gh-internships-2027) | Washington, DC | 2026-12-15 |
-| TJX | [Product Development Design Internship](https://zapply.jobs/l/d/phenom-tjx-REQ180685?s=gh-internships-2027) | Framingham, Massachusetts | 2026-12-15 |
-| Fortive | [Industrial Design Intern](https://zapply.jobs/l/d/oracle-fortive-11496?s=gh-internships-2027) | Everett, WA, United States | 2026-12-15 |
-| Microsoft | [Research Intern - Data Accelerator Pathfinding](https://zapply.jobs/l/d/microsoft-200071087?s=gh-internships-2027) | Hillsboro, Oregon, United States | 2026-12-15 |
 | Johnson Controls | [Compressor Design Engineer Intern](https://zapply.jobs/l/d/workday-jci-jci-WD30287752?s=gh-internships-2027) | New Freedom-Pennsylvania-United... | 2026-12-15 |
+| Booz Allen Hamilton | [University - Summer 2027 - Quantum Research Intern](https://zapply.jobs/l/d/workday-bah-bah-jobs-R0250129?s=gh-internships-2027) | Washington, DC | 2026-12-15 |
+| Fortive | [Industrial Design Intern](https://zapply.jobs/l/d/oracle-fortive-11496?s=gh-internships-2027) | Everett, WA, United States | 2026-12-15 |
+| TJX | [Product Development Design Internship](https://zapply.jobs/l/d/phenom-tjx-REQ180685?s=gh-internships-2027) | Framingham, Massachusetts | 2026-12-15 |
+| Microsoft | [Research Intern - Data Accelerator Pathfinding](https://zapply.jobs/l/d/microsoft-200071087?s=gh-internships-2027) | Hillsboro, Oregon, United States | 2026-12-15 |
 | Salesforce | [Summer 2027 Intern - Product Marketing, Missionforce](https://zapply.jobs/l/d/workday-salesforce-external-career-site-JR369152?s=gh-internships-2027) | California - San Francisco | 2026-12-15 |
-| Eight Sleep | [Design Intern (New York)](https://zapply.jobs/l/d/ashby-eightsleep-7a4e9c54-8d46-4577-922a-8f7398b711aa?s=gh-internships-2027) | New York City | 2026-12-15 |
+| NVIDIA | [Global Communications Intern- Summer 2027](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2030497?s=gh-internships-2027) | US, CA, Santa Clara | 2026-12-15 |
+| NVIDIA | [Global Marketing Intern- Summer 2027](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2030498?s=gh-internships-2027) | US, CA, Santa Clara | 2026-12-15 |
+| NVIDIA | [Marketing Communications Intern- Local AI Summer 2027](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2030499?s=gh-internships-2027) | US, CA, Santa Clara | 2026-12-15 |
+| Nelnet | [Accounting and Finance Intern](https://zapply.jobs/l/d/workday-nelnet-mynelnet-R23518?s=gh-internships-2027) | Lincoln, NE | 2026-12-15 |
+| RaceTrac | [Supply Chain Intern](https://zapply.jobs/l/d/workday-racetrac-ssc-R10021027?s=gh-internships-2027) | 200 Galleria Parkway SE Suite... | 2026-12-15 |
+| Trane Technologies | [2027 Marketing Intern](https://zapply.jobs/l/d/workday-tranetechnologies-trane-technologies-car-JR-7597?s=gh-internships-2027) | Davidson North Carolina | 2026-12-15 |
+| Trane Technologies | [2027 Accounting and Finance Intern](https://zapply.jobs/l/d/workday-tranetechnologies-trane-technologies-car-JR-7603?s=gh-internships-2027) | Davidson North Carolina | 2026-12-15 |
+| TransUnion | [Business Operations Internship - Summer 2027](https://zapply.jobs/l/d/workday-transunion-transunion-19043782?s=gh-internships-2027) | Chicago, Illinois | 2026-12-15 |
 | Anduril | [2027 Program Manager Intern](https://zapply.jobs/l/d/greenhouse-andurilindustries-5286702007?s=gh-internships-2027) | Honolulu, Hawaii, United States | 2026-12-15 |
+| Daimler Truck | [Supply Chain Artificial Intelligence & Digital Transformation Intern](https://zapply.jobs/l/d/workday-dtna-dtna-external-DT-21054?s=gh-internships-2027) | Portland, OR US | 2026-12-15 |
+| Daimler Truck | [Aftermarket Procurement Intern](https://zapply.jobs/l/d/workday-dtna-dtna-external-DT-21103?s=gh-internships-2027) | Portland, OR US | 2026-12-15 |
+| Avis Budget Group | [Accelerate - Marketing Intern, Paid Media - Summer 2027](https://zapply.jobs/l/d/workday-avisbudget-abg-careers-R0191819?s=gh-internships-2027) | 379 Interpace Pkwy, Parsippany,... | 2026-12-15 |
+| RTX | [Global Supply Chain Intern](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01894939?s=gh-internships-2027) | CT-EAST HARTFORD-ETC | 2026-12-15 |
+| Motorola Solutions | [Public Safety Product Operations Intern - Summer 2027 Internship](https://zapply.jobs/l/d/workday-motorolasolutions-careers-R70225?s=gh-internships-2027) | Chicago, IL, More... | 2026-12-15 |
+| Bristol Myers Squibb | [Devens Fall Co-Op (Supply Chain / Operational Excellence/ Quality Compliance)](https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1609599?s=gh-internships-2027) | Devens - MA - US | 2026-12-15 |
+| ASML | [Internship - Industrial Engineer / Supply Chain](https://zapply.jobs/l/d/workday-asml-asmlext1-J-00359463?s=gh-internships-2027) | San Diego, CA, USA | 2026-12-15 |
+| GE Vernova | [GE Vernova Finance Intern - Summer 2027](https://zapply.jobs/l/d/workday-gevernova-vernova-externalsite-R5062114?s=gh-internships-2027) | Wilmington NC USA | 2026-12-15 |
+| GE Vernova | [GE Vernova Gas Power Supply Chain & Manufacturing  Internship/Co-op – Summer 2027 (Bangor, Maine)](https://zapply.jobs/l/d/workday-gevernova-vernova-externalsite-R5056308?s=gh-internships-2027) | Bangor | 2026-12-15 |
 | RTX | [Digital Technologies Project Management Office Operations Intern (Summer 2027)](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01884834?s=gh-internships-2027) | IA-CEDAR RAPIDS | 2026-12-15 |
-| Crowe | [Risk Intern](https://zapply.jobs/l/d/workday-crowe-external-careers-R-71052?s=gh-internships-2027) | Chicago, IL | 2026-12-15 |
-| Comcast | [Spring 2027 Accounting Intern](https://zapply.jobs/l/d/workday-comcast-comcast-careers-R449815?s=gh-internships-2027) | PA - Philadelphia | 2026-12-15 |
-| AeroVironment | [Finance Intern](https://zapply.jobs/l/d/workday-avav-avav-9606?s=gh-internships-2027) | Simi Valley, CA | 2026-12-15 |
-| Axos Bank | [Accounting Intern](https://zapply.jobs/l/d/workday-axos-axos-JR6097?s=gh-internships-2027) | — | 2026-12-15 |
-| BorgWarner | [HR Intern](https://zapply.jobs/l/d/workday-borgwarner-borgwarner-careers-R2026-3968?s=gh-internships-2027) | Auburn Hills - Michigan - USA | 2026-12-15 |
-| Oshkosh Corporation | [Finance Intern](https://zapply.jobs/l/d/workday-oshkoshcorporation-oshkosh-R52699?s=gh-internships-2027) | Oshkosh, Wisconsin, United States | 2026-12-15 |
-| GlobalFoundries | [Global Supply Chain Intern, S&OP (Summer 2027)](https://zapply.jobs/l/d/workday-globalfoundries-external-JR-2604480?s=gh-internships-2027) | USA - Texas - Austin | 2026-12-15 |
-| KION Group | [Service Solution Consulting Intern](https://zapply.jobs/l/d/workday-kiongroup-kiongroup-JR-0100227?s=gh-internships-2027) | Grand Rapids, MI, United States | 2026-12-15 |
 | Ascension | [Supply Chain Field Operations Intern](https://zapply.jobs/l/d/phenom-ascension-2026-465204?s=gh-internships-2027) | Detroit, MI | 2026-12-15 |
 | Lockheed Martin | [Supply Chain Management Intern](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478497686?s=gh-internships-2027) | Fort Worth, TX | 2026-12-15 |
 | Veolia Environnement SA | [Plant Operations Intern-Water Technologies](https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000167027196?s=gh-internships-2027) | Taylor, TX | 2026-12-15 |
 | Applied Materials | [Summer 2027 Supply Chain Materials Project Manager Intern- Master's (Austin, TX)](https://zapply.jobs/l/d/workday-amat-external-R2627069?s=gh-internships-2027) | Austin,TX | 2026-12-15 |
 | Applied Materials | [Summer 2027 Supply Chain Materials Project Manager Intern- Master's (Santa Clara, CA)](https://zapply.jobs/l/d/workday-amat-external-R2627074?s=gh-internships-2027) | Santa Clara,CA | 2026-12-15 |
 | Rubrik | [Legal AI Extern, Winter 2027](https://zapply.jobs/l/d/greenhouse-rubrik-8473767?s=gh-internships-2027) | Palo Alto, CA | 2026-12-15 |
-| Johnson Controls | [Controls Tech Intern](https://zapply.jobs/l/d/workday-jci-jci-WD30286956?s=gh-internships-2027) | Columbia-South Carolina-United... | 2026-12-15 |
 | Samsung Research America Internship | [2027 Summer Intern, Open Innovation, Visual Display Partnerships](https://zapply.jobs/l/d/greenhouse-samsungresearchamericainternship-8981435002?s=gh-internships-2027) | 665 Clyde Avenue, Mountain... | 2026-12-15 |
 | AbbVie | [2027 Global Patient Safety Advanced Capabilities & AI Acceleration Intern](https://zapply.jobs/l/d/sr-AbbVie-3743990017463056?s=gh-internships-2027) | North Chicago, IL | 2026-12-15 |
 | Lockheed Martin | [Technical Engineering - Intern](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477103414?s=gh-internships-2027) | Beaufort, SC | 2026-12-15 |
@@ -346,14 +312,58 @@ one list.
 | Clarity Innovations | [VR/RE Engineer Intern](https://zapply.jobs/l/d/greenhouse-clarityinnovates-5327575007?s=gh-internships-2027) | Herndon, VA | 2026-12-15 |
 | Olsson | [Student Internship - Telecommunications AutoCAD Drafting](https://zapply.jobs/l/d/greenhouse-olsson-5511612008?s=gh-internships-2027) | Lincoln, NE | 2026-12-15 |
 | Lockheed Martin | [Contracts Mgmt Asc - Intern](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478382779?s=gh-internships-2027) | Fort Worth, TX | 2026-12-15 |
-| Red Bull | [2027 Internship, Summer - Youth Programs Marketing](https://zapply.jobs/l/d/sr-RedBull-744000167091081?s=gh-internships-2027) | Harrison, NJ | 2026-12-15 |
-| Red Bull | [2027 Internship, Summer - Box Office](https://zapply.jobs/l/d/sr-RedBull-744000167091189?s=gh-internships-2027) | Harrison, NJ | 2026-12-15 |
-| Red Bull | [2027 Internship, Summer - Sales and Service](https://zapply.jobs/l/d/sr-RedBull-744000167089245?s=gh-internships-2027) | Harrison, NJ | 2026-12-15 |
-| Thornton Tomasetti | [Structural Engineer Intern](https://zapply.jobs/l/d/workday-tt-thorntontomasetti-R7718?s=gh-internships-2027) | Boston, MA, USA | 2026-12-15 |
-| Thornton Tomasetti | [Structrual Engineer Intern](https://zapply.jobs/l/d/workday-tt-thorntontomasetti-R7629?s=gh-internships-2027) | Boston, MA, USA | 2026-12-15 |
-| Graco | [Manufacturing Operation Technology Co-op (May- December 2027)](https://zapply.jobs/l/d/workday-graco-graco-careers-R0023574?s=gh-internships-2027) | Rogers, Minnesota, USA | 2026-12-15 |
-| Symbotic | [Intern- Buyer](https://zapply.jobs/l/d/workday-symbotic-symbotic-R8448?s=gh-internships-2027) | USA Wilmington,  MA - | 2026-12-15 |
-| Symbotic | [Intern- Customer Success](https://zapply.jobs/l/d/workday-symbotic-symbotic-R8234?s=gh-internships-2027) | USA Wilmington,  MA - | 2026-12-15 |
+| BlackRock | [2027 Quantitative Masters Internship Program - Sales & Relationship Management - Institutional...](https://zapply.jobs/l/d/workday-blackrock-blackrock-professional-R266475?s=gh-internships-2027) | Chicago, IL | 2026-12-15 |
+| Symbotic | [Intern- Automation Maintenance Technician](https://zapply.jobs/l/d/workday-symbotic-symbotic-R8790?s=gh-internships-2027) | USA Manchester, PA | 2026-12-15 |
+| University of Texas at Austin | [Part-Time Intern](https://zapply.jobs/l/d/workday-utaustin-utstaff-R_00047726?s=gh-internships-2027) | PORT ARANSAS, TX | 2026-12-15 |
+| Trinzic | [Planetary Sampling Automation Development Internship](https://zapply.jobs/l/d/workday-trinzic-trinzic-careers-R3002285?s=gh-internships-2027) | Moffett Field, California | 2026-12-15 |
+| SWBC | [IT Intern - Business Continuity & Disaster Recovery (Spring 2027)](https://zapply.jobs/l/d/workday-swbc-swbccareers-R0015917?s=gh-internships-2027) | San Antonio, TX | 2026-12-15 |
+| NVIDIA | [Heat Recovery and Acoustics Intern - Summer 2027](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2031619?s=gh-internships-2027) | US, CA, Santa Clara | 2026-12-15 |
+| NVIDIA | [Industrial Automation and Simulation Intern, Omniverse Product Management - Summer 2027](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2030977?s=gh-internships-2027) | US, CA, Santa Clara | 2026-12-15 |
+| Live Nation | [Brand Partnerships Intern](https://zapply.jobs/l/d/workday-livenation-lnexternalsite-JR-94960?s=gh-internships-2027) | Beverly Hills, CA | 2026-12-15 |
+| Invesco | [Early Career Intern – Offensive Security](https://zapply.jobs/l/d/workday-invesco-ivz-R-16145?s=gh-internships-2027) | Houston, Texas | 2026-12-15 |
+| Morgan Stanley | [Intern](https://zapply.jobs/l/d/workday-ms-external-JR047510?s=gh-internships-2027) | Chicago, Illinois, United... | 2026-12-15 |
+| Genentech | [Intern](https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-131322?s=gh-internships-2027) | South San Francisco | 2026-12-15 |
+| Genentech | [Clinical Pharmacology Intern](https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-130862?s=gh-internships-2027) | South San Francisco | 2026-12-15 |
+| Aerospace Corporation | [2027 Sensor Modeling and Simulation Engineer Grad Intern](https://zapply.jobs/l/d/workday-aero-external-R017482?s=gh-internships-2027) | Chantilly, VA | 2026-12-15 |
+| ASML | [Internship - Diagnostics and Data Intelligence](https://zapply.jobs/l/d/workday-asml-asmlext1-J-00361195?s=gh-internships-2027) | Austin, TX, USA | 2026-12-15 |
+| NREL | [Undergraduate/Graduate Intern (year-round) –Chemical Engineering/Biomass conversion/Catalytic...](https://zapply.jobs/l/d/workday-nrel-nlr-R14725?s=gh-internships-2027) | Golden, CO | 2026-12-15 |
+| NREL | [Graduate Year Round Intern  - Agentic SI for Power System EMT Modeling and Simulations](https://zapply.jobs/l/d/workday-nrel-nlr-R14674?s=gh-internships-2027) | Golden, CO | 2026-12-15 |
+| M&T Bank | [2027 Corporate Summer Internship Program- Banking Services: Insurance Services](https://zapply.jobs/l/d/workday-mtb-campus-R92510?s=gh-internships-2027) | Buffalo, NY | 2026-12-15 |
+| M&T Bank | [2027 Corporate Summer Internship Program- Banking Services: Print  Services](https://zapply.jobs/l/d/workday-mtb-campus-R92509?s=gh-internships-2027) | Buffalo, NY | 2026-12-15 |
+| RaceTrac | [Strategic Sourcing Intern](https://zapply.jobs/l/d/workday-racetrac-ssc-R10021024?s=gh-internships-2027) | 200 Galleria Parkway SE Suite... | 2026-12-15 |
+| Trane Technologies | [Controls Engineer Co-op](https://zapply.jobs/l/d/workday-tranetechnologies-trane-technologies-car-JR-21542?s=gh-internships-2027) | Grand Rapids, Michigan | 2026-12-15 |
+| Manulife | [Summer Intern 2027 - Fixed Income Intern](https://zapply.jobs/l/d/workday-manulife-mfcjh-jobs-JR26120326?s=gh-internships-2027) | Boston, Massachusetts | 2026-12-15 |
+| ICF | [2027 Summer Intern, Program Operations (Atlanta, GA; South Carolina)](https://zapply.jobs/l/d/workday-icf-icfexternal-career-site-R2603472?s=gh-internships-2027) | Atlanta, GA | 2026-12-15 |
+| CACI | [Cyber Security Intern - Summer 2027](https://zapply.jobs/l/d/workday-caci-external-336141?s=gh-internships-2027) | Sterling, VA, US | 2026-12-15 |
+| Clarios | [Product Engineering: Modeling Intern (Summer 2027)](https://zapply.jobs/l/d/workday-clarios-clarioscareers-WD49904?s=gh-internships-2027) | WI | 2026-12-15 |
+| Avis Budget Group | [Accelerate - eCommerce Intern - Summer 2027](https://zapply.jobs/l/d/workday-avisbudget-abg-careers-R0191820?s=gh-internships-2027) | 379 Interpace Pkwy, Parsippany,... | 2026-12-15 |
+| Bloom Energy | [Sales Development Analyst Intern](https://zapply.jobs/l/d/workday-bloomenergy-bloomenergycareers-JR-25272?s=gh-internships-2027) | San Jose, California | 2026-12-15 |
+| Bloom Energy | [Structured Finance Summer Associate (MBA Intern)](https://zapply.jobs/l/d/workday-bloomenergy-bloomenergycareers-JR-25367?s=gh-internships-2027) | San Jose, California | 2026-12-15 |
+| Arch Capital Group | [Professional Liability Underwriting Intern](https://zapply.jobs/l/d/workday-archgroup-careers-R26_1052?s=gh-internships-2027) | Chicago, IL United States of... | 2026-12-15 |
+| Axos Bank | [Legal Intern](https://zapply.jobs/l/d/workday-axos-axos-JR6114?s=gh-internships-2027) | — | 2026-12-15 |
+| Moderna | [2027 Co-Op, Technical Development](https://zapply.jobs/l/d/workday-modernatx-m-tx-R20404?s=gh-internships-2027) | Norwood, Massachusetts,... | 2026-12-15 |
+| Marvell | [Switch Architecture Intern, MS - Summer 2027](https://zapply.jobs/l/d/workday-marvell-marvellcareers-2604422?s=gh-internships-2027) | Santa Clara, CA | 2026-12-15 |
+| Draper | [Contracts Closeout Intern (Summer 2027)](https://zapply.jobs/l/d/workday-draper-draper-careers-JR003269?s=gh-internships-2027) | Cambridge, MA | 2026-12-15 |
+| Draper | [Contracts Intern (Summer 2027)](https://zapply.jobs/l/d/workday-draper-draper-careers-JR003270?s=gh-internships-2027) | Cambridge, MA | 2026-12-15 |
+| Motorola Solutions | [Upgrade Operations Engineering 2027 Intern](https://zapply.jobs/l/d/workday-motorolasolutions-careers-R71544?s=gh-internships-2027) | Greater Chicago Area, More... | 2026-12-15 |
+| Generac | [Intern Engineering](https://zapply.jobs/l/d/workday-generac-external-JR16473?s=gh-internships-2027) | Waukesha, WI - USA | 2026-12-15 |
+| Cardinal Health | [Nuclear Pharmacy Summer Intern](https://zapply.jobs/l/d/workday-cardinalhealth-ext-20191670?s=gh-internships-2027) | Indianapolis, IN | 2026-12-15 |
+| AstraZeneca | [Summer 2027 Lab Operations & Insights Intern](https://zapply.jobs/l/d/workday-astrazeneca-careers-R-266653?s=gh-internships-2027) | Cambridge Kendall SQ - MA | 2026-12-15 |
+| FactSet | [Client Solutions Internship - New York, Summer 2027](https://zapply.jobs/l/d/workday-factset-factsetcareers-R32706?s=gh-internships-2027) | New York, NY, USA | 2026-12-15 |
+| The Travelers Companies | [Claim Professional Development Program Internship (CPDP Intern)](https://zapply.jobs/l/d/workday-travelers-external-R-52831?s=gh-internships-2027) | NV - Las Vegas | 2026-12-15 |
+| The Travelers Companies | [Claim Professional Development Program Internship (CPDP Intern)](https://zapply.jobs/l/d/workday-travelers-external-R-52592?s=gh-internships-2027) | CA - Rancho Cordova | 2026-12-15 |
+| Philips | [Intern - R&D NPI Intern, Disposables – San Diego, CA – 2027](https://zapply.jobs/l/d/workday-philips-jobs-and-careers-590830?s=gh-internships-2027) | San Diego, California, United... | 2026-12-15 |
+| Bristol Myers Squibb | [Spring Co-op, Early Talent Engagement](https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1609617?s=gh-internships-2027) | United States US | 2026-12-15 |
+| Bristol Myers Squibb | [Reference Standard and Critical Reagents Scientist Co-Op](https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1609598?s=gh-internships-2027) | New Brunswick - NJ - US | 2026-12-15 |
+| Baker Hughes | [Engineering & Technology - Summer 2027 Opportunities](https://zapply.jobs/l/d/workday-bakerhughes-bakerhughes-R169853?s=gh-internships-2027) | NV-MINDEN | 2026-12-15 |
+| Merck & Co. | [2027 Future Talent Program – Manufacturing and Reliability Engineering Co-Op](https://zapply.jobs/l/d/workday-msd-searchjobs-R422487?s=gh-internships-2027) | USA - Pennsylvania - West Point | 2026-12-15 |
+| Merck & Co. | [2027 Future Talent Program - Value and Implementation Outcomes Research Oncology - Co-op](https://zapply.jobs/l/d/workday-msd-searchjobs-R426937?s=gh-internships-2027) | New Jersey Rahway | 2026-12-15 |
+| Merck & Co. | [2027 Future Talent Program -  Global SQM Intern](https://zapply.jobs/l/d/workday-msd-searchjobs-R413659?s=gh-internships-2027) | Pennsylvania West Point | 2026-12-15 |
+| Micron Technology | [Intern - TSE, DRAM](https://zapply.jobs/l/d/workday-micron-external-JR120137?s=gh-internships-2027) | Boise, ID - Main Site | 2026-12-15 |
+| Micron Technology | [Intern - HIG PSE Component Validation](https://zapply.jobs/l/d/workday-micron-external-JR119814?s=gh-internships-2027) | Boise, ID - Main Site | 2026-12-15 |
+| ASML | [Internship - Finance Analyst](https://zapply.jobs/l/d/workday-asml-asmlext1-J-00358071?s=gh-internships-2027) | Wilton, CT, USA | 2026-12-15 |
+| ASML | [Internship - Sequence Engineer](https://zapply.jobs/l/d/workday-asml-asmlext1-J-00360399?s=gh-internships-2027) | Wilton, CT, USA | 2026-12-15 |
+| Baxter International | [Intern, R&D](https://zapply.jobs/l/d/workday-baxter-baxter-JR-215117?s=gh-internships-2027) | Round Lake, Illinois | 2026-12-15 |
 | Infleqtion | [Software Engineer Intern](https://apply.workable.com/coldquanta/j/762CA7A812/apply?utm_source=Simplify&ref=Simplify) | Madison, WI | 2026-12-15 |
 | ↳ | [Software Engineer Intern](https://apply.workable.com/coldquanta/j/C9C9A6A200/apply?utm_source=Simplify&ref=Simplify) | Boulder, CO | 2026-12-15 |
 | Celestica | [Student Intern - Software & Hardware Engineer](https://careers.celestica.com/job/Austin-Student-Intern,-Software-&-Hardware-Engineer-TX-73301/1450863433/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Austin, TX | 2026-12-15 |
@@ -368,7 +378,6 @@ one list.
 | ↳ | [Software Development/Engineer Intern](https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Software-Development-Engineer-Intern---Summer-2027_334752?utm_source=Simplify&ref=Simplify) | Remote in USA | 2026-12-15 |
 | Air Space Intelligence | [Software Engineer Intern](https://jobs.ashbyhq.com/airspace-intelligence.com/210a7893-d9e1-4f75-9efb-cbe7879ed018/application?embed=true&utm_source=Simplify&ref=Simplify) | Boston, MA | 2026-12-15 |
 | Commonwealth of Massachusetts | [AI Engineering Co-op Intern](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007U1&utm_source=Simplify&ref=Simplify) | Boston, MA | 2026-12-15 |
-| Crocs | [Applied AI Intern](https://careers-crocsinc.jobs.hr.cloud.sap/job/Broomfield-Applied-AI-Intern-CO-80021/1458018500/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Broomfield, CO | 2026-12-15 |
 | Staples | [Marketing Technology Software Engineer Intern](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/77119?utm_source=Simplify&ref=Simplify) | Framingham, MA | 2026-12-15 |
 | 🔥 Tesla | [Content Integration Engineer Intern - Vehicle Firmware](https://www.tesla.com/careers/search/job/292993?utm_source=Simplify&ref=Simplify) | Palo Alto, CA | 2026-12-15 |
 | CoServ | [Software Engineer Intern](https://recruiting2.ultipro.com/DEN1011DCEC/JobBoard/2615a3dd-3aa5-47ba-9a80-f7725d698200/OpportunityDetail?opportunityId=31b9ba4d-8cea-43a7-b825-09cc347d1d2b&utm_source=Simplify&ref=Simplify) | Corinth, TX | 2026-12-15 |
@@ -379,12 +388,17 @@ one list.
 | Ascend Learning | [Software Engineer Intern](https://ascendlearning.jobs.hr.cloud.sap/job/Leawood-Intern-Software-Engineering-KS-66211/1433027500/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Leawood, KS | 2026-12-15 |
 | NetJets | [Software Engineer Intern](https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineering-Intern-(NJUS)-OH-43219/1426878200/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Columbus, OH | 2026-12-15 |
 | ↳ | [Software Engineer Intern](https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineering-Intern-(NJUS)-OH-43219/1426880100/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Columbus, OH | 2026-12-15 |
-| Frazer-Nash Consultancy | [Data Science & Software Engineer Intern](https://apply.workable.com/frazer-nash-15/j/BD645E702D/apply?utm_source=Simplify&ref=Simplify) | Leatherhead, UK | 2026-12-15 |
 | Carnival Corporation | [Ecommerce Product Intern](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14404?utm_source=Simplify&ref=Simplify) | Fort Lauderdale, FL | 2026-12-15 |
 | QTS | [Associate Product Owner Intern](https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-GA-Duluth/Summer-2027-Internship--Associate-Product-Owner_R2026-2713?utm_source=Simplify&ref=Simplify) | Duluth, GA | 2026-12-15 |
 | 🔥 NVIDIA | [Industrial Automation and Simulation Intern - Omniverse Product Management](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Industrial-Automation-and-Simulation-Intern--Omniverse-Product-Management---Summer-2027_JR2030977?utm_source=Simplify&ref=Simplify) | Canada; Santa Clara, CA; United States | 2026-12-15 |
 | GE Vernova | [Product Management Leadership Program Intern](https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Schenectady/Product-Management-Leadership-Program---Summer-Internship_R5061936-2?utm_source=Simplify&ref=Simplify) | Schenectady, NY | 2026-12-15 |
 | ↳ | [Product Management Leadership Program Intern](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Schenectady/Product-Management-Leadership-Program---Summer-Internship_R5061936-3?utm_source=Simplify&ref=Simplify) | Schenectady, NY | 2026-12-15 |
+| 🔥 Microsoft | [Applied Scientist Intern - Spoken-Language Text Generation 🎓](https://apply.careers.microsoft.com/careers/job/1970393557138179?utm_source=Simplify&ref=Simplify) | Cambridge, UK | 2026-12-15 |
+| ↳ | [Applied Scientist Intern - Robust Multi-Person Detection 🎓](https://apply.careers.microsoft.com/careers/job/1970393557138162?utm_source=Simplify&ref=Simplify) | Cambridge, UK | 2026-12-15 |
+| Lands' End | [Master's Level Intern - Data Science & AI 🎓](https://recruiting2.ultipro.com/lan1015lande/JobBoard/0f579f73-6154-4f97-bd67-af9997c0dc18/OpportunityDetail?opportunityId=2b0dc50a-5138-4ca6-81bc-cd73b9e9e97e&utm_source=Simplify&ref=Simplify) | Dodgeville, WI | 2026-12-15 |
+| Whisker | [Machine Learning Engineer Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4734206?utm_source=Simplify&ref=Simplify) | Auburn Hills, MI | 2026-12-15 |
+| Siemens | [Graduate Research and Software Development Intern - Ops-Sw 🎓](https://siemens.avature.net/en_US/externaljobs/JobDetail/533027?utm_source=Simplify&ref=Simplify) | Livonia, MI | 2026-12-15 |
+| Red Bull | [Data Science Intern](https://jobs.smartrecruiters.com/RedBull/744000167090889?utm_source=Simplify&ref=Simplify) | Morristown, NJ | 2026-12-15 |
 | Celestica | [Engineering Data Analytics Intern](https://careers.celestica.com/job/Toronto-Student-Intern,-Engineering-Data-Analytics-ON/1460684533/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-15 |
 | ↳ | [Student Intern - Analytics Centre of Excellence](https://careers.celestica.com/job/Toronto-Student-Intern,-Analytics-Centre-of-Excellence-ON/1456506333/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-15 |
 | Tahoe Therapeutics | [Machine Learning Research Intern](https://jobs.lever.co/tahoebio-ai/8c201ed5-7ee1-4fdf-aa6b-fa8efb43c336/apply?utm_source=Simplify&ref=Simplify) | South SF | 2026-12-15 |
@@ -392,7 +406,7 @@ one list.
 | Royal Bank of Canada | [Procurement Analyst Intern](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer_R-0000194533-1?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-15 |
 | 🔥 NVIDIA | [Applied Physics ML Research Intern - Summer 2027 🎓](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Physics-ML-Research-Intern---Summer-2027_JR2031239?utm_source=Simplify&ref=Simplify) | Canada; Santa Clara, CA; United States | 2026-12-15 |
 | M&T Bank | [Corporate Summer Internship Program - Mortgage Servicing Analytics Intern](https://mtb.wd5.myworkdayjobs.com/Campus/job/Amherst-NY/XMLNAME-2027-Corporate-Summer-Internship-Program--Mortgage-Servicing-Analytics_R92326?utm_source=Simplify&ref=Simplify) | Amherst, NY | 2026-12-15 |
-| 🔥 CrowdStrike | [Rev Ops Launch Intern - Summer 2027](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Rev-Ops-Launch-Intern--Summer-2027-_R30625?utm_source=Simplify&ref=Simplify) | Sunnyvale, CA | 2026-12-15 |
+| CrowdStrike | [Rev Ops Launch Intern (Summer 2027)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Rev-Ops-Launch-Intern--Summer-2027-_R30625) | USA - Sunnyvale, CA | 2026-12-15 |
 | Barclays | [Customer and Digital Data Science Intern](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Canary-Wharf-1-Churchill-Place/XMLNAME-2027-Customer-and-Digital---Data-Science-Summer-Internship-Programme-London_JR-0000129301?utm_source=Simplify&ref=Simplify) | London, UK | 2026-12-15 |
 | Avis Budget Group | [Ecommerce Intern](https://avisbudget.wd1.myworkdayjobs.com/abg_careers/job/379-Interpace-Pkwy-Parsippany-07054/Accelerate---eCommerce-Intern---Summer-2027_R0191820-1?utm_source=Simplify&ref=Simplify) | Parsippany-Troy Hills, NJ | 2026-12-15 |
 | ASML | [Diagnostics and Data Intelligence Intern - Diagnostics and Data Intelligence](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Austin-TX-USA/Internship---Diagnostics-and-Data-Intelligence_J-00361195?utm_source=Simplify&ref=Simplify) | Austin, TX | 2026-12-15 |
@@ -401,19 +415,15 @@ one list.
 | 7-Eleven | [Robotics Engineer Intern](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Robotics-Engineering-Intern_R26_5977?utm_source=Simplify&ref=Simplify) | Irving, TX | 2026-12-15 |
 | Scotiabank | [Canadian Banking – Technology & Analysis Co-op Intern](https://jobs.scotiabank.com/job/Toronto-Canadian-Banking-Technology-&-Analysis-InternshipCo-op-Summer-2027-ON/608957617/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-15 |
 | ↳ | [Wealth Management Data Analytics Internship/Co-op](https://jobs.scotiabank.com/job/Toronto-Wealth-Management-Data-Analytics-InternshipCo-op-Summer-2027-ON/608855217/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-15 |
-| BioMarin | [AI Data Scientist Intern](https://jobs.jobvite.com/biomarin/job/oPHcBfw3?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify) | Remote in USA | 2026-12-15 |
-| City of Woodstock | [GIS Co-op](https://cityofwoodstock.applytojob.com/apply/CXjqL8YrxD/GIS-Coop-Student-up-To-2-Vacancies?utm_source=Simplify&ref=Simplify) | Woodstock, ON, Canada | 2026-12-15 |
-| Quest Analytics | [Data Engineer Intern - Summer 2027](https://jobs.lever.co/questanalytics/1ae59516-1e3c-4206-b9c5-9b6bf79b63c0/apply?utm_source=Simplify&ref=Simplify) | Overland Park, KS | 2026-12-15 |
-| Medpace | [Data Engineer Intern](https://careers.medpace.com/jobs/14444?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Cincinnati, OH | 2026-12-15 |
-| Johns Hopkins Applied Physics Laboratory | [Quantum Computing Research Intern](https://careers.jhuapl.edu/jobs/61483?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Laurel, MD | 2026-12-15 |
-| Tiffany & Co. | [Global Retail Client Experience Intern](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64174?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-15 |
 | Investment Company Institute | [Statistical Research Intern](https://workforcenow.adp.com/job?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&jobId=9201314858975_6&utm_source=Simplify&ref=Simplify) | Washington, DC | 2026-12-15 |
 | Scotiabank | [Global Banking and Markets Intern Co-op - Global Analytic Financial Engineering - GAFE](https://jobs.scotiabank.com/job/Toronto-Global-Banking-and-Markets-Global-Analytic-Financial-Engineering-(GAFE)-InternCo-op-Summer-2027-ON/608771917/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-15 |
-| Point72 | [Macro Data Analyst Intern](https://boards.greenhouse.io/point72/jobs/8985097002?utm_source=Simplify&ref=Simplify) | London, UK | 2026-12-15 |
+| RFA Engineering | [Software Engineer Intern](https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=1037753a-6f29-4796-93b0-ca64925643cc&utm_source=Simplify&ref=Simplify) | Dubuque, IA | 2026-12-15 |
+| Renesas Electronics | [Embedded Electronics Intern](https://jobs.smartrecruiters.com/RenesasElectronics/744000167214530?utm_source=Simplify&ref=Simplify) | Bourne End, UK | 2026-12-15 |
 | Infleqtion | [Test Automation Engineer Intern](https://apply.workable.com/coldquanta/j/22DA2E4F8D/apply?utm_source=Simplify&ref=Simplify) | Louisville, CO | 2026-12-15 |
 | ↳ | [Quantum Physicist Intern](https://apply.workable.com/coldquanta/j/084601DB2C/apply?utm_source=Simplify&ref=Simplify) | Madison, WI | 2026-12-15 |
 | ↳ | [QGG Intern](https://apply.workable.com/coldquanta/j/7AB448C2A1/apply?utm_source=Simplify&ref=Simplify) | Louisville, KY | 2026-12-15 |
-| ↳ | [Embedded Systems Intern - Distributed Online Decoders 🎓](https://apply.workable.com/coldquanta/j/27D1E1EC6A/apply?utm_source=Simplify&ref=Simplify) | Madison, WI; Chicago, IL; Louisville, CO | 2026-12-15 |
+| Twenty-Six Defense | [Electrical Engineer Intern](https://jobs.dayforcehcm.com/en-US/twentysixd/ESACAREERSITE/jobs/10753?utm_source=Simplify&ref=Simplify) | Roanoke, VA | 2026-12-15 |
+| Infleqtion | [Embedded Systems Intern - Distributed Online Decoders 🎓](https://apply.workable.com/coldquanta/j/27D1E1EC6A/apply?utm_source=Simplify&ref=Simplify) | Madison, WI; Chicago, IL; Louisville, CO | 2026-12-15 |
 | ↳ | [Embedded Systems Intern - Hardware Acceleration for QEC 🎓](https://apply.workable.com/coldquanta/j/588EF5FDD7/apply?utm_source=Simplify&ref=Simplify) | Madison, WI; Chicago, IL; Louisville, CO | 2026-12-15 |
 | ↳ | [Embedded Systems Intern - Time-Sensitive Networks](https://apply.workable.com/coldquanta/j/08C5925B21/apply?utm_source=Simplify&ref=Simplify) | Madison, WI; Chicago, IL; Louisville, CO | 2026-12-15 |
 | Nokia | [Photonic Test Co-op](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42685?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-15 |
@@ -423,13 +433,17 @@ one list.
 | 🔥 Tesla | [Embedded Software Engineer Intern - High Voltage Systems](https://www.tesla.com/careers/search/job/283996?utm_source=Simplify&ref=Simplify) | Palo Alto, CA | 2026-12-15 |
 | 🔥 Microsoft | [Research Intern - Data Accelerator Pathfinding 🎓](https://apply.careers.microsoft.com/careers/job/1970393557138196?utm_source=Simplify&ref=Simplify) | Hillsboro, OR; Mountain View, CA; United States | 2026-12-15 |
 | DMC Engineering | [Test Systems Engineer Intern](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5510719008?utm_source=Simplify&ref=Simplify) | Seattle, WA | 2026-12-15 |
+| Walker Consultants | [Structural Engineering Internship - Summer 2027](https://www.builtinseattle.com/job/structural-engineering-internship-summer-2027/13608241) | Bellevue, Washington | 2026-12-15 |
+| AHBL | [Intern - Structural Engineering](https://www.builtinseattle.com/job/intern-structural-engineering/13562190) | — | 2026-12-15 |
+| AHBL | [Intern - Structural Engineering](https://www.builtinseattle.com/job/intern-structural-engineering/13562108) | Seattle, Washington | 2026-12-15 |
 | Coffman Engineers, Inc. | [Structural Engineering Intern](https://www.builtinseattle.com/job/structural-engineering-intern/13550724) | Seattle, Washington | 2026-12-15 |
 | Hypertherm | [Graduate Intern - Software Security](https://www.builtinseattle.com/job/graduate-intern-software-security/12153776) | — | 2026-12-15 |
 | Hazen and Sawyer | [Structural Engineering Intern](https://www.builtinseattle.com/job/structural-engineering-intern/13487888) | Seattle, Washington | 2026-12-15 |
 | Thornton Tomasetti | [Structural Engineer Intern](https://www.builtinseattle.com/job/structural-engineer-intern/13427718) | Seattle, Washington | 2026-12-15 |
 | Moffatt & Nichol | [Waterfront Structural Engineering Internship - Summer 2027](https://www.builtinseattle.com/job/waterfront-structural-engineering-internship-summer-2027/13415199) | Seattle, Washington | 2026-12-15 |
 | Holmes | [Structural Engineering Intern](https://www.builtinseattle.com/job/structural-engineering-intern/13404717) | Seattle, Washington | 2026-12-15 |
-| Rakuten Group, Inc. | [Intern - Software Engineer, AI User Experience](https://www.builtinseattle.com/job/intern-software-engineer-ai-user-experience/11782559) | Bellevue, Washington | 2026-12-15 |
+| PayPal | [Data Science Intern](https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639) | Chennai, Tamil Nadu, India | 2026-12-15 |
+| CrowdStrike | [Threat Intelligence Launch Intern (Summer 2027)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Arlington-VA/Threat-Intelligence-Launch-Intern--Summer-2027-_R30616) | USA - Arlington, VA | 2026-12-15 |
 | Point72 | [Macro Data Analyst Internship](https://boards.greenhouse.io/point72/jobs/8985097002?gh_jid=8985097002) | London, UK | 2026-12-14T07:17:28-05:00 |
 | Xscape Photonics | [Firmware Development Intern](https://go.vansh.nyc/20m?s=y) | Santa Clara, CA | 2026-12-14 |
 | WSP | [Data Science Intern](https://go.vansh.nyc/213?s=y) | Exton, PA | 2026-12-14 |
@@ -441,9 +455,11 @@ one list.
 | Tampa International Forest Products | [AI & Business Systems Development Intern](https://go.vansh.nyc/1ZJ?s=y) | Tampa, FL | 2026-12-14 |
 | Synopsys | [AI Engineer Intern](https://go.vansh.nyc/20v?s=y) | Sunnyvale, CA | 2026-12-14 |
 | STARKEY DE MÉXICO S.A. DE C.V. | [Software Engineer Intern](https://go.vansh.nyc/20u?s=y) | Eden Prairie, MN | 2026-12-14 |
+| Smartsheet Job Ads | [Revenue Operations Analytics Intern](https://go.vansh.nyc/22w?s=y) | Bellevue, WA | 2026-12-14 |
 | Skydio | [Wireless Software Engineer Intern](https://go.vansh.nyc/1ZW?s=y) | San Mateo, CA | 2026-12-14 |
 | Silna Health | [Applied AI Engineer Intern](https://go.vansh.nyc/21x?s=y) | New York, NY | 2026-12-14 |
-| Sephora | [eCommerce Engineering Intern](https://go.vansh.nyc/21k?s=y) | San Francisco, CA | 2026-12-14 |
+| Sephora | [AI Analyst Intern, Merchandising](https://go.vansh.nyc/22u?s=y) | San Francisco, CA | 2026-12-14 |
+| ↳ | [eCommerce Engineering Intern](https://go.vansh.nyc/21k?s=y) | San Francisco, CA | 2026-12-14 |
 | Scotiabank | [Global Banking and Markets Co-op, Global Analytic Financial Engineering (GAFE)](https://go.vansh.nyc/1ZQ?s=y) | Toronto, Canada | 2026-12-14 |
 | ↳ | [Data Analytics Co-op, Wealth Management](https://go.vansh.nyc/1ZC?s=y) | Toronto, Canada | 2026-12-14 |
 | Savannah River National Laboratory | [Undergraduate Software Developer Intern, ASPIRE 🇺🇸](https://go.vansh.nyc/21q?s=y) | Aiken, SC | 2026-12-14 |
@@ -473,6 +489,7 @@ one list.
 | Crocs | [Applied AI Intern](https://go.vansh.nyc/20w?s=y) | Broomfield, CO | 2026-12-14 |
 | CoServ | [Software Engineer Intern](https://go.vansh.nyc/20q?s=y) | Corinth, TX | 2026-12-14 |
 | Commonwealth of Massachusetts | [AI Engineering Co-op](https://go.vansh.nyc/20O?s=y) | Boston, MA | 2026-12-14 |
+| Catholic Charities Of The Archdiocese | [Development Analytics Intern, Fund Development](https://go.vansh.nyc/22k?s=y) | Houston, TX | 2026-12-14 |
 | CarMax | [Software Engineering Intern, HR Platform](https://go.vansh.nyc/21b?s=y) | Richmond, VA | 2026-12-14 |
 | ↳ | [Software Engineering & AI Intern](https://go.vansh.nyc/21c?s=y) | Richmond, VA | 2026-12-14 |
 | Capital One | [Backend Software Engineer Intern, Customer Acquisitions App Experience](https://go.vansh.nyc/201?s=y) | Toronto, Canada | 2026-12-14 |
@@ -491,13 +508,37 @@ one list.
 | ↳ | [Engineering Automation and AI Intern](https://go.vansh.nyc/20V?s=y) | San Diego, CA | 2026-12-14 |
 | ↳ | [FPGA Engineer Intern](https://go.vansh.nyc/20W?s=y) | San Diego, CA | 2026-12-14 |
 | Air Space Intelligence | [Software Engineer Intern](https://go.vansh.nyc/21y?s=y) | Boston, MA | 2026-12-14 |
-| General Motors | [2027 Summer Intern – Software Engineer, AV/AI Platform](https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202621696?s=gh-internships-2027) | 3 Locations | 2026-12-14 |
-| Lockheed Martin | [Systems Engineering Intern](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477855362?s=gh-internships-2027) | Sunnyvale, CA | 2026-12-14 |
-| General Atomics | [Intern - Mechanical Engineer](https://zapply.jobs/l/d/brassring-general-atomics-5238021?s=gh-internships-2027) | San Diego, California | 2026-12-14 |
-| AMETEK | [Franklin Mechanical Engineering Intern MA 02038](https://zapply.jobs/l/d/successfactors-ametek-1458446800?s=gh-internships-2027) | Franklin, US | 2026-12-14 |
-| AMETEK | [Franklin Electrical Engineering Intern MA 02038](https://zapply.jobs/l/d/successfactors-ametek-1458447100?s=gh-internships-2027) | Franklin, US | 2026-12-14 |
+| Snap | [Software Engineer Intern - Summer 2027](https://snapchat.wd1.myworkdayjobs.com/en-US/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI) | Los Angeles, CA +3 | 2026-12-14 |
+| Freddie Mac | [Software Engineering and Data Intern - Summer 2027](https://zapply.jobs/l/d/workday-freddiemac-external-JR17892?s=gh-internships-2027) | McLean, VA | 2026-12-14 |
+| HP Inc | [Software Internship Roles - HP Solutions (HPS)](https://zapply.jobs/l/d/workday-hp-externalcareersite-3167906?s=gh-internships-2027) | Spring Texas United States | 2026-12-14 |
+| Baxter International | [Intern - Software Systems Engineer](https://zapply.jobs/l/d/workday-baxter-baxter-JR-214592?s=gh-internships-2027) | Raleigh, North Carolina | 2026-12-14 |
+| RTX | [Software Engineering Co-op (Fall/Spring 2027)](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01872683?s=gh-internships-2027) | IA-CEDAR RAPIDS | 2026-12-14 |
+| Oshkosh Corporation | [Supplier Quality Engineer Intern](https://zapply.jobs/l/d/workday-oshkoshcorporation-oshkosh-R50855?s=gh-internships-2027) | Oshkosh, Wisconsin, United States | 2026-12-14 |
+| Crowe | [Data Analytics Developer Intern](https://zapply.jobs/l/d/workday-crowe-external-careers-R-71041?s=gh-internships-2027) | Chicago IL USA | 2026-12-14 |
+| Crowe | [Machine Learning Intern](https://zapply.jobs/l/d/workday-crowe-external-careers-R-71005?s=gh-internships-2027) | Chicago, IL | 2026-12-14 |
+| Crowe | [AI Engineering Intern](https://zapply.jobs/l/d/workday-crowe-external-careers-R-51782?s=gh-internships-2027) | Chicago IL USA | 2026-12-14 |
+| Bloom Energy | [Procurement Data Analyst Intern](https://zapply.jobs/l/d/workday-bloomenergy-bloomenergycareers-JR-26063?s=gh-internships-2027) | San Jose, California | 2026-12-14 |
+| Analog Devices | [AI/ML Research Intern, Physical Intelligence (PhD)](https://zapply.jobs/l/d/workday-analogdevices-external-R269545?s=gh-internships-2027) | MA Boston | 2026-12-14 |
+| Baxter International | [Intern - Commercial Analytics](https://zapply.jobs/l/d/workday-baxter-baxter-JR-214598?s=gh-internships-2027) | Deerfield, Illinois | 2026-12-14 |
+| Eversource Energy | [2027 Summer P&C Engineering Intern (CT)](https://zapply.jobs/l/d/workday-eversource-externalsite-R-032773?s=gh-internships-2027) | Berlin, CT | 2026-12-14 |
+| Viavi Solutions | [Engineering Intern - MS Level](https://zapply.jobs/l/d/workday-viavisolutions-careers-260005459?s=gh-internships-2027) | Bothell, WA USA | 2026-12-14 |
+| Moog | [Intern, Electrical Engineering](https://zapply.jobs/l/d/workday-moog-moog-external-career-site-R-26-21567?s=gh-internships-2027) | Buffalo, NY | 2026-12-14 |
+| KION Group | [Quality Intern](https://zapply.jobs/l/d/workday-kiongroup-kiongroup-JR-0099334?s=gh-internships-2027) | Grand Rapids, MI, United States | 2026-12-14 |
+| KION Group | [Controls Engineering Intern/Co-op](https://zapply.jobs/l/d/workday-kiongroup-kiongroup-JR-0095911?s=gh-internships-2027) | Grand Rapids, MI, United States | 2026-12-14 |
 | Ralliant | [Firmware Engineering Co-Op (Fall 2027)](https://zapply.jobs/l/d/oracle-ralliant-10505?s=gh-internships-2027) | Solon, OH, United States | 2026-12-14 |
+| General Atomics | [Intern - Mechanical Engineer](https://zapply.jobs/l/d/brassring-general-atomics-5238021?s=gh-internships-2027) | San Diego, California | 2026-12-14 |
+| Baxter International | [UI/UX Industrial Design Co-op](https://zapply.jobs/l/d/workday-baxter-baxter-JR-213561?s=gh-internships-2027) | Batesville, Indiana | 2026-12-14 |
+| AstraZeneca | [Summer 2027 ADC Design and Mechanistic Modeling PhD Intern](https://zapply.jobs/l/d/workday-astrazeneca-careers-R-266534?s=gh-internships-2027) | Cambridge Kendall SQ - MA | 2026-12-14 |
+| Eight Sleep | [Design Intern (New York)](https://zapply.jobs/l/d/ashby-eightsleep-7a4e9c54-8d46-4577-922a-8f7398b711aa?s=gh-internships-2027) | New York City | 2026-12-14 |
+| Crowe | [Risk Intern](https://zapply.jobs/l/d/workday-crowe-external-careers-R-71052?s=gh-internships-2027) | Chicago, IL | 2026-12-14 |
+| GlobalFoundries | [Global Supply Chain Intern, S&OP (Summer 2027)](https://zapply.jobs/l/d/workday-globalfoundries-external-JR-2604480?s=gh-internships-2027) | USA - Texas - Austin | 2026-12-14 |
+| Comcast | [Spring 2027 Accounting Intern](https://zapply.jobs/l/d/workday-comcast-comcast-careers-R449815?s=gh-internships-2027) | PA - Philadelphia | 2026-12-14 |
+| Axos Bank | [Accounting Intern](https://zapply.jobs/l/d/workday-axos-axos-JR6097?s=gh-internships-2027) | — | 2026-12-14 |
+| AeroVironment | [Finance Intern](https://zapply.jobs/l/d/workday-avav-avav-9606?s=gh-internships-2027) | Simi Valley, CA | 2026-12-14 |
+| KION Group | [Service Solution Consulting Intern](https://zapply.jobs/l/d/workday-kiongroup-kiongroup-JR-0100227?s=gh-internships-2027) | Grand Rapids, MI, United States | 2026-12-14 |
+| Oshkosh Corporation | [Finance Intern](https://zapply.jobs/l/d/workday-oshkoshcorporation-oshkosh-R52699?s=gh-internships-2027) | Oshkosh, Wisconsin, United States | 2026-12-14 |
 | Emerson Electric | [Human Resources Intern](https://zapply.jobs/l/d/oracle-emerson-electric-26013589?s=gh-internships-2027) | Round Rock, TX, United States | 2026-12-14 |
+| Frazer-Nash Consultancy | [Data Science & Software Engineer Intern](https://apply.workable.com/frazer-nash-15/j/BD645E702D/apply?utm_source=Simplify&ref=Simplify) | Leatherhead, UK | 2026-12-14 |
 | Toll Brothers | [Software Engineer Intern](https://jobs-tollbrothers.icims.com/jobs/26870/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify) | Fort Washington, PA | 2026-12-14 |
 | T-Mobile | [AI Engineer Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384737?utm_source=Simplify&ref=Simplify) | Bellevue, WA | 2026-12-14 |
 | ↳ | [AI Engineering Intern - IntentCX AI Agents Team](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384639?utm_source=Simplify&ref=Simplify) | Bellevue, WA | 2026-12-14 |
@@ -519,7 +560,6 @@ one list.
 | ↳ | [Quantitative Technology Services Co-op - Capital Markets](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months_R-0000195035-1?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-14 |
 | Northrop Grumman | [Software Engineer Intern](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Software-Engineer-Intern---Baltimore-MD_R10264008?utm_source=Simplify&ref=Simplify) | Linthicum Heights, MD | 2026-12-14 |
 | Mastercard | [Software Engineer Intern](https://mastercard.wd1.myworkdayjobs.com/Campus/job/Vancouver-Canada/Software-Engineer-Intern--Summer-2027---Vancouver--Canada_R-287620?utm_source=Simplify&ref=Simplify) | Vancouver, BC, Canada | 2026-12-14 |
-| Invenergy | [Applied AI Intern - Enterprise Analytics & AI](https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Applied-AI--Enterprise-Analytics---AI-_R11904-1?utm_source=Simplify&ref=Simplify) | Chicago, IL | 2026-12-14 |
 | Genentech | [Computational Sciences Intern - Center of Excellence 🎓](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Genentech-gRED-Computational-Sciences---Center-of-Excellence_202612-131742?utm_source=Simplify&ref=Simplify) | South SF | 2026-12-14 |
 | Freddie Mac | [Software Engineering and Data Intern](https://freddiemac.wd5.myworkdayjobs.com/External/job/McLean-VA/Software-Engineering-and-Data-Intern---Summer-2027_JR17892?utm_source=Simplify&ref=Simplify) | McLean, VA | 2026-12-14 |
 | Costco | [Costco Digital Services Intern - Payment Services](https://phf.tbe.taleo.net/phf02/ats/careers/v2/viewRequisition?org=COSTCO&cws=41&rid=11053&utm_source=Simplify&ref=Simplify) | Issaquah, WA | 2026-12-14 |
@@ -533,6 +573,12 @@ one list.
 | Royal Bank of Canada | [Student Intern - Product Delivery and Growth - Commercial Banking](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027-Student---Product-Delivery-and-Growth--Commercial-Banking_R-0000195028-1?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-14 |
 | ↳ | [Product Management Analyst Intern - Chief Data Office](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Product-Management-Analyst-Intern--4-Months-_R-0000194773?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-14 |
 | ↳ | [Product Management Analyst Intern - CDO](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Product-Management-Analyst-Intern--4-Months-_R-0000194773-1?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-14 |
+| BioMarin | [AI Data Scientist Intern](https://jobs.jobvite.com/biomarin/job/oPHcBfw3?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify) | Remote in USA | 2026-12-14 |
+| City of Woodstock | [GIS Co-op](https://cityofwoodstock.applytojob.com/apply/CXjqL8YrxD/GIS-Coop-Student-up-To-2-Vacancies?utm_source=Simplify&ref=Simplify) | Woodstock, ON, Canada | 2026-12-14 |
+| Quest Analytics | [Data Engineer Intern - Summer 2027](https://jobs.lever.co/questanalytics/1ae59516-1e3c-4206-b9c5-9b6bf79b63c0/apply?utm_source=Simplify&ref=Simplify) | Overland Park, KS | 2026-12-14 |
+| Medpace | [Data Engineer Intern](https://careers.medpace.com/jobs/14444?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Cincinnati, OH | 2026-12-14 |
+| Johns Hopkins Applied Physics Laboratory | [Quantum Computing Research Intern](https://careers.jhuapl.edu/jobs/61483?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Laurel, MD | 2026-12-14 |
+| Tiffany & Co. | [Global Retail Client Experience Intern](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64174?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-14 |
 | Workday | [Data Scientist Intern](https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/USA-CA-Pleasanton/Data-Scientist-Intern_JR-0112541?utm_source=Simplify&ref=Simplify) | Pleasanton, CA | 2026-12-14 |
 | 🔥 Snap | [Machine Learning Engineer Intern](https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Machine-Learning-Engineer-Intern--Summer-2027_H127SWEMLEI?utm_source=Simplify&ref=Simplify) | LA; Bellevue, WA; Sunnyvale, CA | 2026-12-14 |
 | Royal Bank of Canada | [Reference Data Analyst Intern](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/HALIFAX-Nova-Scotia-Canada/XMLNAME-2027-Summer---CDO--Reference-Data-Analyst-Intern--4-Months-_R-0000194994?utm_source=Simplify&ref=Simplify) | Bedford, NS, Canada | 2026-12-14 |
@@ -557,17 +603,16 @@ one list.
 | Rockwell Automation | [Robotics Research Co-op - Physical AI](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Physical-AI--Summer-2027-_R26-9110?utm_source=Simplify&ref=Simplify) | Waterloo, ON, Canada | 2026-12-14 |
 | ↳ | [Robotics Research Co-op - Physical AI](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Physical-AI--Summer-2027-_R26-9110-1?utm_source=Simplify&ref=Simplify) | Waterloo, ON, Canada | 2026-12-14 |
 | Kyowa Kirin | [Data & AI Intern](https://careers-kyowa-kirin.icims.com/jobs/3801/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify) | Marlow, UK | 2026-12-14 |
-| Invenergy | [Data Engineer Intern - Operations Engineering](https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Data-Engineering--Operations-Engineering-_R11546-1?utm_source=Simplify&ref=Simplify) | Chicago, IL | 2026-12-14 |
 | Global Partners | [IT Retail Level 2 Support Intern](https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/IT-Retail-L2-Support-Intern_R0032295-1?utm_source=Simplify&ref=Simplify) | Newton, MA | 2026-12-14 |
 | ↳ | [Data Science Intern](https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Science-Intern_R0032284?utm_source=Simplify&ref=Simplify) | Newton, MA | 2026-12-14 |
 | Genentech | [Machine Learning Scientist Intern - AI for Drug Discovery - AIDD 🎓](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Machine-Learning-Scientist-Intern---AI-for-Drug-Discovery--AIDD-_202612-130852?utm_source=Simplify&ref=Simplify) | South SF | 2026-12-14 |
 | ↳ | [Translational Pharmacokinetics & Pharmacodynamics Intern - Translational Pharmacokinetics & Pharmacodynamics - Development Sciences](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Translational-Pharmacokinetics---Pharmacodynamics--tPKPD----Development-Sciences_202612-131359?utm_source=Simplify&ref=Simplify) | South SF | 2026-12-14 |
 | ↳ | [2027 Summer Intern - Agentic AI for Drug Discovery 🎓](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AIBT-CsCoE--Agentic-AI-for-Drug-Discovery-_202612-131832?utm_source=Simplify&ref=Simplify) | SF | 2026-12-14 |
 | Bloom Energy | [Procurement Data Analyst Intern](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Procurement-Data-Analyst-Intern_JR-26063-1?utm_source=Simplify&ref=Simplify) | San Jose, CA | 2026-12-14 |
+| Point72 | [Macro Data Analyst Intern](https://boards.greenhouse.io/point72/jobs/8985097002?utm_source=Simplify&ref=Simplify) | London, UK | 2026-12-14 |
 | Parsons | [Computer Engineer Intern](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Computer-Engineer-Internship--Summer-2027-_R189637?utm_source=Simplify&ref=Simplify) | Huntsville, AL | 2026-12-14 |
 | ↳ | [Electrical Engineering Intern](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Electrical-Engineering-Intern---Summer-2027_R188919?utm_source=Simplify&ref=Simplify) | Huntsville, AL | 2026-12-14 |
 | General Dynamics Mission Systems | [Digital Engineering Intern](https://careers-gdms.icims.com/jobs/75273/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify) | Canonsburg, PA | 2026-12-14 |
-| T-Mobile | [Summer 2027 AI Engineering Internship](https://www.builtinseattle.com/job/summer-2027-ai-engineering-internship/13336995) | Bellevue, Washington | 2026-12-14 |
 | VIAVI Solutions | [Engineering Intern - MS Level](https://www.builtinseattle.com/job/engineering-intern-ms-level/13348353) | — | 2026-12-14 |
 | Workday | [Data Scientist Intern](https://go.vansh.nyc/20K?s=y) | Pleasanton, CA | 2026-12-13 |
 | University of South Florida | [Cybersecurity Analyst Student Assistant Intern](https://go.vansh.nyc/216?s=y) | Tampa, FL | 2026-12-13 |
@@ -602,10 +647,8 @@ one list.
 | Baxter International | [Commercial Analytics Intern](https://go.vansh.nyc/20R?s=y) | Deerfield, IL | 2026-12-13 |
 | ↳ | [Software Systems Engineer Intern](https://go.vansh.nyc/20S?s=y) | Raleigh, NC | 2026-12-13 |
 | ↳ | [R&D Software Intern](https://go.vansh.nyc/1ZH?s=y) | Raleigh, NC | 2026-12-13 |
-| Amazon | [Cloud Hardware Development Engineer Intern - Mechanical/Thermal - Annapurna Labs - 2027](https://www.amazon.jobs/jobs/10628679/apply) | Austin, TX | 2026-12-13 |
+| General Motors | [2027 Summer Intern – Software Engineer, AV/AI Platform](https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202621696?s=gh-internships-2027) | 3 Locations | 2026-12-13 |
 | Terranova | [Mechanical/Test Engineering Intern – Summer 2027](https://zapply.jobs/l/d/ashby-terranova-9839405f-c1f8-4a98-8801-0ec5bf603ccf?s=gh-internships-2027) | Berkeley | 2026-12-13 |
-| Stanley Black & Decker | [Engineering Intern, Materials – Summer 2027](https://zapply.jobs/l/d/workday-sbdinc-stanley-black-decker-career-site-REQ-1000052586?s=gh-internships-2027) | Towson, MD, United States | 2026-12-13 |
-| General Motors | [2027 Summer Intern - Warehouse Operations Intern](https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202619684?s=gh-internships-2027) | 3 Locations | 2026-12-13 |
 | Eaton | [Internship Program: Field Service Engineer](https://www.builtinseattle.com/job/internship-program-field-service-engineer/13226671) | Maryland | 2026-12-13 |
 | Vizo Financial Corporate Credit Union | [Software Development Intern](https://go.vansh.nyc/1Zt?s=y) | Middletown, PA; Remote; United States | 2026-12-12 |
 | United Imaging | [AI Engineer Intern](https://go.vansh.nyc/1Zg?s=y) | Bellevue, WA | 2026-12-12 |
@@ -615,78 +658,43 @@ one list.
 | DocuSign | [Software Engineer Intern 🛂](https://go.vansh.nyc/1YR?s=y) | Chicago, IL | 2026-12-12 |
 | CarMax | [Technology Intern, Auto Finance](https://go.vansh.nyc/1Zc?s=y) | Atlanta, GA | 2026-12-12 |
 | ↳ | [Technology Intern, Auto Finance Credit](https://go.vansh.nyc/1Z1?s=y) | Richmond, VA | 2026-12-12 |
-| Zebra | [2027 Summer Internship (US) - Software Engineer](https://zapply.jobs/l/d/workday-zebra-zebra-careers-JR103651?s=gh-internships-2027) | Lincolnshire, Illinois | 2026-12-12 |
-| The Clearing House | [Intern, Technology DevOps](https://zapply.jobs/l/d/workday-theclearinghouse-theclearinghouse-JR100248?s=gh-internships-2027) | New York Lower Manhattan | 2026-12-12 |
-| ASML | [Internship-EUV Software Engineer](https://zapply.jobs/l/d/workday-asml-asmlext1-J-00359439?s=gh-internships-2027) | San Diego, CA, USA | 2026-12-12 |
+| Amazon | [Cloud Hardware Development Engineer Intern - Mechanical/Thermal - Annapurna Labs - 2027](https://www.amazon.jobs/jobs/10628679/apply) | Austin, TX | 2026-12-12 |
 | Northrop Grumman | [2027  Software Engineer Intern - Chantilly VA](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263870?s=gh-internships-2027) | United States-Virginia-Chantilly | 2026-12-12 |
-| KLA | [Software Engineer Intern](https://zapply.jobs/l/d/workday-kla-search-2643014?s=gh-internships-2027) | Ann Arbor, MI | 2026-12-12 |
 | T-Mobile | [Summer 2027 Software Engineering Internship](https://zapply.jobs/l/d/workday-tmobile-external-REQ384171?s=gh-internships-2027) | Overland Park, Kansas | 2026-12-12 |
 | T-Mobile | [Summer 2027 Site Reliability Engineering Intern](https://zapply.jobs/l/d/workday-tmobile-external-REQ383621?s=gh-internships-2027) | Atlanta, Georgia | 2026-12-12 |
 | T-Mobile | [Summer 2027 Software Engineering Internship](https://zapply.jobs/l/d/workday-tmobile-external-REQ384375?s=gh-internships-2027) | Frisco, Texas | 2026-12-12 |
-| Carrier Global | [Building Automation Systems Engineer Intern - Summer](https://zapply.jobs/l/d/workday-carrier-jobs-30222065?s=gh-internships-2027) | CAI26: ALC - Chicago, 2400... | 2026-12-12 |
 | Motorola Solutions | [Software Engineer Cybersecurity Services - 2027 Summer Internship](https://zapply.jobs/l/d/workday-motorolasolutions-careers-R70364?s=gh-internships-2027) | Missouri, US Offsite, More... | 2026-12-12 |
 | Rescale | [Intern - Software Engineer, Agent Platform](https://zapply.jobs/l/d/ashby-rescale-e8cc3cce-efc0-4d25-82a1-da198842248f?s=gh-internships-2027) | Remote (United States) | 2026-12-12 |
 | Rocket Lab | [Flight Software Intern Summer 2027](https://zapply.jobs/l/d/greenhouse-rocketlab-8232634003?s=gh-internships-2027) | Long Beach, CA | 2026-12-12 |
-| Bristol Myers Squibb | [Data Science Intern (MS/PhD)-Summer 2027](https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1608664?s=gh-internships-2027) | Remote - United States - US | 2026-12-12 |
-| CME Group | [Applied AI Research Internship - Year Round](https://zapply.jobs/l/d/workday-cmegroup-cme-careers-35121?s=gh-internships-2027) | Chicago | 2026-12-12 |
-| Barry-Wehmiller | [Marketing Analytics Intern](https://zapply.jobs/l/d/workday-barrywehmiller-bwcareers-R023447?s=gh-internships-2027) | Green Bay, WI | 2026-12-12 |
-| Genentech | [2027 Summer Intern - Generative AI & Scientific Reasoning   AI for Biology Translation (AIBT)](https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-131185?s=gh-internships-2027) | South San Francisco | 2026-12-12 |
 | Atoms | [AI Research Intern (PhD)](https://zapply.jobs/l/d/greenhouse-atoms-8980507002?s=gh-internships-2027) | San Francisco, CA | 2026-12-12 |
 | Truveta | [ML PhD Intern - LLMs & Generative AI](https://zapply.jobs/l/d/greenhouse-truveta-6290567004?s=gh-internships-2027) | Seattle, WA | 2026-12-12 |
-| Toyota Research Institute | [Human-Centered AI Research Intern, Human Computer Interaction](https://zapply.jobs/l/d/lever-tri-84e8a9b2-9835-4e89-ab1a-f7915341237e?s=gh-internships-2027) | Los Altos, CA | 2026-12-12 |
-| Torch Technologies | [Electrical Engineering Intern – Summer 2027 – Returning Interns Only](https://zapply.jobs/l/d/workday-starfish-careers-R2285?s=gh-internships-2027) | Huntsville, AL | 2026-12-12 |
-| Torch Technologies | [Electrical Engineering Intern – Summer 2027 – Returning Interns Only](https://zapply.jobs/l/d/workday-starfish-careers-R2286?s=gh-internships-2027) | Huntsville, AL | 2026-12-12 |
-| AstraZeneca | [Biologics Engineering Intern – Multispecific Antibody Design and Characterization](https://zapply.jobs/l/d/workday-astrazeneca-careers-R-266439?s=gh-internships-2027) | Gaithersburg - MD | 2026-12-12 |
-| Clarios | [Manufacturing Engineering Intern - Tampa, FL (Summer 2027)](https://zapply.jobs/l/d/workday-clarios-clarioscareers-WD51689?s=gh-internships-2027) | FL | 2026-12-12 |
-| Clarios | [Engineering Intern - St Joseph, MO DC (Summer 2027)](https://zapply.jobs/l/d/workday-clarios-clarioscareers-WD51695?s=gh-internships-2027) | MO | 2026-12-12 |
-| Generac | [Operations Engineering Intern - Spring 2027](https://zapply.jobs/l/d/workday-generac-external-JR19047?s=gh-internships-2027) | Trenton, SC - USA | 2026-12-12 |
-| Generac | [Operations Engineering Intern](https://zapply.jobs/l/d/workday-generac-external-JR19046?s=gh-internships-2027) | Trenton, SC - USA | 2026-12-12 |
+| Stanley Black & Decker | [Engineering Intern, Materials – Summer 2027](https://zapply.jobs/l/d/workday-sbdinc-stanley-black-decker-career-site-REQ-1000052586?s=gh-internships-2027) | Towson, MD, United States | 2026-12-12 |
 | GE Vernova | [Engineering Intern - Power Conversion and Storage Summer 2027](https://zapply.jobs/l/d/workday-gevernova-vernova-externalsite-R5061655?s=gh-internships-2027) | Findlay Township | 2026-12-12 |
 | Base Power | [Electrical Engineering Intern](https://zapply.jobs/l/d/ashby-base-power-5b89ac7c-732a-460a-bf28-ed729ee057af?s=gh-internships-2027) | San Carlos, CA | 2026-12-12 |
 | Base Power | [Hardware Engineering Intern](https://zapply.jobs/l/d/ashby-base-power-805b2e2d-d067-4b40-8284-35d6f2a313a4?s=gh-internships-2027) | San Carlos, CA | 2026-12-12 |
-| Carrier Global | [Mechanical Engineering – Co-op](https://zapply.jobs/l/d/workday-carrier-jobs-30223795?s=gh-internships-2027) | CAV20: ALC - Virginia, 4948... | 2026-12-12 |
 | Vital Lyfe | [Mechanical Engineering Internship - Summer 2027](https://zapply.jobs/l/d/ashby-vital-lyfe-47fae5bd-29f1-4c67-ab09-071a34d5247a?s=gh-internships-2027) | Los Angeles - Greater Area | 2026-12-12 |
-| Analog Devices | [Design Evaluation Engineering Intern](https://zapply.jobs/l/d/workday-analogdevices-external-R267483?s=gh-internships-2027) | US, MA, Wilmington | 2026-12-12 |
 | Atoms | [Manufacturing Intern](https://zapply.jobs/l/d/greenhouse-atoms-8980570002?s=gh-internships-2027) | San Francisco, CA | 2026-12-12 |
 | Atoms | [Electrical Engineering Intern](https://zapply.jobs/l/d/greenhouse-atoms-8980582002?s=gh-internships-2027) | San Francisco, CA | 2026-12-12 |
 | RE/SPEC Inc. | [Student Geology/Engineering Intern](https://zapply.jobs/l/d/sr-RESPECInc-744000166718589?s=gh-internships-2027) | Cheyenne, WY | 2026-12-12 |
 | Boston Scientific | [Electrophysiology R&D Engineering Intern](https://zapply.jobs/l/d/eightfold-bostonscientific-563602813686577?s=gh-internships-2027) | United States  US-MN-Arden Hills | 2026-12-12 |
 | Boston Scientific | [Electrophysiology R&D Engineering Intern](https://zapply.jobs/l/d/eightfold-bostonscientific-563602813639456?s=gh-internships-2027) | United States  US-MN-Arden Hills | 2026-12-12 |
 | Micron Technology | [Intern - DRAM Test Structure Design and Layout Engineering](https://zapply.jobs/l/d/workday-micron-external-JR110341?s=gh-internships-2027) | Boise, ID - Main Site | 2026-12-12 |
-| Cboe | [UX Designer Intern](https://zapply.jobs/l/d/workday-cboe-external-career-cboe-R-4654?s=gh-internships-2027) | Chicago, IL | 2026-12-12 |
-| Intel | [Research PhD Intern - AI Systems](https://zapply.jobs/l/d/workday-intel-external-JR0289305?s=gh-internships-2027) | US, Oregon, Hillsboro | 2026-12-12 |
-| Genentech | [2027 Summer and Fall Intern - Scientific Reasoning & Agents, Prescient Design](https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-131027?s=gh-internships-2027) | South San Francisco | 2026-12-12 |
-| KLA | [Mechanical Design Engineer Intern](https://zapply.jobs/l/d/workday-kla-search-2643835?s=gh-internships-2027) | Milpitas, CA | 2026-12-12 |
-| Bose | [Audio Machine Learning Research Intern   Summer 2027](https://zapply.jobs/l/d/workday-boseallaboutme-bose-careers-R29455?s=gh-internships-2027) | US, MA - Framingham | 2026-12-12 |
 | Pinterest | [Product Manager Intern 2027 (USA)](https://zapply.jobs/l/d/greenhouse-pinterest-8443069?s=gh-internships-2027) | San Francisco, CA, US | 2026-12-12 |
 | Microsoft | [Research Intern - OneDrive and SharePoint](https://zapply.jobs/l/d/microsoft-200070980?s=gh-internships-2027) | Redmond, Washington, United States | 2026-12-12 |
 | Intel | [RTL Design Engineer Intern](https://zapply.jobs/l/d/workday-intel-external-JR0286697?s=gh-internships-2027) | US, Texas, Austin | 2026-12-12 |
 | Formlabs | [Industrial Design Intern (Summer 2027)](https://zapply.jobs/l/d/greenhouse-formlabs-8474744?s=gh-internships-2027) | Somerville, MA | 2026-12-12 |
-| Crane Co. | [Marketing & Communications Intern](https://zapply.jobs/l/d/workday-cranecompany-careers-JR103072?s=gh-internships-2027) | Lynnwood, Washington | 2026-12-12 |
-| The Toro Company | [Digital Marketing Intern - HammerHead](https://zapply.jobs/l/d/workday-ttc-toro-external-careers-JR18069?s=gh-internships-2027) | Lake Mills, WI | 2026-12-12 |
-| Bloom Energy | [Data Center Operations Intern (Business Operations and Strategy)](https://zapply.jobs/l/d/workday-bloomenergy-bloomenergycareers-JR-25478?s=gh-internships-2027) | San Jose, California | 2026-12-12 |
+| General Motors | [2027 Summer Intern - Warehouse Operations Intern](https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202619684?s=gh-internships-2027) | 3 Locations | 2026-12-12 |
 | Atoms | [Operations Intern](https://zapply.jobs/l/d/greenhouse-atoms-8980716002?s=gh-internships-2027) | San Francisco, CA | 2026-12-12 |
 | Atoms | [MBA Technical Strategy and Operations Intern](https://zapply.jobs/l/d/greenhouse-atoms-8980588002?s=gh-internships-2027) | San Francisco, CA | 2026-12-12 |
 | Atoms | [MBA Technical Strategy and Operations Intern](https://zapply.jobs/l/d/greenhouse-atoms-8980508002?s=gh-internships-2027) | San Francisco, CA | 2026-12-12 |
 | APEX Analytix | [Application Developer Intern](https://ats.rippling.com/apexanalytix-careers/jobs/e3635442-1882-49d9-b0d3-b8343a7c062a?utm_source=Simplify&ref=Simplify) | Greensboro, NC | 2026-12-12 |
 | Smartsheet | [Software Engineer Intern - AI Experience Team](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285?utm_source=Simplify&ref=Simplify) | Bellevue, WA | 2026-12-12 |
-| 🔥 Amazon | [Software Development Engineer Intern](https://amazon.jobs/en/jobs/10626930/2027-software-dev-engineer-intern-edinburgh?utm_source=Simplify&ref=Simplify) | Edinburgh, UK | 2026-12-12 |
-| Genius Sports | [Engineering Intern](https://boards.greenhouse.io/geniussports/jobs/7988854003?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-12 |
-| Alayacare | [Fullstack Developer Intern](https://alayacare.com/open-positions?gh_jid=8982651002&utm_source=Simplify&ref=Simplify) | Montreal, QC, Canada | 2026-12-12 |
-| Allianz | [AIM Investment Systems Analyst Intern](https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-AIM-Investment-Systems-Analyst-Internship-Fully-Onsite-MN-55416/1451914333/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Minneapolis, MN | 2026-12-12 |
-| BNSF Railway | [Tech Intern](https://bnsf.jobs2web.com/job/REMOTE-bnsf-tech-Summer-Intern-2027-(Remote-US)-US-76131/1428273200/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Remote in USA; Fort Worth, TX | 2026-12-12 |
 | 🔥 Tesla | [Product Engineer Intern - Applications Engineering](https://www.tesla.com/careers/search/job/292724?utm_source=Simplify&ref=Simplify) | Fremont, CA | 2026-12-12 |
 | 🔥 TikTok | [AI Product Manager Intern](https://lifeattiktok.com/search/7717548092419442949?utm_source=Simplify&ref=Simplify) | San Jose, CA | 2026-12-12 |
-| Allianz | [Digital Platforms Intern](https://internal-careers.allianz.com/job/Richmond-Digital-Platforms-Intern-VA-23233/1460033333/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Richmond, VA | 2026-12-12 |
 | Terranova | [Controls/Robotics Intern](https://jobs.ashbyhq.com/terranova/f4c1bbd8-da21-43a5-918f-bd25aa841656/application?embed=true&utm_source=Simplify&ref=Simplify) | Berkeley, CA | 2026-12-12 |
 | 🔥 Microsoft | [Research Intern - OneDrive - SharePoint 🎓](https://apply.careers.microsoft.com/careers/job/1970393557136624?utm_source=Simplify&ref=Simplify) | Redmond, WA | 2026-12-12 |
 | Port Authority NY NJ | [Summer Intern - Data Analysis & Performance Reporting](https://jobs.jobvite.com/panynj/job/oNWdBfwh?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify) | Jersey City, NJ | 2026-12-12 |
 | Synopsys | [Agentic AI Intern 🎓](https://synopsys.avature.net/careers/JobDetail/20082?utm_source=Simplify&ref=Simplify) | Sunnyvale, CA | 2026-12-12 |
-| Mott MacDonald | [GIS Intern](https://apply.mottmac.com/job/Charleston-GIS-Internship-2027-WV-25301/1370482957/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Charleston, WV | 2026-12-12 |
-| Allianz | [Graduate Data Science Intern 🎓](https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-Graduate-Data-Science-Internship-Hybrid-MN-55416/1458606033/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Minneapolis, MN | 2026-12-12 |
-| 🔥 TikTok | [Machine Learning Engineer Project Intern - Global Monetization Product and Technology](https://lifeattiktok.com/search/7716921021072296245?utm_source=Simplify&ref=Simplify) | San Jose, CA | 2026-12-12 |
-| ↳ | [Machine Learning Engineer Intern - TikTok Privacy and Security 🎓](https://lifeattiktok.com/search/7717552744619428101?utm_source=Simplify&ref=Simplify) | San Jose, CA | 2026-12-12 |
-| Allianz | [AIM Hedging Analyst Intern](https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-AIM-Hedging-Analyst-Internship-Fully-Onsite-MN-55416/1430591933/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Minneapolis, MN | 2026-12-12 |
 | Terranova | [Embedded Systems Engineer Intern - Summer 2027](https://jobs.ashbyhq.com/terranova/8d28627e-0828-4acc-833d-cf53c4cce31f/application?embed=true&utm_source=Simplify&ref=Simplify) | Berkeley, CA | 2026-12-12 |
 | Skyworks | [Radio Frequency Integrated Circuit Design Co-op](https://careers.skyworksinc.com/job/Andover-RFIC-Design-6-month-SummerFall-Co-op-(June-'27-Dec-'27)-MA-01810/1458003300/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Andover, MA | 2026-12-12 |
 | Synopsys | [GPU-Accelerated Design Analysis & Verification Intern](https://synopsys.avature.net/careers/JobDetail/20084?utm_source=Simplify&ref=Simplify) | Sunnyvale, CA | 2026-12-12 |
@@ -694,9 +702,6 @@ one list.
 | Atoms | [Electrical Engineer Intern](https://job-boards.greenhouse.io/cssmerge/jobs/8980583002?utm_source=Simplify&ref=Simplify) | SF | 2026-12-12 |
 | ↳ | [Electrical Engineer Intern](https://job-boards.greenhouse.io/atoms/jobs/8980582002?utm_source=Simplify&ref=Simplify) | SF | 2026-12-12 |
 | Rocket Lab Corporation | [Flight Software Intern](https://job-boards.greenhouse.io/rocketlab/jobs/8232634003?utm_source=Simplify&ref=Simplify) | Long Beach, CA | 2026-12-12 |
-| Space Kinetic | [Software Engineer Intern - Firmware - Engineering Development Program](https://job-boards.greenhouse.io/spacekinetic/jobs/5482826008?utm_source=Simplify&ref=Simplify) | El Segundo, CA | 2026-12-12 |
-| ↳ | [Software Engineering Development Program Intern - 3 Months - Path to Hire](https://job-boards.greenhouse.io/spacekinetic/jobs/5493997008?utm_source=Simplify&ref=Simplify) | El Segundo, CA | 2026-12-12 |
-| Nokia | [Photonic Integrated Circuits Test Co-op 🎓](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42065?utm_source=Simplify&ref=Simplify) | Sunnyvale, CA | 2026-12-12 |
 | The Aerospace Corporation | [High School Intern (WA) - Engineering (US Persons)](https://www.builtinseattle.com/job/high-school-intern-wa-engineering-us-persons/13213484) | Redmond, Washington | 2026-12-12 |
 | United Imaging Healthcare | [AI Engineer Intern](https://www.builtinseattle.com/job/ai-engineer-intern/13222718) | Bellevue, Washington | 2026-12-12 |
 | Crane Co. | [Marketing & Communications Intern](https://www.builtinseattle.com/job/marketing-communications-intern/13222534) | — | 2026-12-12 |
@@ -727,7 +732,6 @@ one list.
 | Johns Hopkins Applied Physics Laboratory | [Software Development Intern, Multi-Mission Planning Development 🇺🇸](https://go.vansh.nyc/1Yr?s=y) | Laurel, MD | 2026-12-11 |
 | Genuine Parts Company | [Technology Intern, Cybersecurity](https://go.vansh.nyc/1YS?s=y) | United States | 2026-12-11 |
 | DocuSign | [Product Manager Intern, Abuse Protection 🛂](https://go.vansh.nyc/1YX?s=y) | San Francisco, CA | 2026-12-11 |
-| ↳ | [Product Manager Intern, Innovation 🛂](https://go.vansh.nyc/1YY?s=y) | San Francisco, CA | 2026-12-11 |
 | Crocs and HEYDUDE | [Business Intelligence Intern](https://go.vansh.nyc/1Z9?s=y) | Broomfield, CO | 2026-12-11 |
 | ↳ | [Cybersecurity Intern](https://go.vansh.nyc/1Za?s=y) | Broomfield, CO | 2026-12-11 |
 | BNSF Railway | [Tech Intern](https://go.vansh.nyc/1XT?s=y) | Remote; United States; Fort Worth, TX | 2026-12-11 |
@@ -738,71 +742,58 @@ one list.
 | ↳ | [Data Science Intern](https://go.vansh.nyc/1Y7?s=y) | Richmond, VA | 2026-12-11 |
 | ↳ | [AIM Investment Systems Analyst Intern](https://go.vansh.nyc/1Y6?s=y) | Minneapolis, MN | 2026-12-11 |
 | Alayacare | [Fullstack Developer Intern](https://go.vansh.nyc/1Yd?s=y) | Montreal, Canada | 2026-12-11 |
-| Salesforce | [Summer 2027 Intern - DevOps Engineer - Security & Government](https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2) | California, USA +2 | 2026-12-11 |
-| Salesforce | [Summer 2027 Intern - DevOps Engineer - Security & Government](https://zapply.jobs/l/d/workday-salesforce-external-career-site-JR364927?s=gh-internships-2027) | California San Francisco | 2026-12-11 |
-| Home Depot | [2027 Summer Internship - Software Engineering](https://zapply.jobs/l/d/workday-homedepot-careerdepot-Req191937?s=gh-internships-2027) | STORE SUPPORT | 2026-12-11 |
-| Draper | [Software Engineering Intern (Summer 2027)](https://zapply.jobs/l/d/workday-draper-draper-careers-JR003218?s=gh-internships-2027) | Cambridge, MA | 2026-12-11 |
+| The Clearing House | [Intern, Technology DevOps](https://zapply.jobs/l/d/workday-theclearinghouse-theclearinghouse-JR100248?s=gh-internships-2027) | New York Lower Manhattan | 2026-12-11 |
+| Carrier Global | [Building Automation Systems Engineer Intern - Summer](https://zapply.jobs/l/d/workday-carrier-jobs-30222065?s=gh-internships-2027) | CAI26: ALC - Chicago, 2400... | 2026-12-11 |
+| ASML | [Internship-EUV Software Engineer](https://zapply.jobs/l/d/workday-asml-asmlext1-J-00359439?s=gh-internships-2027) | San Diego, CA, USA | 2026-12-11 |
 | Leidos | [Software Engineering Intern](https://zapply.jobs/l/d/workday-leidos-external-R-00198842?s=gh-internships-2027) | Huntsville, AL | 2026-12-11 |
 | Skydio | [Systems Engineering Intern](https://zapply.jobs/l/d/ashby-skydio-33f1f123-8cec-4e6a-b125-e8831603a62a?s=gh-internships-2027) | San Mateo, California, United... | 2026-12-11 |
 | Planet | [Intern, Software Engineer - Enterprise AI](https://zapply.jobs/l/d/greenhouse-planetlabs-8448489?s=gh-internships-2027) | San Francisco, CA | 2026-12-11 |
 | GE Vernova | [GE Vernova GridOS  Software Test Engineer - Intern - Summer 2027](https://zapply.jobs/l/d/workday-gevernova-vernova-externalsite-R5049907?s=gh-internships-2027) | Atlanta | 2026-12-11 |
-| HPE | [Automation Engineering Intern](https://zapply.jobs/l/d/workday-hpe-jobsathpe-1213075?s=gh-internships-2027) | Chippewa Falls, Wisconsin,... | 2026-12-11 |
 | Hologic | [Co-op, Software Engineer](https://zapply.jobs/l/d/oracle-hologic-12957?s=gh-internships-2027) | Marlborough, MA, United States | 2026-12-11 |
 | Samsung Research America Internship | [2027 Summer Intern, Software Engineer, Knox Security](https://zapply.jobs/l/d/greenhouse-samsungresearchamericainternship-8976875002?s=gh-internships-2027) | 665 Clyde Avenue, Mountain... | 2026-12-11 |
-| Lockheed Martin | [Systems Engineering - Intern](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477409635?s=gh-internships-2027) | Huntsville, AL | 2026-12-11 |
-| Trane Technologies | [Quality Engineering Co-op Intern](https://zapply.jobs/l/d/workday-tranetechnologies-trane-technologies-car-JR-21442?s=gh-internships-2027) | Pueblo, Colorado | 2026-12-11 |
-| Amentum | [Intern - Operations Systems Engineering Spring Intern](https://zapply.jobs/l/d/workday-pae-amentum-careers-R0177659?s=gh-internships-2027) | AL-Huntsville | 2026-12-11 |
-| Amentum | [Intern - Systems Engineering MBSE Support Spring Intern](https://zapply.jobs/l/d/workday-pae-amentum-careers-R0177653?s=gh-internships-2027) | AL-Huntsville | 2026-12-11 |
-| Johnson Controls | [Software Engineering Intern](https://zapply.jobs/l/d/workday-jci-jci-WD30287196?s=gh-internships-2027) | Glendale-Wisconsin-United... | 2026-12-11 |
+| CME Group | [Applied AI Research Internship - Year Round](https://zapply.jobs/l/d/workday-cmegroup-cme-careers-35121?s=gh-internships-2027) | Chicago | 2026-12-11 |
+| Toyota Research Institute | [Human-Centered AI Research Intern, Human Computer Interaction](https://zapply.jobs/l/d/lever-tri-84e8a9b2-9835-4e89-ab1a-f7915341237e?s=gh-internships-2027) | Los Altos, CA | 2026-12-11 |
+| Bristol Myers Squibb | [Data Science Intern (MS/PhD)-Summer 2027](https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1608664?s=gh-internships-2027) | Remote - United States - US | 2026-12-11 |
 | Motorola Solutions | [Edge AI Engineering Intern (Summer 2027)](https://zapply.jobs/l/d/workday-motorolasolutions-careers-R71568?s=gh-internships-2027) | Plantation, FL | 2026-12-11 |
-| Bristol Myers Squibb | [Summer Intern, Data Science – Pharmacometric Programming](https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1609303?s=gh-internships-2027) | Cambridge Crossing MA US | 2026-12-11 |
-| Proofpoint | [AI Intern — Education](https://zapply.jobs/l/d/workday-proofpoint-proofpointcareers-R15115?s=gh-internships-2027) | Draper, UT | 2026-12-11 |
-| Visa | [Visa Consulting & Analytics (Customer Experience Practice), MBA Intern - Summer 2027](https://zapply.jobs/l/d/workday-visa-visa-REF091625W?s=gh-internships-2027) | Atlanta, GA | 2026-12-11 |
-| AstraZeneca | [Process Development AI & Data Science Engineering Intern](https://zapply.jobs/l/d/workday-astrazeneca-careers-R-266331?s=gh-internships-2027) | – Santa Monica Colorado Avenue – CA | 2026-12-11 |
-| Menasha Corporation | [Data Analytics Intern](https://zapply.jobs/l/d/workday-menasha-menashacorp-R16535?s=gh-internships-2027) | Neenah, Wisconsin | 2026-12-11 |
-| Menasha Corporation | [Data Analyst Intern](https://zapply.jobs/l/d/workday-menasha-menashacorp-R16500?s=gh-internships-2027) | Neenah, Wisconsin | 2026-12-11 |
-| Menasha Corporation | [Supply Chain Analytics Intern](https://zapply.jobs/l/d/workday-menasha-menashacorp-R16455?s=gh-internships-2027) | Neenah, Wisconsin | 2026-12-11 |
 | Lucid Motors | [Intern, ADAS Product Benchmarking & Analytics, Summer 2027](https://zapply.jobs/l/d/greenhouse-lucidmotors-5290782007?s=gh-internships-2027) | Newark, CA | 2026-12-11 |
-| LabCorp | [Intern – Tax, Treasury & Risk Management Data Science & Analytics](https://zapply.jobs/l/d/workday-labcorp-external-2643722?s=gh-internships-2027) | Burlington NC | 2026-12-11 |
-| Micron Technology | [Intern - Data Science, SMAI](https://zapply.jobs/l/d/workday-micron-external-JR117444?s=gh-internships-2027) | Boise, ID - Main Site | 2026-12-11 |
-| Crane Co. | [Manufacturing Engineering Intern - Summer of 2027](https://zapply.jobs/l/d/workday-cranecompany-careers-JR103041?s=gh-internships-2027) | Lynnwood, Washington | 2026-12-11 |
-| Crane Co. | [Supplier Quality Intern](https://zapply.jobs/l/d/workday-cranecompany-careers-JR103098?s=gh-internships-2027) | Lynnwood, Washington | 2026-12-11 |
-| Crane Co. | [Quality Intern](https://zapply.jobs/l/d/workday-cranecompany-careers-JR103049?s=gh-internships-2027) | Lynnwood, Washington | 2026-12-11 |
-| AstraZeneca | [Biologics Engineering Intern: Benchmarking AI-Guided Bispecific Antibody Design and Characterization](https://zapply.jobs/l/d/workday-astrazeneca-careers-R-266326?s=gh-internships-2027) | Gaithersburg - MD | 2026-12-11 |
-| Menasha Corporation | [Industrial Engineering Intern](https://zapply.jobs/l/d/workday-menasha-menashacorp-R16684?s=gh-internships-2027) | Neenah, Wisconsin | 2026-12-11 |
-| Menasha Corporation | [Engineering Intern](https://zapply.jobs/l/d/workday-menasha-menashacorp-R16631?s=gh-internships-2027) | Alsip, Illinois | 2026-12-11 |
-| ASML | [Internship - Electrical Engineer](https://zapply.jobs/l/d/workday-asml-asmlext1-J-00357000?s=gh-internships-2027) | Wilton, CT, USA | 2026-12-11 |
-| ASML | [Internship - Mechanical Engineer](https://zapply.jobs/l/d/workday-asml-asmlext1-J-00356680?s=gh-internships-2027) | Wilton, CT, USA | 2026-12-11 |
-| TTM Technologies | [Mechanical Engineering Intern - Summer 2027](https://zapply.jobs/l/d/workday-ttmtech-jobs-R19320?s=gh-internships-2027) | Santa Ana, CA | 2026-12-11 |
+| Analog Devices | [Design Evaluation Engineering Intern](https://zapply.jobs/l/d/workday-analogdevices-external-R267483?s=gh-internships-2027) | US, MA, Wilmington | 2026-12-11 |
+| Carrier Global | [Mechanical Engineering – Co-op](https://zapply.jobs/l/d/workday-carrier-jobs-30223795?s=gh-internships-2027) | CAV20: ALC - Virginia, 4948... | 2026-12-11 |
+| AstraZeneca | [Biologics Engineering Intern – Multispecific Antibody Design and Characterization](https://zapply.jobs/l/d/workday-astrazeneca-careers-R-266439?s=gh-internships-2027) | Gaithersburg - MD | 2026-12-11 |
+| Generac | [Operations Engineering Intern - Spring 2027](https://zapply.jobs/l/d/workday-generac-external-JR19047?s=gh-internships-2027) | Trenton, SC - USA | 2026-12-11 |
+| Generac | [Operations Engineering Intern](https://zapply.jobs/l/d/workday-generac-external-JR19046?s=gh-internships-2027) | Trenton, SC - USA | 2026-12-11 |
 | Skydio | [Wireless Hardware Engineer Intern - Summer 2027](https://zapply.jobs/l/d/ashby-skydio-1ac972b1-8094-4765-8869-63e1c4d50dea?s=gh-internships-2027) | San Mateo, California, United... | 2026-12-11 |
 | GE Vernova | [GE Vernova- Grid Engineering Internship - Summer 2026](https://zapply.jobs/l/d/workday-gevernova-vernova-externalsite-R5056822?s=gh-internships-2027) | Bellevue | 2026-12-11 |
+| Stantec | [Structural Engineering Intern - Mining (Summer 2027)](https://zapply.jobs/l/d/oracle-hdhl-1009204?s=gh-internships-2027) | Chandler, AZ, United States | 2026-12-11 |
+| SAIC | [Aerospace Engineering Intern](https://zapply.jobs/l/d/oracle-saic-2619791?s=gh-internships-2027) | El Segundo, CA, United States | 2026-12-11 |
+| Hologic | [Electrical Engineering Co-op](https://zapply.jobs/l/d/oracle-hologic-12917?s=gh-internships-2027) | Marlborough, MA, United States | 2026-12-11 |
+| Fluor | [Structural Engineering Intern (Part-Time)](https://zapply.jobs/l/d/eightfold-fluor-1099557654301?s=gh-internships-2027) | Aliso Viejo, US-CA, United States | 2026-12-11 |
+| Veolia Environnement SA | [Project Engineering Intern](https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000166526449?s=gh-internships-2027) | Minnetonka, MN | 2026-12-11 |
+| Lockheed Martin | [Project Engineering Intern](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478363429?s=gh-internships-2027) | King of Prussia, PA | 2026-12-11 |
+| ABB | [Computer Engineering Intern - Summer 2027](https://zapply.jobs/l/d/workday-abb-external-career-page-JR00048883?s=gh-internships-2027) | Greenville, South Carolina,... | 2026-12-11 |
+| Veolia Environnement SA | [Engineering Intern](https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000166517129?s=gh-internships-2027) | West Orange, TX | 2026-12-11 |
+| Hermeus | [Avionics Manufacturing Engineering Intern - Spring 2027](https://zapply.jobs/l/d/lever-hermeus-838b116b-4a15-4a9f-9f08-50f5d4d02246?s=gh-internships-2027) | Atlanta, GA | 2026-12-11 |
+| Contoro Robotics | [Robotics Engineer Intern, Mechanical](https://zapply.jobs/l/d/ashby-contoro-64b2ecb3-4136-47a1-af89-5a3b984d6645?s=gh-internships-2027) | Austin, TX | 2026-12-11 |
+| Bose | [Audio Machine Learning Research Intern   Summer 2027](https://zapply.jobs/l/d/workday-boseallaboutme-bose-careers-R29455?s=gh-internships-2027) | US, MA - Framingham | 2026-12-11 |
+| Cboe | [UX Designer Intern](https://zapply.jobs/l/d/workday-cboe-external-career-cboe-R-4654?s=gh-internships-2027) | Chicago, IL | 2026-12-11 |
+| KLA | [Mechanical Design Engineer Intern](https://zapply.jobs/l/d/workday-kla-search-2643835?s=gh-internships-2027) | Milpitas, CA | 2026-12-11 |
+| Intel | [Research PhD Intern - AI Systems](https://zapply.jobs/l/d/workday-intel-external-JR0289305?s=gh-internships-2027) | US, Oregon, Hillsboro | 2026-12-11 |
 | RTX | [Networking Research Engineer – Summer 2027 Intern](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01892546?s=gh-internships-2027) | MA-CAMBRIDGE-BBN06 | 2026-12-11 |
 | Micron Technology | [Intern - Design Engineer](https://zapply.jobs/l/d/workday-micron-external-JR120379?s=gh-internships-2027) | San Jose, CA | 2026-12-11 |
-| Visa | [Staff Research Scientist, Intern - PhD Quantum Security, Communications, and/or Networking](https://zapply.jobs/l/d/workday-visa-visa-REF091614W?s=gh-internships-2027) | Foster City, CA | 2026-12-11 |
 | NVIDIA | [Research Intern, AI Agent Evaluation and Generation - Summer 2027](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2030956?s=gh-internships-2027) | US, CA, Santa Clara | 2026-12-11 |
-| ASML | [Internship - Optical Design Engineer](https://zapply.jobs/l/d/workday-asml-asmlext1-J-00358233?s=gh-internships-2027) | Wilton, CT, USA | 2026-12-11 |
 | Moog | [Intern, Design Engineering](https://zapply.jobs/l/d/workday-moog-moog-external-career-site-R-26-21955?s=gh-internships-2027) | Blacksburg, VA | 2026-12-11 |
 | Micron | [Intern - DRAM Test Structure Design and Layout Engineering](https://zapply.jobs/l/d/eightfold-micron-44332522?s=gh-internships-2027) | Boise, Idaho, United States of... | 2026-12-11 |
-| Analog Devices | [Design Verification Engineer Intern](https://zapply.jobs/l/d/workday-analogdevices-external-R269966?s=gh-internships-2027) | NC Durham | 2026-12-11 |
-| Amentum | [Intern - Electrical/Imagery Test & Design Engineer Spring Intern](https://zapply.jobs/l/d/workday-pae-amentum-careers-R0176177?s=gh-internships-2027) | AL-Huntsville | 2026-12-11 |
-| Proofpoint | [Technical Program Manager Intern](https://zapply.jobs/l/d/workday-proofpoint-proofpointcareers-R15116?s=gh-internships-2027) | Sunnyvale, CA | 2026-12-11 |
-| Intel | [Foundry Construction, Supply Chain and Sourcing - (Graduate Intern)](https://zapply.jobs/l/d/workday-intel-external-JR0289659?s=gh-internships-2027) | US, New Mexico, Albuquerque | 2026-12-11 |
-| Menasha Corporation | [Finance Intern](https://zapply.jobs/l/d/workday-menasha-menashacorp-R16484?s=gh-internships-2027) | Neenah, Wisconsin | 2026-12-11 |
-| Menasha Corporation | [Finance Intern](https://zapply.jobs/l/d/workday-menasha-menashacorp-R16488?s=gh-internships-2027) | Neenah, Wisconsin | 2026-12-11 |
-| Menasha Corporation | [Logistics Intern 2027](https://zapply.jobs/l/d/workday-menasha-menashacorp-R16489?s=gh-internships-2027) | Neenah Wisconsin | 2026-12-11 |
+| Bloom Energy | [Data Center Operations Intern (Business Operations and Strategy)](https://zapply.jobs/l/d/workday-bloomenergy-bloomenergycareers-JR-25478?s=gh-internships-2027) | San Jose, California | 2026-12-11 |
+| The Toro Company | [Digital Marketing Intern - HammerHead](https://zapply.jobs/l/d/workday-ttc-toro-external-careers-JR18069?s=gh-internships-2027) | Lake Mills, WI | 2026-12-11 |
 | Northrop Grumman | [2027 Human Resources Intern - Linthicum MD](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10262069?s=gh-internships-2027) | United States-Maryland-Linthicum | 2026-12-11 |
-| Rocket Companies | [MBA Brand Marketing Intern - Summer 2027](https://zapply.jobs/l/d/workday-quickenloans-rocket-careers-R-085132?s=gh-internships-2027) | Detroit, MI | 2026-12-11 |
-| Rocket Companies | [Event Venues Sales & Marketing Intern - Summer 2027](https://zapply.jobs/l/d/workday-quickenloans-rocket-careers-R-084094?s=gh-internships-2027) | Detroit, MI | 2026-12-11 |
-| Entegris | [IT Digital Ops & Supply Chain Data Co-Op](https://zapply.jobs/l/d/workday-entegris-entegriscareers-REQ-14413?s=gh-internships-2027) | Round Rock, TX | 2026-12-11 |
 | General Motors | [2027 Summer Intern - Field Sales Operations Internship – District Manager, Parts & Service](https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202619666?s=gh-internships-2027) | 5 Locations | 2026-12-11 |
 | Sherwin-Williams | [Summer Finance Intern, Coil Coatings Division](https://zapply.jobs/l/d/oracle-sherwin-williams-2631197?s=gh-internships-2027) | Minneapolis, MN, United States | 2026-12-11 |
-| Formlabs | [Marketing Events Logistics Intern (Winter/Spring 2027)](https://zapply.jobs/l/d/greenhouse-formlabs-8439195?s=gh-internships-2027) | Somerville, MA | 2026-12-11 |
-| Bosch Group | [Human Resources Intern (Winter 2027)](https://zapply.jobs/l/d/sr-BoschGroup-744000166445979?s=gh-internships-2027) | Londonderry, NH | 2026-12-11 |
-| PNC Financial Services | [Human Resources Summer Internship](https://zapply.jobs/l/d/workday-pnc-external-R244204?s=gh-internships-2027) | PA - Pittsburgh | 2026-12-11 |
-| Thermo Fisher Scientific | [2027 FLDP Finance Intern](https://zapply.jobs/l/d/workday-thermofisher-thermofishercareers-R-01361452?s=gh-internships-2027) | Waltham Massachusetts | 2026-12-11 |
+| 🔥 Amazon | [Software Development Engineer Intern](https://amazon.jobs/en/jobs/10626930/2027-software-dev-engineer-intern-edinburgh?utm_source=Simplify&ref=Simplify) | Edinburgh, UK | 2026-12-11 |
+| Genius Sports | [Engineering Intern](https://boards.greenhouse.io/geniussports/jobs/7988854003?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-11 |
+| Alayacare | [Fullstack Developer Intern](https://alayacare.com/open-positions?gh_jid=8982651002&utm_source=Simplify&ref=Simplify) | Montreal, QC, Canada | 2026-12-11 |
+| Allianz | [AIM Investment Systems Analyst Intern](https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-AIM-Investment-Systems-Analyst-Internship-Fully-Onsite-MN-55416/1451914333/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Minneapolis, MN | 2026-12-11 |
+| BNSF Railway | [Tech Intern](https://bnsf.jobs2web.com/job/REMOTE-bnsf-tech-Summer-Intern-2027-(Remote-US)-US-76131/1428273200/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Remote in USA; Fort Worth, TX | 2026-12-11 |
 | Synopsys | [Technical Engineering Intern 🎓](https://synopsys.avature.net/careers/JobDetail/20003?utm_source=Simplify&ref=Simplify) | Sunnyvale, CA | 2026-12-11 |
 | Planet Labs | [Software Engineer Intern - Enterprise AI](https://job-boards.greenhouse.io/planetlabs/jobs/8448489?utm_source=Simplify&ref=Simplify) | SF | 2026-12-11 |
-| Zebra Technologies | [Software Engineer Intern](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103651?utm_source=Simplify&ref=Simplify) | Lincolnshire, IL | 2026-12-11 |
 | The Clearing House | [Chips Tech Intern](https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--CHIPs-Tech_JR100252?utm_source=Simplify&ref=Simplify) | Winston-Salem, NC; NYC | 2026-12-11 |
 | ↳ | [Real-Time Payments Intern](https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/North-Carolina---Winston-Salem-Office/Intern--RTP-Tech_JR100259?utm_source=Simplify&ref=Simplify) | Winston-Salem, NC; NYC | 2026-12-11 |
 | T-Mobile | [Software Engineer Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Internship_REQ384171?utm_source=Simplify&ref=Simplify) | Overland Park, KS | 2026-12-11 |
@@ -816,12 +807,14 @@ one list.
 | Samsung Research America | [Software Engineer Intern - Knox Security 🎓](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8976875002?utm_source=Simplify&ref=Simplify) | Mountain View, CA | 2026-12-11 |
 | 🔥 Asana | [Software Engineer Intern](https://www.asana.com/jobs/apply/8443370?gh_jid=8443370&utm_source=Simplify&ref=Simplify) | Vancouver, BC, Canada | 2026-12-11 |
 | Smartsheet | [Software Engineer Intern - Resource Management Team](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8473930?utm_source=Simplify&ref=Simplify) | Bellevue, WA | 2026-12-11 |
-| Sphere Entertainment Co. | [Technology Operations Graduate Student Associate Intern](https://www.sphereentertainmentco.com/job/5321548007?gh_jid=5321548007&utm_source=Simplify&ref=Simplify) | Burbank, CA | 2026-12-11 |
-| Universal Health Services | [Software Engineer Intern](https://jobs.uhsinc.com/jobs/399410?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | King of Prussia, PA | 2026-12-11 |
-| ↳ | [Software Engineer Intern](https://jobs.uhsinc.com/jobs/399372?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | King of Prussia, PA | 2026-12-11 |
+| Allianz | [Digital Platforms Intern](https://internal-careers.allianz.com/job/Richmond-Digital-Platforms-Intern-VA-23233/1460033333/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Richmond, VA | 2026-12-11 |
 | Vontier | [Product Owner Intern](https://jobs.dayforcehcm.com/en-US/vontier/CANDIDATEPORTAL/jobs/987?utm_source=Simplify&ref=Simplify) | Raleigh, NC | 2026-12-11 |
 | Royal Bank of Canada | [Creditor Insurance Product Analyst Intern](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/MISSISSAUGA-Ontario-Canada/XMLNAME-2027-Creditor-Insurance--Summer-Product-Analyst--4-months-_R-0000194819?utm_source=Simplify&ref=Simplify) | Mississauga, ON, Canada | 2026-12-11 |
 | Elevance Health | [Commercial Product Development Intern](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Commercial-Product-Development-Intern--Summer-2027_JR214994?utm_source=Simplify&ref=Simplify) | Atlanta, GA | 2026-12-11 |
+| Mott MacDonald | [GIS Intern](https://apply.mottmac.com/job/Charleston-GIS-Internship-2027-WV-25301/1370482957/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Charleston, WV | 2026-12-11 |
+| Allianz | [Graduate Data Science Intern 🎓](https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-Graduate-Data-Science-Internship-Hybrid-MN-55416/1458606033/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Minneapolis, MN | 2026-12-11 |
+| 🔥 TikTok | [Machine Learning Engineer Project Intern - Global Monetization Product and Technology](https://lifeattiktok.com/search/7716921021072296245?utm_source=Simplify&ref=Simplify) | San Jose, CA | 2026-12-11 |
+| ↳ | [Machine Learning Engineer Intern - TikTok Privacy and Security 🎓](https://lifeattiktok.com/search/7717552744619428101?utm_source=Simplify&ref=Simplify) | San Jose, CA | 2026-12-11 |
 | BioMarin | [Data Management Science Intern](https://jobs.jobvite.com/biomarin/job/oFHcBfwT?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify) | Remote in USA | 2026-12-11 |
 | Lucid Motors | [ADAS Product Benchmarking & Analytics Intern](https://lucidmotors.com/careers/search/5290782007?gh_jid=5290782007&utm_source=Simplify&ref=Simplify) | Newark, CA | 2026-12-11 |
 | The Clearing House | [Data & AI Intern](https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--Data---AI_JR100251?utm_source=Simplify&ref=Simplify) | Winston-Salem, NC; NYC | 2026-12-11 |
@@ -842,10 +835,11 @@ one list.
 | Elk Valley Resources | [Business Administration Co-op - Maintenance Excellence](https://jobs.lever.co/evr/8abe681c-83b1-4652-a2fe-b2a7c0c9d0b6/apply?utm_source=Simplify&ref=Simplify) | Sparwood, BC, Canada | 2026-12-11 |
 | 🔥 Microsoft | [Research Intern - Compiler and Runtime Optimization of LLM Inference 🎓](https://apply.careers.microsoft.com/careers/job/1970393557132582?utm_source=Simplify&ref=Simplify) | Redmond, WA; Mountain View, CA; United States | 2026-12-11 |
 | 🔥 Waymo | [Vehicle Dynamics Modeling and Simulation Intern - MS/PhD 🎓](https://careers.withwaymo.com/jobs?gh_jid=8471060&utm_source=Simplify&ref=Simplify) | Mountain View, CA | 2026-12-11 |
-| Port Authority NY NJ | [Summer Intern - Regional Planning](https://jobs.jobvite.com/panynj/job/o34cBfwE?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify) | NYC | 2026-12-11 |
-| Nokia | [Quantum Information Research Intern](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42688?utm_source=Simplify&ref=Simplify) | New Providence, NJ | 2026-12-11 |
-| Landmark Credit Union | [Data Analytics Intern](https://jobs.dayforcehcm.com/en-US/landmarkcu/CANDIDATEPORTAL/jobs/19382?utm_source=Simplify&ref=Simplify) | Brookfield, WI | 2026-12-11 |
+| Allianz | [AIM Hedging Analyst Intern](https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-AIM-Hedging-Analyst-Internship-Fully-Onsite-MN-55416/1430591933/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Minneapolis, MN | 2026-12-11 |
 | Galaxy | [Risk Intern](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6250062004?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-11 |
+| Space Kinetic | [Software Engineer Intern - Firmware - Engineering Development Program](https://job-boards.greenhouse.io/spacekinetic/jobs/5482826008?utm_source=Simplify&ref=Simplify) | El Segundo, CA | 2026-12-11 |
+| ↳ | [Software Engineering Development Program Intern - 3 Months - Path to Hire](https://job-boards.greenhouse.io/spacekinetic/jobs/5493997008?utm_source=Simplify&ref=Simplify) | El Segundo, CA | 2026-12-11 |
+| Nokia | [Photonic Integrated Circuits Test Co-op 🎓](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42065?utm_source=Simplify&ref=Simplify) | Sunnyvale, CA | 2026-12-11 |
 | 🔥 Amazon | [ASIC Engineer Intern](https://amazon.jobs/en/jobs/10626600/application-specific-integrated-circut-asic-engineer-intern-summer-2027-project-leo?utm_source=Simplify&ref=Simplify) | 4 locationsAustin, TX; Redmond, WA; Sunnyvale, CA; San Diego, CA | 2026-12-11 |
 | Ralliant | [Silicon Photonics Engineer Intern](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11317?utm_source=Simplify&ref=Simplify) | Beaverton, OR | 2026-12-11 |
 | ↳ | [Quantum Sensing Engineer Intern - Summer 2027 🎓](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11316?utm_source=Simplify&ref=Simplify) | Beaverton, OR; Boulder, CO | 2026-12-11 |
@@ -855,13 +849,11 @@ one list.
 | Synopsys | [Hardware-Assisted Verification & Agentic AI Intern](https://synopsys.avature.net/careers/JobDetail/20029?utm_source=Simplify&ref=Simplify) | Sunnyvale, CA | 2026-12-11 |
 | CrowdStrike | [IT Launch Intern (Summer 2027)](https://www.builtinseattle.com/job/it-launch-intern-summer-2027/13164535) | Redmond, Washington | 2026-12-11 |
 | Salesforce | [Summer 2027 Intern - DevOps Engineer - Security & Government](https://www.builtinseattle.com/job/summer-2027-intern-devops-engineer-security-government/13188650) | Bellevue, Washington | 2026-12-11 |
-| Microsoft | [Research Intern - Compiler and Runtime Optimization of LLM Inference](https://www.builtinseattle.com/job/research-intern-compiler-and-runtime-optimization-llm-inference/13176765) | Redmond, Washington | 2026-12-11 |
 | Dropbox | [Global Collections Analyst Intern](https://jobs.dropbox.com/listing/8471857?gh_jid=8471857) | Remote - Ireland | 2026-12-10T17:39:59-05:00 |
 | Zebra Technologies | [Software Engineer Intern](https://go.vansh.nyc/1YG?s=y) | Lincolnshire, IL | 2026-12-10 |
 | Winklevoss Capital | [Software Engineering Intern](https://go.vansh.nyc/1X3?s=y) | New York, NY | 2026-12-10 |
 | WGU | [Software Product Intern](https://go.vansh.nyc/1YP?s=y) | Salt Lake City, UT | 2026-12-10 |
 | ViaSat | [System Test Automation Engineer Intern 🇺🇸](https://go.vansh.nyc/1XJ?s=y) | Germantown, MD | 2026-12-10 |
-| ↳ | [System Test Automation Engineer Intern 🇺🇸](https://go.vansh.nyc/1XE?s=y) | Carlsbad, CA | 2026-12-10 |
 | Universal Health Services | [Information Security Analyst Intern](https://go.vansh.nyc/1Yf?s=y) | Tredyffrin, PA | 2026-12-10 |
 | ↳ | [Software Engineer Intern](https://go.vansh.nyc/1X6?s=y) | King of Prussia, PA | 2026-12-10 |
 | United Educators | [Data Scientist Intern](https://go.vansh.nyc/1WU?s=y) | Bethesda, MD | 2026-12-10 |
@@ -876,7 +868,6 @@ one list.
 | Siemens | [Software & Quality Assurance Intern, EBS 🛂](https://go.vansh.nyc/1Z7?s=y) | Huntsville, AL | 2026-12-10 |
 | Seagate Technology | [Software Engineering Intern, Edge Engineering Client Software](https://go.vansh.nyc/1Xy?s=y) | Fremont, CA | 2026-12-10 |
 | Salesforce | [DevOps Engineer Intern, Security & Government 🇺🇸](https://go.vansh.nyc/1X0?s=y) | San Francisco, CA; Bellevue, WA | 2026-12-10 |
-| SAIC | [SOC AI Cybersecurity Intern](https://go.vansh.nyc/1Yt?s=y) | United States | 2026-12-10 |
 | Rescale | [Software Engineer Intern, Agent Platform](https://go.vansh.nyc/1Yq?s=y) | Remote; United States | 2026-12-10 |
 | Port Authority NY NJ | [Regional Planning Intern](https://go.vansh.nyc/1WX?s=y) | New York, NY | 2026-12-10 |
 | Philadelphia Gas Works | [Data Science Intern, Engineering Services](https://go.vansh.nyc/1YI?s=y) | Philadelphia, PA | 2026-12-10 |
@@ -903,15 +894,32 @@ one list.
 | Asana | [Software Engineer Intern](https://go.vansh.nyc/1Xk?s=y) | Vancouver, Canada | 2026-12-10 |
 | American Family Insurance Group | [Application Billing Center Developer Intern](https://go.vansh.nyc/1Y9?s=y) | Madison, WI | 2026-12-10 |
 | Amazon | [Application-Specific Integrated Circuit (ASIC) Engineer Intern, Project Leo 🇺🇸](https://go.vansh.nyc/1XU?s=y) | Redmond, WA | 2026-12-10 |
-| Crane Co. | [Test Engineering Intern](https://zapply.jobs/l/d/workday-cranecompany-careers-JR103024?s=gh-internships-2027) | Lynnwood, Washington | 2026-12-10 |
-| Crane Co. | [Systems Engineering Intern](https://zapply.jobs/l/d/workday-cranecompany-careers-JR103033?s=gh-internships-2027) | Lynnwood, Washington | 2026-12-10 |
-| OCLC | [Software Engineer Intern](https://zapply.jobs/l/d/workday-oclc-oclc-careers-R0003996?s=gh-internships-2027) | Dublin, OH / Hybrid | 2026-12-10 |
-| OCLC | [Security Engineer Intern](https://zapply.jobs/l/d/workday-oclc-oclc-careers-R0003992?s=gh-internships-2027) | Dublin, OH / Hybrid | 2026-12-10 |
-| OCLC | [Software Engineer Intern](https://zapply.jobs/l/d/workday-oclc-oclc-careers-R0003995?s=gh-internships-2027) | Dublin, OH / Hybrid | 2026-12-10 |
-| Plexus | [Intern - Process Quality Engineer (Summer 2027)](https://zapply.jobs/l/d/workday-plexus-plexus-careers-R040377?s=gh-internships-2027) | Neenah, WI | 2026-12-10 |
-| ASML | [Internship - DevOps AI Engineer](https://zapply.jobs/l/d/workday-asml-asmlext1-J-00356311?s=gh-internships-2027) | Wilton, CT, USA | 2026-12-10 |
+| Salesforce | [Summer 2027 Intern - DevOps Engineer - Security & Government](https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2) | California, USA +2 | 2026-12-10 |
+| Aerospace Corporation | [2027 Power Systems Engineering Graduate Intern](https://zapply.jobs/l/d/workday-aero-external-R016527?s=gh-internships-2027) | El Segundo, CA | 2026-12-10 |
+| Draper | [Software Engineering Intern (Summer 2027)](https://zapply.jobs/l/d/workday-draper-draper-careers-JR003218?s=gh-internships-2027) | Cambridge, MA | 2026-12-10 |
+| Salesforce | [Summer 2027 Intern - DevOps Engineer - Security & Government](https://zapply.jobs/l/d/workday-salesforce-external-career-site-JR364927?s=gh-internships-2027) | California San Francisco | 2026-12-10 |
+| Home Depot | [2027 Summer Internship - Software Engineering](https://zapply.jobs/l/d/workday-homedepot-careerdepot-Req191937?s=gh-internships-2027) | STORE SUPPORT | 2026-12-10 |
+| Amentum | [Intern - Operations Systems Engineering Spring Intern](https://zapply.jobs/l/d/workday-pae-amentum-careers-R0177659?s=gh-internships-2027) | AL-Huntsville | 2026-12-10 |
+| Amentum | [Intern - Systems Engineering MBSE Support Spring Intern](https://zapply.jobs/l/d/workday-pae-amentum-careers-R0177653?s=gh-internships-2027) | AL-Huntsville | 2026-12-10 |
+| Trane Technologies | [Quality Engineering Co-op Intern](https://zapply.jobs/l/d/workday-tranetechnologies-trane-technologies-car-JR-21442?s=gh-internships-2027) | Pueblo, Colorado | 2026-12-10 |
+| HPE | [Automation Engineering Intern](https://zapply.jobs/l/d/workday-hpe-jobsathpe-1213075?s=gh-internships-2027) | Chippewa Falls, Wisconsin,... | 2026-12-10 |
+| Johnson Controls | [Software Engineering Intern](https://zapply.jobs/l/d/workday-jci-jci-WD30287196?s=gh-internships-2027) | Glendale-Wisconsin-United... | 2026-12-10 |
 | Cisco | [Software Engineer Full Stack Backend I (Intern) – United States](https://zapply.jobs/l/d/workday-cisco-cisco-careers-2033710?s=gh-internships-2027) | Fulton Maryland US | 2026-12-10 |
 | Cisco | [Software Engineer Data & AI I (Intern) – United States](https://zapply.jobs/l/d/workday-cisco-cisco-careers-2033704?s=gh-internships-2027) | Fulton, Maryland, US | 2026-12-10 |
+| General Motors | [2027 Co-Op Student – Manufacturing Quality Engineer](https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202619309?s=gh-internships-2027) | Rochester, New York, United... | 2026-12-10 |
+| Castelion | [Development Test Engineering Intern](https://zapply.jobs/l/d/greenhouse-castelioncorporation-4545121009?s=gh-internships-2027) | Torrance, CA | 2026-12-10 |
+| Waymo | [2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation](https://zapply.jobs/l/d/greenhouse-waymo-8465430?s=gh-internships-2027) | Mountain View, California,... | 2026-12-10 |
+| Cowboy Space | [Intern, Software Engineering, 2027](https://zapply.jobs/l/d/ashby-cowboyspace-56d1d7e4-fa7e-4c25-aa8b-6828447fc64a?s=gh-internships-2027) | San Carlos, California | 2026-12-10 |
+| Forward Networks | [Software Engineer Intern, Java – Apps Team](https://zapply.jobs/l/d/greenhouse-forwardnetworks-8228746003?s=gh-internships-2027) | Santa Clara | 2026-12-10 |
+| Menasha Corporation | [Data Analytics Intern](https://zapply.jobs/l/d/workday-menasha-menashacorp-R16535?s=gh-internships-2027) | Neenah, Wisconsin | 2026-12-10 |
+| Menasha Corporation | [Data Analyst Intern](https://zapply.jobs/l/d/workday-menasha-menashacorp-R16500?s=gh-internships-2027) | Neenah, Wisconsin | 2026-12-10 |
+| Menasha Corporation | [Supply Chain Analytics Intern](https://zapply.jobs/l/d/workday-menasha-menashacorp-R16455?s=gh-internships-2027) | Neenah, Wisconsin | 2026-12-10 |
+| LabCorp | [Intern – Tax, Treasury & Risk Management Data Science & Analytics](https://zapply.jobs/l/d/workday-labcorp-external-2643722?s=gh-internships-2027) | Burlington NC | 2026-12-10 |
+| Proofpoint | [AI Intern — Education](https://zapply.jobs/l/d/workday-proofpoint-proofpointcareers-R15115?s=gh-internships-2027) | Draper, UT | 2026-12-10 |
+| Visa | [Visa Consulting & Analytics (Customer Experience Practice), MBA Intern - Summer 2027](https://zapply.jobs/l/d/workday-visa-visa-REF091625W?s=gh-internships-2027) | Atlanta, GA | 2026-12-10 |
+| Bristol Myers Squibb | [Summer Intern, Data Science – Pharmacometric Programming](https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1609303?s=gh-internships-2027) | Cambridge Crossing MA US | 2026-12-10 |
+| AstraZeneca | [Process Development AI & Data Science Engineering Intern](https://zapply.jobs/l/d/workday-astrazeneca-careers-R-266331?s=gh-internships-2027) | – Santa Monica Colorado Avenue – CA | 2026-12-10 |
+| Micron Technology | [Intern - Data Science, SMAI](https://zapply.jobs/l/d/workday-micron-external-JR117444?s=gh-internships-2027) | Boise, ID - Main Site | 2026-12-10 |
 | State Street | [AI Engineering Intern - Full-time Internship (Jan - June 2027)](https://zapply.jobs/l/d/workday-statestreet-global-R-801273?s=gh-internships-2027) | Cambridge, Massachusetts | 2026-12-10 |
 | Baxter International | [Intern - Data Science](https://zapply.jobs/l/d/workday-baxter-baxter-JR-214618?s=gh-internships-2027) | Round Lake, Illinois | 2026-12-10 |
 | QuinStreet | [Performance Marketing & Analytics Internship Program (Undergraduate - Spring 2027 Graduates)](https://zapply.jobs/l/d/greenhouse-quinstreet-8471771?s=gh-internships-2027) | United States | 2026-12-10 |
@@ -919,44 +927,46 @@ one list.
 | Lockheed Martin | [IT Health Digital Solutions / AI Intern](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477363194?s=gh-internships-2027) | Fort Worth, TX | 2026-12-10 |
 | Goaly | [Applied AI Engineer Intern — Summer 2027](https://zapply.jobs/l/d/ashby-goaly-6839db90-003c-4d0c-811a-f1bfebca53db?s=gh-internships-2027) | Palo Alto, CA, USA | 2026-12-10 |
 | Forward Networks | [AI Engineering Intern](https://zapply.jobs/l/d/greenhouse-forwardnetworks-8228732003?s=gh-internships-2027) | Santa Clara | 2026-12-10 |
-| Intel | [SCPO Supply Chain Planning and AI Intern](https://zapply.jobs/l/d/workday-intel-external-JR0288879?s=gh-internships-2027) | California Folsom | 2026-12-10 |
-| Bristol Myers Squibb | [Undergraduate Intern, Computational Chemistry: Predictive Molecular Design](https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1609307?s=gh-internships-2027) | San Diego - CA - US | 2026-12-10 |
-| Bristol Myers Squibb | [Radiopharmaceutical Engineering and Design - Fall Co-op](https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1609417?s=gh-internships-2027) | Indianapolis - RayzeBio - IN | 2026-12-10 |
-| AstraZeneca | [Summer 2027 Research Assistant – AI Drug Discovery in Preclinical Hematology](https://zapply.jobs/l/d/workday-astrazeneca-careers-R-266232?s=gh-internships-2027) | Cambridge Kendall SQ - MA | 2026-12-10 |
-| AstraZeneca | [Summer 2027 Research Assistant – Novel Hematological Cancer Drug Research](https://zapply.jobs/l/d/workday-astrazeneca-careers-R-266229?s=gh-internships-2027) | Cambridge Kendall SQ - MA | 2026-12-10 |
-| Plexus | [Intern - Design Assurance (Summer 2027)](https://zapply.jobs/l/d/workday-plexus-plexus-careers-R044366?s=gh-internships-2027) | Raleigh, NC | 2026-12-10 |
-| Plexus | [Intern - User Centered Design (Summer 2027)](https://zapply.jobs/l/d/workday-plexus-plexus-careers-R041132?s=gh-internships-2027) | Neenah, WI | 2026-12-10 |
-| Trane Technologies | [Mechanical Design Intern](https://zapply.jobs/l/d/workday-tranetechnologies-trane-technologies-car-JR-14126?s=gh-internships-2027) | La Crosse, Wisconsin | 2026-12-10 |
-| Bose | [Audio Machine Learning Research Intern   Summer 2027](https://zapply.jobs/l/d/workday-boseallaboutme-bose-careers-R29446?s=gh-internships-2027) | US, MA - Framingham | 2026-12-10 |
+| Menasha Corporation | [Industrial Engineering Intern](https://zapply.jobs/l/d/workday-menasha-menashacorp-R16684?s=gh-internships-2027) | Neenah, Wisconsin | 2026-12-10 |
+| Menasha Corporation | [Engineering Intern](https://zapply.jobs/l/d/workday-menasha-menashacorp-R16631?s=gh-internships-2027) | Alsip, Illinois | 2026-12-10 |
+| Visa | [Staff Research Scientist, Intern - PhD Quantum Security, Communications, and/or Networking](https://zapply.jobs/l/d/workday-visa-visa-REF091614W?s=gh-internships-2027) | Foster City, CA | 2026-12-10 |
+| Analog Devices | [Design Verification Engineer Intern](https://zapply.jobs/l/d/workday-analogdevices-external-R269966?s=gh-internships-2027) | NC Durham | 2026-12-10 |
+| ASML | [Internship - Optical Design Engineer](https://zapply.jobs/l/d/workday-asml-asmlext1-J-00358233?s=gh-internships-2027) | Wilton, CT, USA | 2026-12-10 |
+| Amentum | [Intern - Electrical/Imagery Test & Design Engineer Spring Intern](https://zapply.jobs/l/d/workday-pae-amentum-careers-R0176177?s=gh-internships-2027) | AL-Huntsville | 2026-12-10 |
 | Micron | [Intern - Design Engineer](https://zapply.jobs/l/d/eightfold-micron-46025469?s=gh-internships-2027) | San Jose, California, United... | 2026-12-10 |
 | Nokia | [Quantum Information Research Intern](https://zapply.jobs/l/d/oracle-nokia-42688?s=gh-internships-2027) | United States | 2026-12-10 |
 | Atlantic Health System | [Medical Laboratory Scientist Intern](https://zapply.jobs/l/d/oracle-atlantic-health-35126?s=gh-internships-2027) | Morristown, NJ, United States | 2026-12-10 |
 | Goaly | [AI Research Scientist Intern - Summer 2027 (PHD/MS)](https://zapply.jobs/l/d/ashby-goaly-4d3afb75-c653-4064-94c8-3c12b2259363?s=gh-internships-2027) | Palo Alto, CA, USA | 2026-12-10 |
-| Ardian | [Corporate Finance Intern - January 2027   NYC](https://zapply.jobs/l/d/workday-ardian-ardiancareers-JR1002367?s=gh-internships-2027) | New York | 2026-12-10 |
-| AstraZeneca | [Summer 2027 Workplace Services Operations Intern](https://zapply.jobs/l/d/workday-astrazeneca-careers-R-266235?s=gh-internships-2027) | Cambridge Kendall SQ - MA | 2026-12-10 |
+| Menasha Corporation | [Finance Intern](https://zapply.jobs/l/d/workday-menasha-menashacorp-R16484?s=gh-internships-2027) | Neenah, Wisconsin | 2026-12-10 |
+| Menasha Corporation | [Finance Intern](https://zapply.jobs/l/d/workday-menasha-menashacorp-R16488?s=gh-internships-2027) | Neenah, Wisconsin | 2026-12-10 |
+| Menasha Corporation | [Logistics Intern 2027](https://zapply.jobs/l/d/workday-menasha-menashacorp-R16489?s=gh-internships-2027) | Neenah Wisconsin | 2026-12-10 |
+| Proofpoint | [Technical Program Manager Intern](https://zapply.jobs/l/d/workday-proofpoint-proofpointcareers-R15116?s=gh-internships-2027) | Sunnyvale, CA | 2026-12-10 |
+| Formlabs | [Marketing Events Logistics Intern (Winter/Spring 2027)](https://zapply.jobs/l/d/greenhouse-formlabs-8439195?s=gh-internships-2027) | Somerville, MA | 2026-12-10 |
+| Bosch Group | [Human Resources Intern (Winter 2027)](https://zapply.jobs/l/d/sr-BoschGroup-744000166445979?s=gh-internships-2027) | Londonderry, NH | 2026-12-10 |
+| PNC Financial Services | [Human Resources Summer Internship](https://zapply.jobs/l/d/workday-pnc-external-R244204?s=gh-internships-2027) | PA - Pittsburgh | 2026-12-10 |
+| Thermo Fisher Scientific | [2027 FLDP Finance Intern](https://zapply.jobs/l/d/workday-thermofisher-thermofishercareers-R-01361452?s=gh-internships-2027) | Waltham Massachusetts | 2026-12-10 |
+| Intel | [Foundry Construction, Supply Chain and Sourcing - (Graduate Intern)](https://zapply.jobs/l/d/workday-intel-external-JR0289659?s=gh-internships-2027) | US, New Mexico, Albuquerque | 2026-12-10 |
+| Entegris | [IT Digital Ops & Supply Chain Data Co-Op](https://zapply.jobs/l/d/workday-entegris-entegriscareers-REQ-14413?s=gh-internships-2027) | Round Rock, TX | 2026-12-10 |
 | Oshkosh Corporation | [Global Procurement & Supply Chain Intern](https://zapply.jobs/l/d/workday-oshkoshcorporation-oshkosh-R50270?s=gh-internships-2027) | Oshkosh, Wisconsin, United States | 2026-12-10 |
-| Rocket Companies | [Public Relations Intern - Summer 2027](https://zapply.jobs/l/d/workday-quickenloans-rocket-careers-R-084660?s=gh-internships-2027) | Detroit, MI | 2026-12-10 |
-| HP Inc | [Strategy Intern](https://zapply.jobs/l/d/workday-hp-externalcareersite-UNI4673?s=gh-internships-2027) | Spring, Texas, United States of... | 2026-12-10 |
+| Sherwin-Williams | [2027 HR Intern - Bowling Green, KY](https://zapply.jobs/l/d/oracle-sherwin-williams-2625377?s=gh-internships-2027) | Bowling Green, KY, United States | 2026-12-10 |
 | Kroger | [Summer 2027 Finance Intern - King Soopers](https://zapply.jobs/l/d/oracle-kroger-261525?s=gh-internships-2027) | Denver, CO, United States | 2026-12-10 |
 | Kroger | [Spring 2027 Human Resource Intern-Supply Chain](https://zapply.jobs/l/d/oracle-kroger-261649?s=gh-internships-2027) | Murfreesboro, TN, United States | 2026-12-10 |
 | Kroger | [Spring 2027 Information Tech Intern- Supply Chain](https://zapply.jobs/l/d/oracle-kroger-261654?s=gh-internships-2027) | Murfreesboro, TN, United States | 2026-12-10 |
-| Sherwin-Williams | [2027 HR Intern - Bowling Green, KY](https://zapply.jobs/l/d/oracle-sherwin-williams-2625377?s=gh-internships-2027) | Bowling Green, KY, United States | 2026-12-10 |
 | GM Financial | [Intern - Human Resources](https://zapply.jobs/l/d/oracle-gm-financial-261434?s=gh-internships-2027) | Fort Worth, TX, United States | 2026-12-10 |
 | Sherwin-Williams | [2027 Supply Chain Intern - Cleveland, OH](https://zapply.jobs/l/d/oracle-sherwin-williams-2625419?s=gh-internships-2027) | Cleveland, OH, United States | 2026-12-10 |
 | BAE Systems | [Logistics Intern III, (Onsite)](https://zapply.jobs/l/d/phenom-bae-systems-129220BR?s=gh-internships-2027) | Austin, Texas | 2026-12-10 |
-| HNTB | [Returning Corporate Communications Intern - Winter 2026/2027 (For Current/Former HNTB Interns Only)](https://zapply.jobs/l/d/workday-hntb-hntb-careers-R-32711?s=gh-internships-2027) | Kansas City, MO | 2026-12-10 |
 | Lucid Motors | [Intern, Supply Chain - Summer 2027](https://zapply.jobs/l/d/greenhouse-lucidmotors-5321869007?s=gh-internships-2027) | Phoenix, AZ | 2026-12-10 |
 | Hitachi | [Procurement and Supply Chain Intern](https://zapply.jobs/l/d/workday-hitachi-hitachi-R0154486?s=gh-internships-2027) | Norman, Oklahoma, United States | 2026-12-10 |
 | Lucid Motors | [Intern, Supply Chain - Summer 2027](https://zapply.jobs/l/d/greenhouse-lucidmotors-5321776007?s=gh-internships-2027) | Newark, CA | 2026-12-10 |
 | CACI | [Oracle Fusion Supply Chain Management Intern - Summer 2027](https://zapply.jobs/l/d/workday-caci-external-335882?s=gh-internships-2027) | Stafford VA US | 2026-12-10 |
-| AbbVie | [2027 Technical Operations Intern - Drug Product Pilot Plant](https://zapply.jobs/l/d/sr-AbbVie-3743990017340236?s=gh-internships-2027) | North Chicago, IL | 2026-12-10 |
-| Lockheed Martin | [Global Supply Chain - Intern](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478364281?s=gh-internships-2027) | Fort Worth, TX | 2026-12-10 |
+| Sphere Entertainment Co. | [Technology Operations Graduate Student Associate Intern](https://www.sphereentertainmentco.com/job/5321548007?gh_jid=5321548007&utm_source=Simplify&ref=Simplify) | Burbank, CA | 2026-12-10 |
+| Universal Health Services | [Software Engineer Intern](https://jobs.uhsinc.com/jobs/399410?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | King of Prussia, PA | 2026-12-10 |
+| ↳ | [Software Engineer Intern](https://jobs.uhsinc.com/jobs/399372?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | King of Prussia, PA | 2026-12-10 |
 | Winklevoss Capital | [Software Engineer Intern](https://jobs.ashbyhq.com/winklevosscapital/993a02c3-0169-40e9-90d9-89ab73a4ec28/application?embed=true&utm_source=Simplify&ref=Simplify) | NYC | 2026-12-10 |
 | Royal Bank of Canada | [Wealth Management Technology/Developer Intern](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada; Vancouver, BC, Canada | 2026-12-10 |
 | Proofpoint | [AI Integration Intern](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Toronto-Canada/AI-Integration-Intern_R15131?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-12-10 |
 | General Dynamics Information Technology | [Cloud Developer Intern](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2027-Cloud-Developer-Intern_RQ233797-3?utm_source=Simplify&ref=Simplify) | Falls Church, VA | 2026-12-10 |
 | ↳ | [Software Development Intern](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Chantilly/GDIT-Summer-Internship-Program---Summer-2027-Software-Development-Internship--_RQ233859?utm_source=Simplify&ref=Simplify) | Chantilly, VA | 2026-12-10 |
-| FormFactor | [Automation Software Engineer Intern](https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Livermore-CA/Intern--Automation-Software-Engineer_JR101588?utm_source=Simplify&ref=Simplify) | Livermore, CA | 2026-12-10 |
 | AeroVironment | [Software Quality Assurance Engineering Intern](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Melbourne-FL/Software-Quality-Assurance-Engineering-Intern_9586?utm_source=Simplify&ref=Simplify) | Melbourne, FL | 2026-12-10 |
 | 🔥 Adobe | [Design Engineer Intern](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Engineering-Designer_R173616?utm_source=Simplify&ref=Simplify) | SF; San Jose, CA | 2026-12-10 |
 | Aptima | [Software Engineer Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689662?utm_source=Simplify&ref=Simplify) | Fairborn, OH | 2026-12-10 |
@@ -965,11 +975,12 @@ one list.
 | Forward Networks | [Productivity Engineering Intern](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228737003?utm_source=Simplify&ref=Simplify) | Santa Clara, CA | 2026-12-10 |
 | ↳ | [Software Engineer Intern - Java - Apps Team](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228746003?utm_source=Simplify&ref=Simplify) | Santa Clara, CA | 2026-12-10 |
 | ↳ | [AI Engineering Intern](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228732003?utm_source=Simplify&ref=Simplify) | Santa Clara, CA | 2026-12-10 |
-| iCapital Network | [Post-Investments Technology Intern](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958702002?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-10 |
-| Javelin Global Commodities | [Software Engineering Intern](https://apply.workable.com/javelin-global-commodities/j/E8A0DF125D/apply?utm_source=Simplify&ref=Simplify) | London, UK | 2026-12-10 |
 | UMB | [Data Product Management Intern](https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/Data-Product-Management-Intern_R-9900-1?utm_source=Simplify&ref=Simplify) | Kansas City, MO | 2026-12-10 |
 | 🔥 CrowdStrike | [IT Launch Intern](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/IT-Launch-Intern--Summer-2027-_R31046?utm_source=Simplify&ref=Simplify) | Austin, TX; Redmond, WA; Sunnyvale, CA | 2026-12-10 |
 | Smartsheet | [Product Management Intern - Vsactual Team](https://job-boards.greenhouse.io/smartsheetur/jobs/8471315?utm_source=Simplify&ref=Simplify) | Bellevue, WA | 2026-12-10 |
+| Port Authority NY NJ | [Summer Intern - Regional Planning](https://jobs.jobvite.com/panynj/job/o34cBfwE?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify) | NYC | 2026-12-10 |
+| Nokia | [Quantum Information Research Intern](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42688?utm_source=Simplify&ref=Simplify) | New Providence, NJ | 2026-12-10 |
+| Landmark Credit Union | [Data Analytics Intern](https://jobs.dayforcehcm.com/en-US/landmarkcu/CANDIDATEPORTAL/jobs/19382?utm_source=Simplify&ref=Simplify) | Brookfield, WI | 2026-12-10 |
 | Standard Aero | [Data Analyst Intern](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10361?utm_source=Simplify&ref=Simplify) | Winnipeg, MB, Canada | 2026-12-10 |
 | Walmart | [Corporate Intern: APD Automation Engineer 🎓](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Bentonville-AR/Summer-2027-Corporate-Intern--APD-Automation-Engineer---Masters_R-2728213?utm_source=Simplify&ref=Simplify) | Bentonville, AR | 2026-12-10 |
 | State of North Carolina | [Advancing GIS-Based Natural Resource Management for NC State Parks Intern](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Advancing-GIS-Based-Natural-Resource-Management-for-NC-State-Parks_JR-130374-1?utm_source=Simplify&ref=Simplify) | North Carolina | 2026-12-10 |
@@ -1001,7 +1012,6 @@ one list.
 | Keysight Technologies | [Machine Learning Engineer Intern 🎓](https://jobs.keysight.com/jobs/60402?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Loveland, CO; Santa Rosa, CA | 2026-12-10 |
 | Samsung Research America | [Wireless Connectivity & AI Incubation Research Intern 🎓](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971836002?utm_source=Simplify&ref=Simplify) | Plano, TX | 2026-12-10 |
 | Post Holdings | [Applied Analytics Intern](https://jobs.postholdings.com/jobs/39005?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | St. Louis, MO | 2026-12-10 |
-| iCapital Network | [Business Solutions Intern](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8974579002?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-10 |
 | Mackenzie Investments | [Quantitative Developer Intern - Investment Management - Fixed Income Platform Engineering](https://careersen-mackenzieinvestments.icims.com/jobs/6754/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify) | Ontario, Canada | 2026-12-10 |
 | ↳ | [Global Macro Research Analyst Intern 🎓](https://careersen-mackenzieinvestments.icims.com/jobs/6756/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify) | Ontario, Canada | 2026-12-10 |
 | Semtech | [Applications Engineer Intern - University Placement Year](https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/GBR--Stansted/Applications-Engineer-Internship--University-Placement-Year-2027-_REQ3744?utm_source=Simplify&ref=Simplify) | Stansted, Sevenoaks, UK | 2026-12-10 |
@@ -1016,9 +1026,6 @@ one list.
 | Lightmatter | [Laser Development Intern 🎓](https://boards.greenhouse.io/lightmatter/jobs/5506048008?utm_source=Simplify&ref=Simplify) | Mountain View, CA | 2026-12-10 |
 | Renesas Electronics | [Reliability Stress Lab Engineering Intern](https://jobs.smartrecruiters.com/RenesasElectronics/744000166307190?utm_source=Simplify&ref=Simplify) | Palm Bay, FL | 2026-12-10 |
 | ↳ | [Failure Analysis Engineering Intern](https://jobs.smartrecruiters.com/RenesasElectronics/744000166304909?utm_source=Simplify&ref=Simplify) | Palm Bay, FL | 2026-12-10 |
-| Schneider Electric | [Electrical Engineer Intern](https://se.jibeapply.com/jobs/145215?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Cedar Rapids, IA | 2026-12-10 |
-| ↳ | [Firmware/Software Engineer Intern](https://se.jibeapply.com/jobs/145214?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Cedar Rapids, IA | 2026-12-10 |
-| Acquired Data Solutions | [Test Integration Engineer Intern](https://acquiredata.bamboohr.com/careers/26/?utm_source=Simplify&ref=Simplify) | Rockville, MD | 2026-12-10 |
 | CDW | [On Campus Internship - DePaul University](https://www.builtinseattle.com/job/campus-internship-depaul-university/12445608) | USA | 2026-12-10 |
 | HNTB | [WED - Intern Civil Engineer (Summer 2027) (For Current & Recent HNTB Interns Only)](https://www.builtinseattle.com/job/wed-intern-civil-engineer-summer-2027-current-recent-hntb-interns-only/13153846) | Bellevue, Washington | 2026-12-10 |
 | ACLU of Washington | [2027 Summer Legal Internship](https://www.builtinseattle.com/job/2027-summer-legal-internship/13121700) | Seattle, Washington | 2026-12-10 |
@@ -1067,6 +1074,8 @@ one list.
 | Bayesian Health | [Data Science Intern](https://go.vansh.nyc/1W6?s=y) | Remote; United States | 2026-12-09 |
 | Amazon | [Robotics Software Development Engineer Intern](https://go.vansh.nyc/1Ws?s=y) | Toronto, Canada | 2026-12-09 |
 | Adobe | [Design Engineer Intern](https://go.vansh.nyc/1XW?s=y) | San Francisco, CA; San Jose, CA | 2026-12-09 |
+| iCapital Network | [Post-Investments Technology Intern](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958702002?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-09 |
+| Javelin Global Commodities | [Software Engineering Intern](https://apply.workable.com/javelin-global-commodities/j/E8A0DF125D/apply?utm_source=Simplify&ref=Simplify) | London, UK | 2026-12-09 |
 | OCLC | [Software Engineer Intern](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003995?utm_source=Simplify&ref=Simplify) | Dublin, OH | 2026-12-09 |
 | Goaly | [Applied AI Engineer Intern](https://jobs.ashbyhq.com/goaly/6839db90-003c-4d0c-811a-f1bfebca53db/application?embed=true&utm_source=Simplify&ref=Simplify) | Palo Alto, CA | 2026-12-09 |
 | Booz Allen | [Software Developer Intern 🎓](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/University--2027-Summer-Games-Software-Developer-Intern---McLean--VA_R0255033?utm_source=Simplify&ref=Simplify) | McLean, VA | 2026-12-09 |
@@ -1078,14 +1087,12 @@ one list.
 | Williams International | [Full Stack Developer Intern](https://recruiting.ultipro.com/WIL1006WI/JobBoard/b5d9d0d6-a149-4636-95d5-8dfede315cab/OpportunityDetail?opportunityId=85f3c1c1-2222-4aad-913e-782cf9c14ef5&utm_source=Simplify&ref=Simplify) | Pontiac, MI | 2026-12-09 |
 | Smartsheet | [Software Engineering Intern - Knowledge Graph Team](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8464329?utm_source=Simplify&ref=Simplify) | Bellevue, WA | 2026-12-09 |
 | Lucid Motors | [IT AI Engineering Intern](https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007&utm_source=Simplify&ref=Simplify) | Newark, CA | 2026-12-09 |
-| Medpace | [Software Development Co-op](https://careers.medpace.com/jobs/14082?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Cincinnati, OH | 2026-12-09 |
-| Thorlabs | [Graduate Software Engineering Scholarship Programme Intern](https://apply.workable.com/thorlabs/j/B8F04DB426/apply?utm_source=Simplify&ref=Simplify) | Ely, UK | 2026-12-09 |
 | Seaman Corporation | [Product Management & Pricing Intern](https://jobs.dayforcehcm.com/en-US/seamancorp/CANDIDATEPORTAL/jobs/4207?utm_source=Simplify&ref=Simplify) | Wooster, OH | 2026-12-09 |
 | Sallie Mae | [College Intern - Product Management - Student Lending](https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/College-Intern---Product-Management-Student-Lending_R26_000743?utm_source=Simplify&ref=Simplify) | Newark, DE | 2026-12-09 |
 | FieldPulse | [AI Product Manager Intern](https://ats.rippling.com/fieldpulse/jobs/687b0e5c-fa21-41e4-bc28-a61d801329f3?utm_source=Simplify&ref=Simplify) | Dallas, TX | 2026-12-09 |
+| iCapital Network | [Business Solutions Intern](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8974579002?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-09 |
 | Propio Language Services | [Data Analytics Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4527158?utm_source=Simplify&ref=Simplify) | Overland Park, KS | 2026-12-09 |
 | Samsung Research America | [Machine Learning Research Engineer Intern - AI Agent Security 🎓](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971522002?utm_source=Simplify&ref=Simplify) | Mountain View, CA | 2026-12-09 |
-| Sanofi | [Operational Excellence Digital Analytics Co-op](https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Framingham-MA/XMLNAME-2027-Summer-Co-op-Operational-Excellence-Digital-Analytics--Framingham--MA_R2851646-1?utm_source=Simplify&ref=Simplify) | Framingham, MA | 2026-12-09 |
 | Motorola Solutions | [Edge AI Engineer Intern](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Edge-AI-Engineering-Intern--Summer-2027-_R71568?utm_source=Simplify&ref=Simplify) | Plantation, FL | 2026-12-09 |
 | ↳ | [Audio Software Engineering Intern](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Audio-Software-Engineering-Intern--Summer-2027-_R71567?utm_source=Simplify&ref=Simplify) | Plantation, FL | 2026-12-09 |
 | Marvell | [Legal AI Enablement Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Legal-Operations-Intern--BS-BA---Summer-2027_2605582-1?utm_source=Simplify&ref=Simplify) | Santa Clara, CA | 2026-12-09 |
@@ -1104,8 +1111,9 @@ one list.
 | 🔥 Waymo | [Intern](https://careers.withwaymo.com/jobs?gh_jid=8464008&utm_source=Simplify&ref=Simplify) | Mountain View, CA | 2026-12-09 |
 | Samsung Research America | [Computational Designer Intern - 3D Specialist](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8963051002?utm_source=Simplify&ref=Simplify) | SF | 2026-12-09 |
 | ↳ | [Computational Designer Intern](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8975329002?utm_source=Simplify&ref=Simplify) | SF | 2026-12-09 |
-| National Life | [Data Science Intern - Summer 2027](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4489020009?utm_source=Simplify&ref=Simplify) | Montpelier, VT; Addison, TX | 2026-12-09 |
-| Kroll Bond Rating Agency | [Quantitative Modeling Intern 🎓](https://job-boards.greenhouse.io/krollbondratingagency/jobs/8974231002?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-09 |
+| Schneider Electric | [Electrical Engineer Intern](https://se.jibeapply.com/jobs/145215?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Cedar Rapids, IA | 2026-12-09 |
+| ↳ | [Firmware/Software Engineer Intern](https://se.jibeapply.com/jobs/145214?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Cedar Rapids, IA | 2026-12-09 |
+| Acquired Data Solutions | [Test Integration Engineer Intern](https://acquiredata.bamboohr.com/careers/26/?utm_source=Simplify&ref=Simplify) | Rockville, MD | 2026-12-09 |
 | Microchip Technology | [Student Engineering Intern](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/United-Kingdom---Whiteley/Student-Engineering-Intern--12-Month-Placement----Summer-2027-Start_R5084-26?utm_source=Simplify&ref=Simplify) | Whiteley, UK | 2026-12-09 |
 | Marvell | [Digital IC Design Intern Co-op - BS/MS](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Ottawa-Canada/Digital-IC-Design-Intern----BS-MS--Co-Op-2027_2605648?utm_source=Simplify&ref=Simplify) | Ottawa, ON, Canada | 2026-12-09 |
 | KLA | [Systems Engineering Intern 🎓](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Systems-Engineering-Intern_2643794?utm_source=Simplify&ref=Simplify) | Milpitas, CA | 2026-12-09 |
@@ -1118,8 +1126,6 @@ one list.
 | ↳ | [Firmware Engineer Intern - New Programs Engineering](https://www.tesla.com/careers/search/job/291785?utm_source=Simplify&ref=Simplify) | Fremont, CA | 2026-12-09 |
 | Ambiq | [Physical Design Intern](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469598009?utm_source=Simplify&ref=Simplify) | Austin, TX | 2026-12-09 |
 | ViaSat | [Software Engineer Intern](https://careers.viasat.com/jobs/12557?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | 4 locationsCalifornia; San Jose, CA; Carlsbad, CA; NYC | 2026-12-09 |
-| Banner Engineering | [Electrical Engineer Intern](https://recruiting.ultipro.com/ban1010/JobBoard/e9066a66-c3b9-e25c-d036-116705c05e46/OpportunityDetail?opportunityId=5f0a5a1f-1f1a-4477-be49-3b96520736f2&utm_source=Simplify&ref=Simplify) | Plymouth, MN | 2026-12-09 |
-| Noblis | [Computer Hardware Integration Intern](https://careers.noblis.org/jobs/29435?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Virginia Beach, VA; San Diego, CA | 2026-12-09 |
 | Globe Life | [Investment Intern - 2027 Spring Internship](https://www.builtinseattle.com/job/investment-intern-2027-spring-internship/12186700) | USA | 2026-12-09 |
 | Cannon Corp. | [Civil Engineering Intern - Land Development](https://www.builtinseattle.com/job/civil-engineering-intern-land-development/13048666) | Seattle, Washington | 2026-12-09 |
 | Sealaska Corporation | [Benefits Intern (THTBC) - Summer 2027](https://www.builtinseattle.com/job/benefits-intern-thtbc-summer-2027/13042576) | — | 2026-12-09 |
@@ -1149,7 +1155,6 @@ one list.
 | Lucid Motors | [IT AI Engineering Intern](https://go.vansh.nyc/1V4?s=y) | Newark, CA | 2026-12-08 |
 | LinkedIn | [Information Security Engineering Intern, Detection and Response](https://go.vansh.nyc/1Vf?s=y) | Sunnyvale, CA | 2026-12-08 |
 | Leidos | [Software Engineer Intern](https://go.vansh.nyc/1WF?s=y) | Lawton, OK | 2026-12-08 |
-| L3Harris Technologies | [Software/Cloud Engineer Intern](https://go.vansh.nyc/1Vw?s=y) | Melbourne, FL | 2026-12-08 |
 | Keysight Technologies | [AI and Business Analytics Intern](https://go.vansh.nyc/1Ve?s=y) | Santa Rosa, CA | 2026-12-08 |
 | Johns Hopkins Applied Physics Laboratory | [Security Analyst Intern](https://go.vansh.nyc/1W5?s=y) | Laurel, MD | 2026-12-08 |
 | Innovative Defense Technologies | [Tactical Software Engineer Intern](https://go.vansh.nyc/1UX?s=y) | Mt Laurel, NJ | 2026-12-08 |
@@ -1165,6 +1170,8 @@ one list.
 | Amazon | [Software Engineer Intern](https://go.vansh.nyc/21R?s=y) | San Francisco, CA | 2026-12-08 |
 | ↳ | [Software Engineer Intern](https://go.vansh.nyc/1Vm?s=y) | San Francisco, CA | 2026-12-08 |
 | AbbVie | [Global Patient Safety Advanced Capabilities & AI Acceleration Intern](https://go.vansh.nyc/1Vc?s=y) | North Chicago, IL | 2026-12-08 |
+| Medpace | [Software Development Co-op](https://careers.medpace.com/jobs/14082?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Cincinnati, OH | 2026-12-08 |
+| Thorlabs | [Graduate Software Engineering Scholarship Programme Intern](https://apply.workable.com/thorlabs/j/B8F04DB426/apply?utm_source=Simplify&ref=Simplify) | Ely, UK | 2026-12-08 |
 | Synopsys | [Technical Engineering Intern 🎓](https://synopsys.avature.net/careers/JobDetail/19910?utm_source=Simplify&ref=Simplify) | Austin, TX | 2026-12-08 |
 | Smartsheet | [Software Engineering Intern - Vsactual](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760?utm_source=Simplify&ref=Simplify) | Bellevue, WA | 2026-12-08 |
 | The American Housing Corporation | [Software Engineering Intern](https://jobs.ashbyhq.com/american-housing/b74655eb-0ac4-4603-8fbc-557b14247c9b/application?embed=true&utm_source=Simplify&ref=Simplify) | Austin, TX | 2026-12-08 |
@@ -1183,8 +1190,10 @@ one list.
 | Samsung Research America | [2027 Spring/Summer Intern - Memory and Personalization 🎓](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8973021002?utm_source=Simplify&ref=Simplify) | Mountain View, CA | 2026-12-08 |
 | 🔥 NVIDIA | [Product Management MBA Intern - Gaming - Content Creation And PC AI 🎓](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2029334?utm_source=Simplify&ref=Simplify) | Canada; Santa Clara, CA; United States | 2026-12-08 |
 | Smartsheet | [Product Management Intern - AI Experiences Team](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8457673?utm_source=Simplify&ref=Simplify) | Bellevue, WA | 2026-12-08 |
+| National Life | [Data Science Intern - Summer 2027](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4489020009?utm_source=Simplify&ref=Simplify) | Montpelier, VT; Addison, TX | 2026-12-08 |
 | Synopsys | [R&D Intern - AI-Driven FPGA 🎓](https://synopsys.avature.net/careers/JobDetail/20005?utm_source=Simplify&ref=Simplify) | Sunnyvale, CA | 2026-12-08 |
 | The Aerospace Corporation | [Data Engineer Intern](https://aero.wd5.myworkdayjobs.com/external/job/Chantilly-VA/XMLNAME-2027-Data-Engineer-Undergrad-Intern_R017396?utm_source=Simplify&ref=Simplify) | Chantilly, VA | 2026-12-08 |
+| Philo Labs | [Member of Technical Staff Intern](https://jobs.ashbyhq.com/philolabs/1b8fea9c-5a1c-48af-b201-1fdd6c3f88a8/application?embed=true&utm_source=Simplify&ref=Simplify) | SF | 2026-12-08 |
 | Marmon Holdings | [ERP Data Reporting Intern](https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Chicago-IL/ERP-Data-Reporting-Intern_JR0000047462?utm_source=Simplify&ref=Simplify) | Chicago, IL | 2026-12-08 |
 | ↳ | [ERP Data Reporting Intern](https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/ERP-Data-Reporting-Intern_JR0000047462-1?utm_source=Simplify&ref=Simplify) | Chicago, IL | 2026-12-08 |
 | Kentucky Farm Bureau | [Business Research Assistant Intern](https://careers-kyfb.icims.com/jobs/2485/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify) | Louisville, KY | 2026-12-08 |
@@ -1196,14 +1205,15 @@ one list.
 | Intuitive Surgical | [Computer Vision Engineer Intern 🎓](https://jobs.smartrecruiters.com/Intuitive/744000165830379?utm_source=Simplify&ref=Simplify) | Sunnyvale, CA | 2026-12-08 |
 | Robert Bosch Venture Capital | [AI for Embedded System Intern 🎓](https://jobs.smartrecruiters.com/BoschGroup/744000165828909?utm_source=Simplify&ref=Simplify) | Pittsburgh, PA | 2026-12-08 |
 | iCapital Network | [Data Governance Intern - Engineering and Analytics](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958773002?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-08 |
+| Kroll Bond Rating Agency | [Quantitative Modeling Intern 🎓](https://job-boards.greenhouse.io/krollbondratingagency/jobs/8974231002?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-08 |
 | MerQube | [Financial Engineering Intern](https://job-boards.greenhouse.io/merqube/jobs/4734604006?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-08 |
+| Banner Engineering | [Electrical Engineer Intern](https://recruiting.ultipro.com/ban1010/JobBoard/e9066a66-c3b9-e25c-d036-116705c05e46/OpportunityDetail?opportunityId=5f0a5a1f-1f1a-4477-be49-3b96520736f2&utm_source=Simplify&ref=Simplify) | Plymouth, MN | 2026-12-08 |
+| Noblis | [Computer Hardware Integration Intern](https://careers.noblis.org/jobs/29435?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Virginia Beach, VA; San Diego, CA | 2026-12-08 |
 | Echodyne | [Radar Verification & Flight Test Intern](https://job-boards.greenhouse.io/echodyneinternships/jobs/4734265006?utm_source=Simplify&ref=Simplify) | Kirkland, WA | 2026-12-08 |
 | Scout AI | [Embedded Software Engineer Intern](https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292/application?embed=true&utm_source=Simplify&ref=Simplify) | Sunnyvale, CA | 2026-12-08 |
 | Boston Dynamics | [Compute Electrical Engineer Co-op](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Compute-Electrical-Engineer-Co-Op_R3488?utm_source=Simplify&ref=Simplify) | Waltham, MA | 2026-12-08 |
 | Nokia | [Bell Labs Platform & ASIC Research Intern 🎓](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41797?utm_source=Simplify&ref=Simplify) | New Jersey | 2026-12-08 |
 | Ralliant | [Hardware Engineer Intern](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11206?utm_source=Simplify&ref=Simplify) | Beaverton, OR | 2026-12-08 |
-| Honeywell Aerospace | [Embedded Software Engineer Intern](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/99122790?utm_source=Simplify&ref=Simplify) | Tewkesbury, UK | 2026-12-08 |
-| AHBL | [Intern - Civil Engineering](https://www.builtinseattle.com/job/intern-civil-engineering/12992256) | — | 2026-12-08 |
 | KPFF Consulting Engineers | [Civil Engineering Internship](https://www.builtinseattle.com/job/civil-engineering-internship/12990880) | Seattle, Washington | 2026-12-08 |
 | Brown and Caldwell | [Sales and Marketing Intern - Summer 2027 (West)](https://www.builtinseattle.com/job/sales-and-marketing-intern-summer-2027-west/12950838) | Seattle, Washington | 2026-12-08 |
 | Aerotek | [Sales Internship](https://www.builtinseattle.com/job/sales-internship/12948970) | — | 2026-12-08 |
@@ -1227,6 +1237,7 @@ one list.
 | Proterra | [Cybersecurity Intern](https://go.vansh.nyc/1WG?s=y) | Greer, SC | 2026-12-07 |
 | Proofpoint | [AI Platform Engineer Intern, Enterprise AI Enablement](https://go.vansh.nyc/1Vq?s=y) | Sunnyvale, CA | 2026-12-07 |
 | Pinterest | [Software Engineer Intern, AI Enablement](https://go.vansh.nyc/1U7?s=y) | San Francisco, CA; Seattle, WA | 2026-12-07 |
+| Philo Labs | [Member of Technical Staff Intern](https://go.vansh.nyc/22x?s=y) | San Francisco, CA | 2026-12-07 |
 | Nebo | [Full Stack Engineering Intern](https://go.vansh.nyc/1Uf?s=y) | Atlanta, GA | 2026-12-07 |
 | Morgan Street | [Security Intern](https://go.vansh.nyc/1WQ?s=y) | Chicago, IL | 2026-12-07 |
 | MerQube | [Financial Engineering Intern](https://go.vansh.nyc/1Ur?s=y) | New York, NY | 2026-12-07 |
@@ -1277,6 +1288,7 @@ one list.
 | Bristol Myers Squibb | [Deep Learning & Foundation Models for Drug Discovery Intern 🎓](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Deep-Learning---Foundation-Models-for-Drug-Discovery-Intern--PhD-_R1609297?utm_source=Simplify&ref=Simplify) | Cambridge, MA | 2026-12-07 |
 | AeroVironment | [Data Analytics and Generative AI Intern](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Data-Analytics-and-GenAI-Intern_9513?utm_source=Simplify&ref=Simplify) | Simi Valley, CA | 2026-12-07 |
 | ↳ | [Data Analytics and GenAI Intern](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Albuquerque-NM/Data-Analytics-and-GenAI-Intern_9515?utm_source=Simplify&ref=Simplify) | Albuquerque, NM | 2026-12-07 |
+| Honeywell Aerospace | [Embedded Software Engineer Intern](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/99122790?utm_source=Simplify&ref=Simplify) | Tewkesbury, UK | 2026-12-07 |
 | Marvell | [Synthesis and STA Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Synthesis-and-STA-Intern--BS---Summer-2027_2604005-1?utm_source=Simplify&ref=Simplify) | Santa Clara, CA | 2026-12-07 |
 | ↳ | [RTL Design Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/RTL-Design-Intern--BS---Summer-2027_2604006?utm_source=Simplify&ref=Simplify) | Santa Clara, CA | 2026-12-07 |
 | ↳ | [RTL Design Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/RTL-Design-Intern--BS---Summer-2027_2604006-1?utm_source=Simplify&ref=Simplify) | Santa Clara, CA | 2026-12-07 |
@@ -1292,6 +1304,8 @@ one list.
 | OpenX Technologies | [Intern - Marketing Design](https://www.builtinseattle.com/job/intern-marketing-design/12940027) | USA | 2026-12-07 |
 | Holland America Group | [Intern, Sales Strategy](https://www.builtinseattle.com/job/intern-sales-strategy/12378142) | Seattle, Washington | 2026-12-07 |
 | Pinterest | [Software Engineer Intern, AI Enablement (USA)](https://www.builtinseattle.com/job/software-engineer-intern-ai-enablement-usa/12939901) | Seattle, Washington | 2026-12-07 |
+| PayPal | [Cybersecurity Risk Intern](https://paypal.wd1.myworkdayjobs.com/jobs/job/Central-Singapore-Singapore/Cybersecurity-Risk-Intern_R0138933) | Central Singapore, Singapore | 2026-12-07 |
+| PayPal | [Cybersecurity Risk Intern](https://paypal.wd1.myworkdayjobs.com/jobs/job/Sydney-New-South-Wales-Australia/Cybersecurity-Risk-Intern_R0138787) | Sydney, New South Wales, Australia | 2026-12-07 |
 | Zebra Technologies | [Firmware/Software Engineer Intern](https://go.vansh.nyc/1Uv?s=y) | Lincolnshire, IL | 2026-12-06 |
 | Underwriters Laboratories | [Data Science Intern](https://go.vansh.nyc/1Uy?s=y) | Remote; United States | 2026-12-06 |
 | Takeda | [Process Data Engineer Intern](https://go.vansh.nyc/1UP?s=y) | Lexington, MA | 2026-12-06 |
@@ -1318,17 +1332,16 @@ one list.
 | Ally Financial | [Technology Intern, Software Engineering](https://go.vansh.nyc/1UN?s=y) | Detroit, MI; Charlotte, NC | 2026-12-06 |
 | AeroVironment | [Data Analytics and GenAI Intern](https://go.vansh.nyc/1UJ?s=y) | Albuquerque, NM | 2026-12-06 |
 | ↳ | [Data Analytics and Generative AI Intern](https://go.vansh.nyc/1UK?s=y) | Simi Valley, CA | 2026-12-06 |
-| Amazon | [Software Engineering Intern](https://www.amazon.jobs/jobs/10622148/apply) | San Francisco, CA | 2026-12-06 |
-| Amazon | [Software Engineering Intern](https://www.amazon.jobs/jobs/10622151/apply) | San Francisco, CA | 2026-12-06 |
-| Amazon | [Software Engineering Intern](https://www.amazon.jobs/jobs/10622155/apply) | San Francisco, CA | 2026-12-06 |
-| Amazon | [Software Engineering Intern](https://www.amazon.jobs/jobs/10622153/apply) | San Francisco, CA | 2026-12-06 |
 | Amazon | [Software Engineering Intern](https://www.amazon.jobs/jobs/10622149/apply) | San Francisco, CA | 2026-12-06 |
-| Amazon | [Software Engineering Intern](https://www.amazon.jobs/jobs/10622150/apply) | San Francisco, CA | 2026-12-06 |
+| Amazon | [Software Engineering Intern](https://www.amazon.jobs/jobs/10622148/apply) | San Francisco, CA | 2026-12-06 |
+| Amazon | [Software Engineering Intern](https://www.amazon.jobs/jobs/10622146/apply) | San Francisco, CA | 2026-12-06 |
+| Amazon | [Software Engineering Intern](https://www.amazon.jobs/jobs/10622153/apply) | San Francisco, CA | 2026-12-06 |
+| Amazon | [Software Engineering Intern](https://www.amazon.jobs/jobs/10622151/apply) | San Francisco, CA | 2026-12-06 |
 | Amazon | [Software Engineering Intern](https://www.amazon.jobs/jobs/10622152/apply) | San Francisco, CA | 2026-12-06 |
-| Microsoft | [Software Engineer: Intern Opportunities for University Students - CoreAI - Redmond - WA](https://apply.careers.microsoft.com/careers/job/1970393557114913) | Redmond, WA | 2026-12-06 |
+| Amazon | [Software Engineering Intern](https://www.amazon.jobs/jobs/10622155/apply) | San Francisco, CA | 2026-12-06 |
+| Amazon | [Software Engineering Intern](https://www.amazon.jobs/jobs/10622150/apply) | San Francisco, CA | 2026-12-06 |
 | Solventum | [Data Science Intern](https://healthcare.wd1.myworkdayjobs.com/search/job/US-Minnesota-Eagan/Data-Science-Intern--Solventum---Summer-2027-_R01135929?utm_source=Simplify&ref=Simplify) | Eagan, MN | 2026-12-06 |
 | RTX | [Statistics & Data Analytics Intern](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Statistics---Data-Analytics-Intern---Summer-2027_01891089?utm_source=Simplify&ref=Simplify) | East Hartford, CT | 2026-12-06 |
-| Seven Research | [Machine Learning Engineer Intern](https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-06 |
 | Squarepoint Capital | [Software Developer Intern](https://go.vansh.nyc/1Tw?s=y) | Montreal, Canada | 2026-12-05 |
 | Solventum | [Data Science Intern](https://go.vansh.nyc/1TT?s=y) | Eagan, MN | 2026-12-05 |
 | Seven Research | [Machine Learning Engineer Intern](https://go.vansh.nyc/1Tc?s=y) | New York, NY | 2026-12-05 |
@@ -1344,14 +1357,13 @@ one list.
 | Amazon | [Software Engineering Intern](https://www.amazon.jobs/jobs/10621265/apply) | San Francisco, CA | 2026-12-05 |
 | Amazon | [Software Engineering Intern](https://www.amazon.jobs/jobs/10621264/apply) | San Francisco, CA | 2026-12-05 |
 | Amazon | [Software Engineering Intern](https://www.amazon.jobs/jobs/10621263/apply) | San Francisco, CA | 2026-12-05 |
+| Microsoft | [Software Engineer: Intern Opportunities for University Students - CoreAI - Redmond - WA](https://apply.careers.microsoft.com/careers/job/1970393557114913) | Redmond, WA | 2026-12-05 |
 | Starfish Space | [Software Engineer Intern](https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e/application?embed=true&utm_source=Simplify&ref=Simplify) | Tukwila, WA | 2026-12-05 |
 | 🔥 Tesla | [Service Engineer Intern - Product Support Engineer - Service Engineering](https://www.tesla.com/careers/search/job/292179?utm_source=Simplify&ref=Simplify) | Palo Alto, CA | 2026-12-05 |
 | Tactile Medical | [Salesforce Software Engineer Intern](https://job-boards.greenhouse.io/tactilemedical/jobs/4530529009?utm_source=Simplify&ref=Simplify) | Minneapolis, MN | 2026-12-05 |
 | TerraPower | [Digital Twin Developer Intern](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009?utm_source=Simplify&ref=Simplify) | Bellevue, WA | 2026-12-05 |
-| Ralliant | [Software Engineer Intern](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11383?utm_source=Simplify&ref=Simplify) | Beaverton, OR | 2026-12-05 |
-| Integration Innovation (i3) | [Software Engineering Intern](https://i3-corps.jibeapply.com/jobs/5819?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Huntsville, AL | 2026-12-05 |
-| Synopsys | [Software Engineering Intern - Year in Industry](https://synopsys.avature.net/careers/JobDetail/19805?utm_source=Simplify&ref=Simplify) | Horsham, UK | 2026-12-05 |
 | Tanium | [Product Management Intern 🎓](https://job-boards.greenhouse.io/tanium/jobs/8181019?utm_source=Simplify&ref=Simplify) | 4 locationsDurham, NC; Walnut Creek, CA; Bellevue, WA; Addison, TX | 2026-12-05 |
+| Seven Research | [Machine Learning Engineer Intern](https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-05 |
 | TerraPower | [Operations Technical Data Intern](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535630009?utm_source=Simplify&ref=Simplify) | Everett, WA | 2026-12-05 |
 | Preference Model | [Research Fellow - Alignment & Safety](https://jobs.ashbyhq.com/Preference-Model/07bb70fd-6851-4991-9f09-266a4eb44fa4/application?embed=true&utm_source=Simplify&ref=Simplify) | SF | 2026-12-05 |
 | 🔥 TikTok | [Product Operations Project Intern - Search Model Data 🎓](https://lifeattiktok.com/search/7715247750312544517?utm_source=Simplify&ref=Simplify) | SF | 2026-12-05 |
@@ -1362,7 +1374,6 @@ one list.
 | Tactile Medical | [Data Analytics Intern - Enablement](https://job-boards.greenhouse.io/tactilemedical/jobs/4531456009?utm_source=Simplify&ref=Simplify) | Minneapolis, MN | 2026-12-05 |
 | Xometry | [Marketing Analytics Intern](https://job-boards.greenhouse.io/xometry/jobs/5317432007?utm_source=Simplify&ref=Simplify) | Lexington, KY; North Bethesda, MD | 2026-12-05 |
 | USAFacts | [Graduate Research and Data Analyst Intern 🎓](https://job-boards.greenhouse.io/usafacts/jobs/4532708009?utm_source=Simplify&ref=Simplify) | Bellevue, WA | 2026-12-05 |
-| Ekimetrics | [Data Science & Marketing Effectiveness Intern - 6 Months](https://jobs.lever.co/ekimetrics/f7aff57b-db01-4101-8c13-354cb17def1b/apply?utm_source=Simplify&ref=Simplify) | London, UK | 2026-12-05 |
 | Coherent | [Electrical Engineer Intern 🎓](https://hcwp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2016423?utm_source=Simplify&ref=Simplify) | Fremont, CA | 2026-12-05 |
 | Saab | [Systems Engineering Co-op](https://saabusa.wd1.myworkdayjobs.com/saab_careers/job/East-Syracuse-NY-Collamer/Systems-Engineering-Co-Op--Spring---Summer-2027-_R-03230-1?utm_source=Simplify&ref=Simplify) | East Syracuse, NY | 2026-12-05 |
 | Tactile Medical | [Digital Firmware Engineer Intern](https://job-boards.greenhouse.io/tactilemedical/jobs/4533268009?utm_source=Simplify&ref=Simplify) | Minneapolis, MN | 2026-12-05 |
@@ -1395,10 +1406,9 @@ one list.
 | ↳ | [Software Engineer Intern](https://go.vansh.nyc/1T3?s=y) | San Francisco, CA | 2026-12-04 |
 | ↳ | [Software Engineer Intern](https://go.vansh.nyc/1T2?s=y) | San Francisco, CA | 2026-12-04 |
 | ↳ | [Software Engineer Intern](https://go.vansh.nyc/1T1?s=y) | San Francisco, CA | 2026-12-04 |
-| Amazon | [Software Engineering Intern](https://www.amazon.jobs/jobs/10619681/apply) | San Francisco, CA | 2026-12-04 |
-| Rivian | [Software Engineering Intern - Applications - Infotainment & Mobile - May/June - December 2027](https://jobs.ashbyhq.com/rivianvw.tech/046d2458-3f89-4745-ab71-1f9936788fd4) | Irvine, CA +1 | 2026-12-04 |
-| Rivian | [Software Engineering Intern - Connected Systems - May/June - December 2027](https://jobs.ashbyhq.com/rivianvw.tech/220a440e-5298-4450-a00d-a4fb6391c1d6) | Irvine, CA +1 | 2026-12-04 |
-| Rivian | [Software Engineering Intern - Vehicle Controls - May/June - December 2027](https://jobs.ashbyhq.com/rivianvw.tech/45c38077-8bc0-43d2-aae6-e4602a7102d4) | Irvine, CA +1 | 2026-12-04 |
+| Ralliant | [Software Engineer Intern](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11383?utm_source=Simplify&ref=Simplify) | Beaverton, OR | 2026-12-04 |
+| Integration Innovation (i3) | [Software Engineering Intern](https://i3-corps.jibeapply.com/jobs/5819?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Huntsville, AL | 2026-12-04 |
+| Synopsys | [Software Engineering Intern - Year in Industry](https://synopsys.avature.net/careers/JobDetail/19805?utm_source=Simplify&ref=Simplify) | Horsham, UK | 2026-12-04 |
 | 🔥 Tesla | [Software Engineer Intern - Robotaxi](https://www.tesla.com/careers/search/job/291830?utm_source=Simplify&ref=Simplify) | Austin, TX | 2026-12-04 |
 | US Foods | [Application Developer Intern](https://usfoods.wd1.myworkdayjobs.com/usfoodscareersExternal/job/Rosemont-IL/Intern---Application-Developer--Hybrid--Onsite---Remote-_R284447?utm_source=Simplify&ref=Simplify) | Rosemont, IL | 2026-12-04 |
 | University Corporation for Atmospheric Research | [Student Intern](https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-NSF-Unidata-Student-Intern_REQ-2026-252-1?utm_source=Simplify&ref=Simplify) | Remote in USA; Boulder, CO | 2026-12-04 |
@@ -1407,11 +1417,11 @@ one list.
 | Synopsys | [Research and Development Intern](https://synopsys.avature.net/careers/JobDetail/19962?utm_source=Simplify&ref=Simplify) | Marlborough, MA | 2026-12-04 |
 | Sonatype | [Software Engineer Intern](https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb/apply?utm_source=Simplify&ref=Simplify) | Atlanta, GA | 2026-12-04 |
 | Glencore | [Industrial Placement Programme Intern - Commercial Engineering](https://job-boards.eu.greenhouse.io/glencoreuk/jobs/5058411101?utm_source=Simplify&ref=Simplify) | London, UK | 2026-12-04 |
-| iCapital Network | [Pre-Investments Technology Intern](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958692002?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-04 |
 | Live Nation Entertainment | [Product Management Intern - Festiverse - College Associate](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/New-York-NY-USA/Product-Management---Festiverse--College-Associate_JR-94753?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-04 |
 | iHeartMedia | [Digital Product Management Intern](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Digital-Product-Management-Intern_Req39758-3?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-04 |
 | TE Connectivity | [Product Management Intern](https://careers.te.com/job/Middletown-Product-Management-Intern-PA-_/1455657400/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Middletown, PA | 2026-12-04 |
 | Schneider Electric | [Product & Marketing Intern](https://se.jibeapply.com/jobs/142117?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Boston, MA; Nashville, TN | 2026-12-04 |
+| Ekimetrics | [Data Science & Marketing Effectiveness Intern - 6 Months](https://jobs.lever.co/ekimetrics/f7aff57b-db01-4101-8c13-354cb17def1b/apply?utm_source=Simplify&ref=Simplify) | London, UK | 2026-12-04 |
 | Keysight Technologies | [Machine Learning Engineer Intern 🎓](https://jobs.keysight.com/jobs/60404?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Santa Rosa, CA | 2026-12-04 |
 | 🔥 Snap | [Research Intern](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Research-Intern---UMAP-2027_R0047689?utm_source=Simplify&ref=Simplify) | Bellevue, WA | 2026-12-04 |
 | Roche | [Computational Science and Informatics Intern - Computational Science and Informatics - Pathology Lab Solution 🎓](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---Roche-Diagnostic-Solution--RDS---Computational-Science-and-Informatics--CSI----Pathology-Lab-Solution_202611-129666?utm_source=Simplify&ref=Simplify) | Santa Clara, CA | 2026-12-04 |
@@ -1424,10 +1434,7 @@ one list.
 | Applied Materials | [Product Line Management Intern](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Product-Line-Management-Intern--Bachelor-s--Santa-Clara--CA-_R2632872?utm_source=Simplify&ref=Simplify) | Santa Clara, CA | 2026-12-04 |
 | Abbott | [Commercial Excellence Intern - Ani](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Maidenhead/Commercial-Excellence-Internship--ANI-_31169174?utm_source=Simplify&ref=Simplify) | Maidenhead, UK | 2026-12-04 |
 | 🔥 Microsoft | [Research Intern - AI for Digital Fabrication: Models, Materials and Machines 🎓](https://apply.careers.microsoft.com/careers/job/1970393557114605?utm_source=Simplify&ref=Simplify) | Redmond, WA | 2026-12-04 |
-| GHD | [Consulting Intern](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/28887?utm_source=Simplify&ref=Simplify) | London, UK | 2026-12-04 |
-| SOCOTEC UK & Ireland | [AI Intern](https://jobs.smartrecruiters.com/SOCOTECUKIreland/744000165009689?utm_source=Simplify&ref=Simplify) | London, UK; Altrincham, UK; Bretby, Burton-on-Trent, UK | 2026-12-04 |
 | Teza Technologies | [Quantitative Research Intern](https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8/application?embed=true&utm_source=Simplify&ref=Simplify) | London, UK; Austin, TX; Yerevan, Armenia | 2026-12-04 |
-| First Citizens BancShares | [Model Risk/Validation Intern - Model Risk Management/Validation](https://firstcitizens.jibeapply.com/jobs/39890?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Raleigh, NC | 2026-12-04 |
 | Rivian and Volkswagen Group Technologies | [Mechanical Lab Engineering Intern](https://jobs.ashbyhq.com/rivianvw.tech/69cf5348-3371-44b5-88ad-796c5fc61a61/application?embed=true&utm_source=Simplify&ref=Simplify) | Palo Alto, CA | 2026-12-04 |
 | ASML | [Electrical Connectivity Design Engineering Intern - Electronics Development](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Electronics-Development_J-00356209?utm_source=Simplify&ref=Simplify) | Wilton, CT | 2026-12-04 |
 | Applied Materials | [Systems Engineering Intern - Optics](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Systems-Engineering-Intern---Optics_R2634526?utm_source=Simplify&ref=Simplify) | Santa Clara, CA | 2026-12-04 |
@@ -1470,6 +1477,11 @@ one list.
 | Amazon | [Software Engineering Intern](https://go.vansh.nyc/1Sa?s=y) | San Francisco, CA | 2026-12-03 |
 | Alexander Group | [Associate Commercial Data Scientist Intern](https://go.vansh.nyc/1ZU?s=y) | New York, NY | 2026-12-03 |
 | Air Combat Effectiveness Consulting Group | [AI Application Developer Intern](https://go.vansh.nyc/1T5?s=y) | Manchester, NH | 2026-12-03 |
+| Amazon | [Software Engineering Intern](https://www.amazon.jobs/jobs/10619681/apply) | San Francisco, CA | 2026-12-03 |
+| Rivian | [Software Engineering Intern - Connected Systems - May/June - December 2027](https://jobs.ashbyhq.com/rivianvw.tech/220a440e-5298-4450-a00d-a4fb6391c1d6) | Irvine, CA +1 | 2026-12-03 |
+| Rivian | [Software Engineering Intern - Applications - Infotainment & Mobile - May/June - December 2027](https://jobs.ashbyhq.com/rivianvw.tech/046d2458-3f89-4745-ab71-1f9936788fd4) | Irvine, CA +1 | 2026-12-03 |
+| Rivian | [Software Engineering Intern - Vehicle Controls - May/June - December 2027](https://jobs.ashbyhq.com/rivianvw.tech/45c38077-8bc0-43d2-aae6-e4602a7102d4) | Irvine, CA +1 | 2026-12-03 |
+| iCapital Network | [Pre-Investments Technology Intern](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958692002?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-03 |
 | GoFundMe | [Software Engineer Intern](https://job-boards.greenhouse.io/gofundme/jobs/8380406?utm_source=Simplify&ref=Simplify) | SF | 2026-12-03 |
 | Waters | [IT Intern - AI Center of Excellence](https://uscareers-waters.icims.com/jobs/30398/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify) | Milford, MA | 2026-12-03 |
 | Rivian and Volkswagen Group Technologies | [Software Engineer Intern - Connected Systems](https://jobs.ashbyhq.com/rivianvw.tech/220a440e-5298-4450-a00d-a4fb6391c1d6/application?embed=true&utm_source=Simplify&ref=Simplify) | Palo Alto, CA; Irvine, CA | 2026-12-03 |
@@ -1478,11 +1490,12 @@ one list.
 | Hyundai Motor Company | [UX Prototype Intern](https://careers-americas.hyundai.com/hatci/job/Irvine-UX-Prototype-Intern-(Internship-Summer-2027)-CA-92618/1455403700/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Irvine, CA | 2026-12-03 |
 | Staples | [Software Engineer Intern - Enterprise Product & Pricing Platforms](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78151?utm_source=Simplify&ref=Simplify) | Framingham, MA | 2026-12-03 |
 | Synopsys | [Computational Mechanics & Meshing Intern 🎓](https://synopsys.avature.net/careers/JobDetail/19909?utm_source=Simplify&ref=Simplify) | Sunnyvale, CA | 2026-12-03 |
-| ↳ | [R&D Intern - Hav](https://synopsys.avature.net/careers/JobDetail/19943?utm_source=Simplify&ref=Simplify) | Sunnyvale, CA | 2026-12-03 |
 | 🔥 Tesla | [CAE Engineer Intern - Drive Systems](https://www.tesla.com/careers/search/job/291767?utm_source=Simplify&ref=Simplify) | Palo Alto, CA | 2026-12-03 |
 | Podium | [Software Engineer Intern](https://job-boards.greenhouse.io/podium81/jobs/8396524?utm_source=Simplify&ref=Simplify) | Lehi, UT | 2026-12-03 |
 | Helcim | [Software Intern](https://helcim.careers.hibob.com/jobs/dceff776-a311-4c0f-80e4-c93f6a5ab314?utm_source=Simplify&ref=Simplify) | Calgary, AB, Canada | 2026-12-03 |
 | Staples | [Print & Marketing Services Intern](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78289?utm_source=Simplify&ref=Simplify) | Framingham, MA | 2026-12-03 |
+| GHD | [Consulting Intern](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/28887?utm_source=Simplify&ref=Simplify) | London, UK | 2026-12-03 |
+| SOCOTEC UK & Ireland | [AI Intern](https://jobs.smartrecruiters.com/SOCOTECUKIreland/744000165009689?utm_source=Simplify&ref=Simplify) | London, UK; Altrincham, UK; Bretby, Burton-on-Trent, UK | 2026-12-03 |
 | Qualcomm | [AI/ML Research Intern - Autonomous Agents](https://qualcomm.eightfold.ai/careers/job/446722470696?utm_source=Simplify&ref=Simplify) | Markham, ON, Canada | 2026-12-03 |
 | 🔥 NVIDIA | [PhD Research Intern - User Simulation and Advanced Synthetic Data Generation 🎓](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--User-Simulation-and-Advanced-Synthetic-Data-Generation---Summer-2027_JR2030933?utm_source=Simplify&ref=Simplify) | Canada; Santa Clara, CA; United States | 2026-12-03 |
 | Motorola Solutions | [Data Scientist Intern](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist-Intern--Summer-2027-Internship-Program-_R71024?utm_source=Simplify&ref=Simplify) | Schaumburg, IL | 2026-12-03 |
@@ -1499,7 +1512,7 @@ one list.
 | Langan Engineering & Environmental Services | [GIS Intern Co-op - GIS](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519576009?utm_source=Simplify&ref=Simplify) | Denver, CO | 2026-12-03 |
 | ↳ | [GIS Intern Co-op - GIS](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519508009?utm_source=Simplify&ref=Simplify) | Philadelphia, PA | 2026-12-03 |
 | ↳ | [GIS Intern Co-op - GIS](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519474009?utm_source=Simplify&ref=Simplify) | Charlotte, NC | 2026-12-03 |
-| AbbVie | [Biologics Analytical R&D Intern - Multiple Teams 🎓](https://jobs.smartrecruiters.com/AbbVie/3743990017189496?utm_source=Simplify&ref=Simplify) | North Chicago, IL | 2026-12-03 |
+| First Citizens BancShares | [Model Risk/Validation Intern - Model Risk Management/Validation](https://firstcitizens.jibeapply.com/jobs/39890?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Raleigh, NC | 2026-12-03 |
 | Starfish Space | [Electrical Engineering Intern](https://jobs.ashbyhq.com/starfish-space-inc/b7507c26-5153-4cb7-a754-683218178a4c/application?embed=true&utm_source=Simplify&ref=Simplify) | Tukwila, WA | 2026-12-03 |
 | Marvell | [Hardware & Design Verification Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Hardware---Design-Verification-Intern--BS---Summer-2027_2603865?utm_source=Simplify&ref=Simplify) | Santa Clara, CA | 2026-12-03 |
 | ↳ | [Hardware & Design Verification Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Hardware---Design-Verification-Intern--BS---Summer-2027_2603865-1?utm_source=Simplify&ref=Simplify) | Santa Clara, CA | 2026-12-03 |
@@ -1510,6 +1523,7 @@ one list.
 | Garmin | [Software Engineer Intern](https://careers.garmin.com/jobs/23236?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Olathe, KS | 2026-12-03 |
 | Marsh McLennan | [Workforce and Rewards Summer Intern - Seattle - College Program 2027](https://www.builtinseattle.com/job/workforce-and-rewards-summer-intern-seattle-college-program-2027/12771412) | Seattle, Washington | 2026-12-03 |
 | Atlas Free | [Operations Internship](https://www.builtinseattle.com/job/operations-internship/12756972) | Kirkland, Washington | 2026-12-03 |
+| PayPal | [PaaS AI Infrastructure & Agents Intern](https://paypal.wd1.myworkdayjobs.com/jobs/job/Beijing-China/PaaS-AI-Infrastructure---Agents-Intern_R0138820) | Beijing, China | 2026-12-03 |
 | Zebra Technologies | [Machine Learning Engineer Intern, WLAN Engineer, Mobile Computing](https://go.vansh.nyc/1RQ?s=y) | Holtsville, NY | 2026-12-02 |
 | Yazaki | [Software Engineer Intern, EI Software](https://go.vansh.nyc/1Rd?s=y) | United States | 2026-12-02 |
 | Waters | [IT Intern, AI Center of Excellence](https://go.vansh.nyc/1RX?s=y) | Milford, MA | 2026-12-02 |
@@ -1553,13 +1567,10 @@ one list.
 | Vertiv | [Software Engineering Placement Student Intern](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20284865?utm_source=Simplify&ref=Simplify) | Londonderry, UK | 2026-12-02 |
 | Formlabs | [Business Systems Engineer Intern](https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896&utm_source=Simplify&ref=Simplify) | Somerville, MA | 2026-12-02 |
 | Moloco | [Software Engineer Intern](https://job-boards.greenhouse.io/moloco/jobs/8220100003?utm_source=Simplify&ref=Simplify) | Seattle, WA; Menlo Park, CA | 2026-12-02 |
-| 🔥 Microsoft | [UX Engineer Intern](https://apply.careers.microsoft.com/careers/job/1970393557078228?utm_source=Simplify&ref=Simplify) | Redmond, WA | 2026-12-02 |
-| 🔥 Robinhood | [Software Engineer Intern - iOS](https://boards.greenhouse.io/robinhood/jobs/8417735?utm_source=Simplify&ref=Simplify) | Menlo Park, CA | 2026-12-02 |
-| State Street | [Liquidity Product Intern - Liquidity Product Team](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Office---Liquidity-Product-Team--Summer-Internship-2027_R-801794?utm_source=Simplify&ref=Simplify) | Boston, MA | 2026-12-02 |
-| Roche | [Product Definition Intern - Multiple Teams 🎓](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---Product-Definition----Roche-Diagnostic-Solution--RDS---Computational-Science-and-Informatics--CSI----Pathology-Lab-Solution_202611-130687?utm_source=Simplify&ref=Simplify) | Santa Clara, CA | 2026-12-02 |
 | Philips | [MBA Marketing Intern 🎓](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/San-Diego-California-United-States/Intern---MBA-Marketing---San-Diego--CA---Summer-2027_593270?utm_source=Simplify&ref=Simplify) | San Diego, CA | 2026-12-02 |
 | Arch Capital Group | [Digital Product Management Intern](https://archgroup.wd1.myworkdayjobs.com/careers/job/Greensboro-NC-United-States-of-America/Digital-Product-Management-Intern_R26_1134?utm_source=Simplify&ref=Simplify) | Greensboro, NC | 2026-12-02 |
 | Podium | [Product Intern](https://job-boards.greenhouse.io/podium81/jobs/8395930?utm_source=Simplify&ref=Simplify) | Lehi, UT | 2026-12-02 |
+| AbbVie | [Biologics Analytical R&D Intern - Multiple Teams 🎓](https://jobs.smartrecruiters.com/AbbVie/3743990017189496?utm_source=Simplify&ref=Simplify) | North Chicago, IL | 2026-12-02 |
 | Calico Labs | [Machine Learning for Molecule Design Intern 🎓](https://www.calicolabs.com/careers/?gh_jid=8967962002&utm_source=Simplify&ref=Simplify) | South SF | 2026-12-02 |
 | ↳ | [Machine Learning for Medical Imaging and Genetics in Human Cohorts Intern 🎓](https://www.calicolabs.com/careers/?gh_jid=8967959002&utm_source=Simplify&ref=Simplify) | South SF | 2026-12-02 |
 | ↳ | [Machine Learning and Genomics Intern 🎓](https://www.calicolabs.com/careers/?gh_jid=8967953002&utm_source=Simplify&ref=Simplify) | South SF | 2026-12-02 |
@@ -1570,7 +1581,6 @@ one list.
 | Revelyst | [Marketing Analyst Intern](https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/Marketing-Analyst-Intern_R0013674-1?utm_source=Simplify&ref=Simplify) | Irvine, CA | 2026-12-02 |
 | RaceTrac | [Operation Data and Analytics Intern](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Operation-Data-and-Analytics-Intern_R10021034?utm_source=Simplify&ref=Simplify) | Atlanta, GA | 2026-12-02 |
 | 🔥 NVIDIA | [Software Engineer Intern - AI Inference Systems](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447?utm_source=Simplify&ref=Simplify) | Canada; Remote in Canada | 2026-12-02 |
-| Genentech | [Summer Intern - AI for Drug Discovery](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/New-York-City/XMLNAME-2027-Summer-Intern---AI-for-Drug-Discovery--AIDD-_202611-130703-1?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-02 |
 | 🔥 Atlassian | [Financial Data Analyst Intern](https://careers-americas.icims.com/jobs/27403/financial-data-analyst-intern%2c-2027-summer-u.s./job?utm_source=Simplify&ref=Simplify) | SF | 2026-12-02 |
 | Arkansas Blue Cross | [Data Integration Developer Intern](https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Integration-Developer-Intern_R0013897?utm_source=Simplify&ref=Simplify) | Little Rock, AR | 2026-12-02 |
 | Ralliant | [Marketing Analyst Intern](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11306?utm_source=Simplify&ref=Simplify) | Beaverton, OR | 2026-12-02 |
@@ -1585,8 +1595,6 @@ one list.
 | Texas Instruments | [Machine Learning Research Engineer Intern - Kilby Labs 🎓](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020328?utm_source=Simplify&ref=Simplify) | Dallas, TX | 2026-12-02 |
 | OpenSesame | [AI Intern](https://boards.greenhouse.io/opensesame/jobs/8435502?utm_source=Simplify&ref=Simplify) | Remote in USA | 2026-12-02 |
 | Moloco | [Machine Learning Engineer Intern](https://job-boards.greenhouse.io/moloco/jobs/8220103003?utm_source=Simplify&ref=Simplify) | Seattle, WA; Menlo Park, CA | 2026-12-02 |
-| SharkNinja | [Applied AI and Analytics Intern](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4730382006?utm_source=Simplify&ref=Simplify) | Miami, FL; Needham, MA | 2026-12-02 |
-| Bandwidth | [Data Platform Engineer Intern](https://job-boards.greenhouse.io/bandwidth/jobs/8432223?utm_source=Simplify&ref=Simplify) | Raleigh, NC | 2026-12-02 |
 | 🔥 Tesla | [Hardware Validation Engineer Intern](https://www.tesla.com/careers/search/job/291638?utm_source=Simplify&ref=Simplify) | Palo Alto, CA | 2026-12-02 |
 | ↳ | [Hardware Validation Engineer Intern - Optimus](https://www.tesla.com/careers/search/job/291556?utm_source=Simplify&ref=Simplify) | Palo Alto, CA | 2026-12-02 |
 | ↳ | [Test Engineer Intern - Vehicle Engineering](https://www.tesla.com/careers/search/job/291555?utm_source=Simplify&ref=Simplify) | Palo Alto, CA; Fremont, CA; California | 2026-12-02 |
@@ -1661,7 +1669,8 @@ one list.
 | M&T Bank | [Technology Intern](https://go.vansh.nyc/1PE?s=y) | Buffalo, NY | 2026-12-01 |
 | Lucid Motors | [IT Infrastructure Intern](https://go.vansh.nyc/1NS?s=y) | Newark, CA | 2026-12-01 |
 | Kudu Dynamics | [Aviation Software Engineer Intern 🇺🇸](https://go.vansh.nyc/1Oa?s=y) | Huntsville, AL | 2026-12-01 |
-| Klick | [Associate Data Solutions Consultant Intern](https://go.vansh.nyc/1OL?s=y) | Toronto, Canada | 2026-12-01 |
+| Klick | [Associate Analyst Intern](https://go.vansh.nyc/22j?s=y) | Toronto, Canada | 2026-12-01 |
+| ↳ | [Associate Data Solutions Consultant Intern](https://go.vansh.nyc/1OL?s=y) | Toronto, Canada | 2026-12-01 |
 | Keysight Technologies | [Software Engineer Intern](https://go.vansh.nyc/1Of?s=y) | Santa Rosa, CA | 2026-12-01 |
 | John Deere | [Part-Time Student Intern, Data Science and Analytics](https://go.vansh.nyc/1P0?s=y) | Urbandale, IA; Austin, TX | 2026-12-01 |
 | ISO New England | [Student Intern, Market Analysis Tool 🛂](https://go.vansh.nyc/1OX?s=y) | Holyoke, MA | 2026-12-01 |
@@ -1694,7 +1703,8 @@ one list.
 | Bandwidth Inc. | [Data Platform Engineer Intern](https://go.vansh.nyc/1Nx?s=y) | Raleigh, NC | 2026-12-01 |
 | Atlassian | [Financial Data Analyst Intern](https://go.vansh.nyc/1Py?s=y) | San Francisco, CA | 2026-12-01 |
 | ASML | [Firmware Engineer Intern](https://go.vansh.nyc/1NN?s=y) | San Jose, CA | 2026-12-01 |
-| NVIDIA | [Developer Relationship Management Intern - NVIDIA DRIVE Automotive - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Relationship-Management-Intern--NVIDIA-DRIVE-Automotive---Summer-2027_JR2029332) | Santa Clara, CA | 2026-12-01 |
+| 🔥 Microsoft | [UX Engineer Intern](https://apply.careers.microsoft.com/careers/job/1970393557078228?utm_source=Simplify&ref=Simplify) | Redmond, WA | 2026-12-01 |
+| 🔥 Robinhood | [Software Engineer Intern - iOS](https://boards.greenhouse.io/robinhood/jobs/8417735?utm_source=Simplify&ref=Simplify) | Menlo Park, CA | 2026-12-01 |
 | West Bend Insurance | [IT Intern - IT Software Engineer](https://careers-thesilverlining.icims.com/jobs/3752/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify) | Madison, WI; West Bend, WI | 2026-12-01 |
 | Simons Foundation | [Software Engineer Intern](https://simonsfoundation.wd1.myworkdayjobs.com/en-US/simonsfoundationcareers/job/162-Fifth-Avenue-New-York-NY/Software-Engineer-Intern_R0002210?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-01 |
 | S&P Global | [Summer Intern - Index Design](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Dallas-TX/Summer-intern--Index-Design_332681-2?utm_source=Simplify&ref=Simplify) | Dallas, TX | 2026-12-01 |
@@ -1709,7 +1719,8 @@ one list.
 | Trimble | [Product Management Intern](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58296?utm_source=Simplify&ref=Simplify) | Westminster, CO | 2026-12-01 |
 | ↳ | [Product Management Intern](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58295?utm_source=Simplify&ref=Simplify) | Westminster, CO | 2026-12-01 |
 | Insulet | [Product Management Intern](https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts/Intern--Product-Management--June---August-2027--Hybrid-_REQ-2026-18170?utm_source=Simplify&ref=Simplify) | Massachusetts | 2026-12-01 |
-| Robert Bosch Venture Capital | [Product Management Intern](https://jobs.smartrecruiters.com/BoschGroup/744000164273439?utm_source=Simplify&ref=Simplify) | Worcester, UK | 2026-12-01 |
+| SharkNinja | [Applied AI and Analytics Intern](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4730382006?utm_source=Simplify&ref=Simplify) | Miami, FL; Needham, MA | 2026-12-01 |
+| Bandwidth | [Data Platform Engineer Intern](https://job-boards.greenhouse.io/bandwidth/jobs/8432223?utm_source=Simplify&ref=Simplify) | Raleigh, NC | 2026-12-01 |
 | GoFundMe | [Decision Science Intern 🎓](https://job-boards.greenhouse.io/gofundme/jobs/8380488?utm_source=Simplify&ref=Simplify) | SF | 2026-12-01 |
 | Zoox | [Data Scientist Intern 🎓](https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d/apply?utm_source=Simplify&ref=Simplify) | Boston, MA; Foster City, CA | 2026-12-01 |
 | Wayve | [Spatial AI Intern 🎓](https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d/application?embed=true&utm_source=Simplify&ref=Simplify) | Sunnyvale, CA; Vancouver, BC, Canada | 2026-12-01 |
@@ -1795,12 +1806,13 @@ one list.
 | Anduril | [Business Systems Engineer Intern, AES](https://go.vansh.nyc/1Mt?s=y) | Costa Mesa, CA | 2026-11-30 |
 | Amentum | [Visualization Intern, HLS 🇺🇸](https://go.vansh.nyc/1Mz?s=y) | Huntsville, AL | 2026-11-30 |
 | Activision Blizzard | [Site Reliability Engineering Intern](https://go.vansh.nyc/1My?s=y) | Irvine, CA | 2026-11-30 |
+| NVIDIA | [Developer Relationship Management Intern - NVIDIA DRIVE Automotive - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Relationship-Management-Intern--NVIDIA-DRIVE-Automotive---Summer-2027_JR2029332) | Santa Clara, CA | 2026-11-30 |
 | University Corporation for Atmospheric Research | [EOL Summer Undergraduate Program for Engineering Research Intern - Multiple Teams](https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-EOL-Summer-Undergraduate-Program-for-Engineering-Research--SUPER--Internship---Benchmark--Application-Programming-Interface--API--for-weather-radar-products_REQ-2026-256-2?utm_source=Simplify&ref=Simplify) | Boulder, CO | 2026-11-30 |
 | Stand Insurance | [Applied Science Software Engineer Intern](https://jobs.ashbyhq.com/standinsurance/3b895f53-9bb3-4b0f-a6da-6745a7736f58/application?embed=true&utm_source=Simplify&ref=Simplify) | SF | 2026-11-30 |
 | Signet Jewelers | [Developer Intern](https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Developer-Intern_REQ_84731?utm_source=Simplify&ref=Simplify) | Dallas, TX | 2026-11-30 |
-| ↳ | [AWS Developer Intern](https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/AWS-Developer-Intern_REQ_84730-1?utm_source=Simplify&ref=Simplify) | Dallas, TX | 2026-11-30 |
 | RaceTrac | [Software Developer Intern](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Software-Development-Intern_R10021044?utm_source=Simplify&ref=Simplify) | Atlanta, GA | 2026-11-30 |
 | Netic | [Software Engineer Intern](https://jobs.ashbyhq.com/netic/4fdf0ad2-7cc7-465d-8045-80adf42e90f1/application?embed=true&utm_source=Simplify&ref=Simplify) | SF | 2026-11-30 |
+| Robert Bosch Venture Capital | [Product Management Intern](https://jobs.smartrecruiters.com/BoschGroup/744000164273439?utm_source=Simplify&ref=Simplify) | Worcester, UK | 2026-11-30 |
 | Philips | [Upstream Marketing MBA Intern 🎓](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/San-Diego-California-United-States/Intern---Upstream-Marketing-MBA-Intern---San-Diego--CA---Summer-2027_592933?utm_source=Simplify&ref=Simplify) | San Diego, CA | 2026-11-30 |
 | Thornton Tomasetti | [AI & Computer Vision Intern](https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/New-York-NY-USA/AI---Computer-Vision-Intern_R7675?utm_source=Simplify&ref=Simplify) | NYC | 2026-11-30 |
 | Signet Jewelers | [Business Analyst Intern](https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Business-Analyst-Intern--Remote-_REQ_84702?utm_source=Simplify&ref=Simplify) | Akron, OH | 2026-11-30 |
@@ -1817,6 +1829,7 @@ one list.
 | Bank of Montreal | [Valuation Product Controls Analyst Co-op Intern](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Valuation-Product-Controls-Analyst--Summer-2027--Co-op-Internship----8-Months_R260032874?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2026-11-30 |
 | 🔥 NVIDIA | [Hardware Applications Engineer Intern - Physical AI](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Hardware-Applications-Engineering-Intern--Physical-AI---Summer-2027_JR2029120?utm_source=Simplify&ref=Simplify) | Santa Clara, CA | 2026-11-30 |
 | Rivet Industries | [Intern, XR Team (Winter/Spring 2027)](https://www.builtinseattle.com/job/intern-xr-team-winter-spring-2027/12598332) | Bellevue, Washington | 2026-11-30 |
+| PayPal | [Cyber Defense Intern](https://paypal.wd1.myworkdayjobs.com/jobs/job/Central-Singapore-Singapore/Cyber-Defense-Intern_R0138932) | Central Singapore, Singapore | 2026-11-30 |
 | Zebra Technologies | [Product Management Intern, Gen AI](https://go.vansh.nyc/1Ni?s=y) | Holtsville, NY | 2026-11-29 |
 | Trimble | [Software Engineering Intern](https://go.vansh.nyc/1Mb?s=y) | Lake Oswego, OR | 2026-11-29 |
 | Stand Insurance | [Applied Science Software Engineering Intern 🛂](https://go.vansh.nyc/1MG?s=y) | San Francisco, CA | 2026-11-29 |
@@ -1851,7 +1864,6 @@ one list.
 | Semtech | [Test Engineer Intern](https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/GBR---Bristol/Test-Engineer-Internship--University-Placement-Year-2027-_REQ3737?utm_source=Simplify&ref=Simplify) | Bristol, UK | 2026-11-27 |
 | PQShield | [Hardware Engineer Intern - Placement Year](https://pqshield.com/careers/apply/5049819101?gh_jid=5049819101&utm_source=Simplify&ref=Simplify) | Oxford, UK | 2026-11-27 |
 | Richmond National | [Cyber Security Intern](https://go.vansh.nyc/1Lu?s=y) | Glen Allen, VA | 2026-11-26 |
-| NVIDIA | [Compiler Software Engineering Intern - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-WA-Redmond/Compiler-Software-Engineering-Intern---Summer-2027_JR2028607) | Redmond, WA | 2026-11-26 |
 | Total Quality Logistics | [Software Development Intern](https://tql.avature.net/en_US/TQLexternalcareers/JobDetail/19763?utm_source=Simplify&ref=Simplify) | Cincinnati, OH | 2026-11-26 |
 | OpenSesame | [Software Engineer Intern](https://boards.greenhouse.io/opensesame/jobs/8418272?utm_source=Simplify&ref=Simplify) | Remote in USA | 2026-11-26 |
 | Veeva Systems | [Software Engineer Intern](https://jobs.lever.co/veeva/f277bc52-1dd6-4447-ac3b-a6127e625ec7/apply?utm_source=Simplify&ref=Simplify) | Pleasanton, CA | 2026-11-26 |
@@ -1909,6 +1921,7 @@ one list.
 | Aptima Inc. (All Jobs) | [AI Engineer Intern](https://go.vansh.nyc/1KA?s=y) | Woburn, MA | 2026-11-25 |
 | Apex Technology, Inc. | [Software Engineering Intern, Operating Systems](https://go.vansh.nyc/1Jf?s=y) | Los Angeles, CA | 2026-11-25 |
 | ↳ | [Flight Software Engineering Intern](https://go.vansh.nyc/1Jg?s=y) | Los Angeles, CA | 2026-11-25 |
+| NVIDIA | [Compiler Software Engineering Intern - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-WA-Redmond/Compiler-Software-Engineering-Intern---Summer-2027_JR2028607) | Redmond, WA | 2026-11-25 |
 | Bandwidth | [Software Engineer Intern](https://job-boards.greenhouse.io/bandwidth/jobs/8414430?utm_source=Simplify&ref=Simplify) | Raleigh, NC | 2026-11-25 |
 | ↳ | [Software Engineer Intern](https://job-boards.greenhouse.io/bandwidth/jobs/8414440?utm_source=Simplify&ref=Simplify) | Raleigh, NC | 2026-11-25 |
 | ↳ | [Software Engineer Intern](https://job-boards.greenhouse.io/bandwidth/jobs/8414426?utm_source=Simplify&ref=Simplify) | Raleigh, NC | 2026-11-25 |
@@ -1923,16 +1936,12 @@ one list.
 | Apex | [Software Engineering Operating Systems Intern](https://jobs.ashbyhq.com/apex-technology-inc/3ce65300-2818-4601-9ee4-34a3c012d915/application?embed=true&utm_source=Simplify&ref=Simplify) | LA | 2026-11-25 |
 | SambaNova Systems | [Runtime Engineer Intern](https://sambanova.ai/sambanova-available-positions/?gh_jid=6270727004&utm_source=Simplify&ref=Simplify) | Austin, TX; San Jose, CA | 2026-11-25 |
 | 🔥 Amazon | [Front-End Engineer Intern](https://amazon.jobs/en/jobs/10609992/front-end-engineer-internship-2027-us?utm_source=Simplify&ref=Simplify) | Seattle, WA; Chicago, IL; Bellevue, WA | 2026-11-25 |
-| iCapital Network | [SI and Annuities Intern](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958714002?utm_source=Simplify&ref=Simplify) | NYC | 2026-11-25 |
 | 🔥 NVIDIA | [Product Management MBA Intern - GenAI Data Strategy 🎓](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--GenAI-Data-Strategy---Summer-2027_JR2029639?utm_source=Simplify&ref=Simplify) | Canada; Santa Clara, CA; United States | 2026-11-25 |
 | Intuitive Surgical | [Product Management MBA Intern 🎓](https://jobs.smartrecruiters.com/Intuitive/744000163546809?utm_source=Simplify&ref=Simplify) | Sunnyvale, CA | 2026-11-25 |
-| Fanatics | [Product Management Intern - Card Tech](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4519886009?utm_source=Simplify&ref=Simplify) | NYC | 2026-11-25 |
 | WSP | [Geographic Information Systems Science Intern](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99829?utm_source=Simplify&ref=Simplify) | Denver, CO | 2026-11-25 |
 | Johns Hopkins Applied Physics Laboratory | [Artificial Intelligence and Complex Systems Intern](https://careers.jhuapl.edu/jobs/60935?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Laurel, MD | 2026-11-25 |
 | Medpace | [Clinical Intelligence Intern](https://careers.medpace.com/jobs/13558?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Cincinnati, OH | 2026-11-25 |
-| HighTower Advisors | [Enterprise Data Governance and Operations Intern](https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9329?utm_source=Simplify&ref=Simplify) | Chicago, IL | 2026-11-25 |
 | Apex | [Flight Software Engineer Intern](https://jobs.ashbyhq.com/apex-technology-inc/744ea544-2601-4e58-8fac-94ea300653e3/application?embed=true&utm_source=Simplify&ref=Simplify) | LA | 2026-11-25 |
-| CHAOS Industries | [Hardware Systems Engineer Intern](https://job-boards.greenhouse.io/chaosindustries/jobs/5306893007?utm_source=Simplify&ref=Simplify) | El Segundo, CA | 2026-11-25 |
 | Lightmatter | [Design Verification Intern](https://boards.greenhouse.io/lightmatter/jobs/5493962008?utm_source=Simplify&ref=Simplify) | Boston, MA | 2026-11-25 |
 | ↳ | [Design Verification Intern](https://boards.greenhouse.io/lightmatter/jobs/5474684008?utm_source=Simplify&ref=Simplify) | Mountain View, CA | 2026-11-25 |
 | Expedia Group | [Applied Science Intern - PhD - 2027 - Austin, San Jose, Seattle](https://www.builtinseattle.com/job/applied-science-intern-phd-2027-austin-san-jose-seattle/11631843) | Seattle, Washington | 2026-11-25 |
@@ -1973,6 +1982,7 @@ one list.
 | Bandwidth Inc. | [Software Engineer Intern](https://go.vansh.nyc/1IW?s=y) | Raleigh, NC | 2026-11-24 |
 | Apex Technology, Inc. | [Software Engineer Intern, Test Automation](https://go.vansh.nyc/1It?s=y) | Los Angeles, CA | 2026-11-24 |
 | Altera | [Embedded Solutions Intern](https://go.vansh.nyc/1Ii?s=y) | Toronto, Canada | 2026-11-24 |
+| iCapital Network | [SI and Annuities Intern](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958714002?utm_source=Simplify&ref=Simplify) | NYC | 2026-11-24 |
 | Illumio | [Engineering Intern - Architecture Platform](https://jobs.ashbyhq.com/illumio/a211377c-7db7-4c62-97ba-8176c5a61293/application?embed=true&utm_source=Simplify&ref=Simplify) | Sunnyvale, CA | 2026-11-24 |
 | General Dynamics Information Technology | [Artificial Intelligence/Machine Learning Software Development and Engineer Intern](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Software-Development-and-Engineering-Internship_RQ233023?utm_source=Simplify&ref=Simplify) | Bossier City, LA | 2026-11-24 |
 | Draper | [Simulation Engineer Intern](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Simulation-Engineering-Intern--Summer-2027-_JR003181?utm_source=Simplify&ref=Simplify) | Cambridge, MA | 2026-11-24 |
@@ -1980,8 +1990,8 @@ one list.
 | Blizzard Entertainment | [Tech Art Intern](https://xboxgaming.wd1.myworkdayjobs.com/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Tech-Art_R028383?utm_source=Simplify&ref=Simplify) | Irvine, CA | 2026-11-24 |
 | Illinois Tool Works | [Software or Computer Engineer Intern](https://careers.itw.com/global/en/job/JR11356?utm_source=Simplify&ref=Simplify) | Fairmont, MN | 2026-11-24 |
 | CornerStone Partners | [AI and Automation Intern](https://csptest2025.applytojob.com/apply/zkjZABQZka/AI-And-Automation-Intern-Summer-2027?utm_source=Simplify&ref=Simplify) | Charlottesville, VA | 2026-11-24 |
-| APEX Analytix | [Software Engineer Intern - Platform Tooling](https://ats.rippling.com/apexanalytix-careers/jobs/0ab75bb7-08ee-403a-bbe5-3937bb948b19?utm_source=Simplify&ref=Simplify) | Greensboro, NC | 2026-11-24 |
-| HighTower Advisors | [Advisor Products and Enablement Intern](https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9294?utm_source=Simplify&ref=Simplify) | Chicago, IL | 2026-11-24 |
+| Fanatics | [Product Management Intern - Card Tech](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4519886009?utm_source=Simplify&ref=Simplify) | NYC | 2026-11-24 |
+| HighTower Advisors | [Enterprise Data Governance and Operations Intern](https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9329?utm_source=Simplify&ref=Simplify) | Chicago, IL | 2026-11-24 |
 | ASRC Federal | [Business Systems Development & Data Integration Intern](https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/32059?utm_source=Simplify&ref=Simplify) | Aberdeen Proving Ground, MD | 2026-11-24 |
 | Camping World | [AI Intern](https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Lincolnshire-IL/AI-Intern_26_09088?utm_source=Simplify&ref=Simplify) | Chicago, IL; Lincolnshire, IL | 2026-11-24 |
 | ASML | [Data Analyst Intern](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship---Data-Analyst_J-00355833?utm_source=Simplify&ref=Simplify) | San Jose, CA | 2026-11-24 |
@@ -1992,7 +2002,6 @@ one list.
 | Charles Schwab | [Treasury Modeling Intern](https://career-schwab.icims.com/jobs/126255/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify) | Lone Tree, CO | 2026-11-24 |
 | SharkNinja | [Firmware Engineer Intern - Advanced Development](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721682006?utm_source=Simplify&ref=Simplify) | Needham, MA | 2026-11-24 |
 | Legrand | [Electrical Engineer Intern](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1948?utm_source=Simplify&ref=Simplify) | Canonsburg, PA | 2026-11-24 |
-| Toray Composite Materials America | [Technical Engineering Intern](https://www.builtinseattle.com/job/technical-engineering-intern/12433889) | — | 2026-11-24 |
 | ZOLL Medical Corporation | [Software Automation Intern](https://go.vansh.nyc/1I1?s=y) | Chelmsford, MA | 2026-11-23 |
 | ↳ | [Software Engineering Intern](https://go.vansh.nyc/1HW?s=y) | Chelmsford, MA | 2026-11-23 |
 | Zebra Technologies | [WWAN Cellular Engineer Intern](https://go.vansh.nyc/1GV?s=y) | Holtsville, NY | 2026-11-23 |
@@ -2042,6 +2051,7 @@ one list.
 | Illinois Tool Works | [Software Engineer Intern](https://itw.wd5.myworkdayjobs.com/external/job/Fairmont---56031/Software-or-Computer-Engineer-Intern---Summer-2027_JR11356?utm_source=Simplify&ref=Simplify) | Fairmont, MN | 2026-11-23 |
 | First Resonance | [Software Engineer Intern - Platform](https://jobs.ashbyhq.com/first-resonance/0c88b508-432d-442d-aa5f-486e08aaf5a7/application?embed=true&utm_source=Simplify&ref=Simplify) | LA | 2026-11-23 |
 | Benchling | [Software Engineer Intern](https://jobs.ashbyhq.com/benchling/96370d1b-d35e-446b-8e26-dce088860099/application?embed=true&utm_source=Simplify&ref=Simplify) | SF | 2026-11-23 |
+| HighTower Advisors | [Advisor Products and Enablement Intern](https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9294?utm_source=Simplify&ref=Simplify) | Chicago, IL | 2026-11-23 |
 | Illumio | [Product Manager Intern](https://jobs.ashbyhq.com/illumio/1dbbc51c-ede6-4067-98df-9e4d9d06f6d3/application?embed=true&utm_source=Simplify&ref=Simplify) | Sunnyvale, CA | 2026-11-23 |
 | ↳ | [Product Management Intern - Solution Economics](https://jobs.ashbyhq.com/illumio/96759634-4161-4931-9cf3-5933035be101/application?embed=true&utm_source=Simplify&ref=Simplify) | Sunnyvale, CA | 2026-11-23 |
 | ↳ | [Technical Product Management Intern](https://jobs.ashbyhq.com/illumio/37c87203-d74b-40f9-8ce6-30559f1594af/application?embed=true&utm_source=Simplify&ref=Simplify) | Sunnyvale, CA | 2026-11-23 |
@@ -2054,7 +2064,6 @@ one list.
 | Great American Insurance Company | [Predictive Analytics Intern](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Predictive-Analytics-Intern---Summer-2027_R9904?utm_source=Simplify&ref=Simplify) | Cincinnati, OH | 2026-11-23 |
 | Federal Home Loan Bank of Dallas | [Digital Transformation Intern](https://fhlb.wd1.myworkdayjobs.com/FHLB_Careers/job/Irving-TX/XMLNAME-2027-Summer-Digital-Transformation-Intern_REQ-457?utm_source=Simplify&ref=Simplify) | Irving, TX | 2026-11-23 |
 | ASML | [Electrical Engineer Intern](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Electrical-Engineer_J-00358102?utm_source=Simplify&ref=Simplify) | Wilton, CT | 2026-11-23 |
-| Tessera | [Business Systems Intern](https://www.builtinseattle.com/job/business-systems-intern/12418858) | Bremerton, Washington | 2026-11-23 |
 | Southern Farm Bureau Life Insurance | [Applications Development Intern](https://go.vansh.nyc/1GG?s=y) | Jackson, MS | 2026-11-22 |
 | Neogen | [Embedded Systems Engineer Intern](https://go.vansh.nyc/1Gp?s=y) | Oakdale, MN | 2026-11-22 |
 | MITRE | [TECH Futures Intern](https://go.vansh.nyc/1QU?s=y) | McLean, VA | 2026-11-22 |
@@ -2073,7 +2082,6 @@ one list.
 | Don't Panic Labs | [Software Engineering Intern 2](https://go.vansh.nyc/1H7?s=y) | Lincoln, NE | 2026-11-22 |
 | CAS | [Technology Intern, Development Operations](https://go.vansh.nyc/1GH?s=y) | Columbus, OH | 2026-11-22 |
 | Barclays | [Markets Quantitative Analyst Intern](https://go.vansh.nyc/1LV?s=y) | New York, NY | 2026-11-22 |
-| Rivian | [Software Engineering Intern - AI Platform - Autonomy - Summer 2027](https://us-careers-rivian.icims.com/jobs/37339/job) | Palo Alto, CA | 2026-11-22 |
 | MITRE | [Embedded Security Intern, Electronics Prototype](https://go.vansh.nyc/1GA?s=y) | Bedford, MA | 2026-11-21 |
 | LabCorp | [Bioinformatics Intern](https://go.vansh.nyc/1GM?s=y) | Westborough, MA; Remote; United States | 2026-11-21 |
 | Fabri | [DevOps, IT & Cybersecurity Intern](https://go.vansh.nyc/1Gk?s=y) | Billerica, MA | 2026-11-21 |
@@ -2087,15 +2095,7 @@ one list.
 | Ralliant | [Software Engineering Intern - AI Building](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11324?utm_source=Simplify&ref=Simplify) | Beaverton, OR | 2026-11-21 |
 | AFL | [Web Design/Development Intern](https://recruiting.ultipro.com/afl1002/JobBoard/d535bad2-e3ea-c8c8-2fb2-63621892e293/OpportunityDetail?opportunityId=f8bbce67-bdc3-4356-8e17-d3b6b4e71a80&utm_source=Simplify&ref=Simplify) | Duncan, SC | 2026-11-21 |
 | Encore | [IT Application Development Intern - Summer 2027](https://recruiting2.ultipro.com/AUD1001AUDV/JobBoard/b1e2129f-5d09-48e8-b7ff-4e900458d8a9/OpportunityDetail?opportunityId=542e34a6-1977-4fcb-a173-6f32705efcb8&utm_source=Simplify&ref=Simplify) | Schiller Park, IL | 2026-11-21 |
-| CAS | [Technology Intern - Databases](https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=8b5cdf5c-af19-431d-b135-9f2c62c4d002&utm_source=Simplify&ref=Simplify) | Columbus, OH | 2026-11-21 |
-| ↳ | [Cheminformatics Scientist Intern](https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=2225e962-d694-4585-a937-82c9c01b6337&utm_source=Simplify&ref=Simplify) | Columbus, OH | 2026-11-21 |
-| ↳ | [Technology Intern - Software Engineering](https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=f9b67716-a1c1-489e-8c95-ed52ab2ca846&utm_source=Simplify&ref=Simplify) | Columbus, OH | 2026-11-21 |
-| Honeywell Aerospace | [Software Engineer Intern](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119718?utm_source=Simplify&ref=Simplify) | United States | 2026-11-21 |
-| ↳ | [Software Engineer Intern](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119821?utm_source=Simplify&ref=Simplify) | United States | 2026-11-21 |
-| Melaleuca | [Software Development Intern](https://recruiting2.ultipro.com/MEL1001MEL/JobBoard/d5ffce96-7247-41c4-831b-454b3454c233/OpportunityDetail?opportunityId=da1623df-5176-4008-9b62-c1c59dda63bf&utm_source=Simplify&ref=Simplify) | Idaho Falls, ID | 2026-11-21 |
 | iCapital Network | [Product Management Intern](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8944694002?utm_source=Simplify&ref=Simplify) | NYC | 2026-11-21 |
-| CAS | [Product Management in AI for Chemistry Fellow](https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=f0600bf5-5242-4565-9d1a-021544b8fca1&utm_source=Simplify&ref=Simplify) | Columbus, OH | 2026-11-21 |
-| ↳ | [Product Management Intern](https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=446d0048-3a4f-48d6-afd7-7cc59e589336&utm_source=Simplify&ref=Simplify) | Columbus, OH | 2026-11-21 |
 | Great Southern Wood Preserving | [Engineering Intern - Data Analyst](https://recruiting2.ultipro.com/GRE1058GRES/JobBoard/45bb5d77-f6b4-402a-ab83-43464bee8ea0/OpportunityDetail?opportunityId=63980dd2-ba31-4338-b0a6-2556736485a1&utm_source=Simplify&ref=Simplify) | Abbeville, AL | 2026-11-21 |
 | Southern Farm Bureau Life Insurance | [Data Analytics Intern 🎓](https://recruiting2.ultipro.com/sou1016sfbli/JobBoard/adba73e4-f371-45d0-a5d2-32260abcd2f8/OpportunityDetail?opportunityId=e9883574-85bb-4903-94ff-0dd07f24aedf&utm_source=Simplify&ref=Simplify) | Jackson, MS | 2026-11-21 |
 | 🔥 Microsoft | [Research Intern - Quantum Applications 🎓](https://apply.careers.microsoft.com/careers/job/1970393557076525?utm_source=Simplify&ref=Simplify) | Redmond, WA | 2026-11-21 |
@@ -2110,20 +2110,11 @@ one list.
 | Biohub | [AI Research Scientist Intern 🎓](https://job-boards.greenhouse.io/biohub/jobs/8400682?utm_source=Simplify&ref=Simplify) | Redwood City, CA; NYC | 2026-11-21 |
 | Resultant | [Data & Analytics Consultant Intern](https://jobs.smartrecruiters.com/Resultant/744000162782371?utm_source=Simplify&ref=Simplify) | Indianapolis, IN | 2026-11-21 |
 | Lucid Motors | [AI/ML Intern - Vehicle Infotainment - Summer 2027](https://lucidmotors.com/careers/search/5290923007?gh_jid=5290923007&utm_source=Simplify&ref=Simplify) | Newark, CA | 2026-11-21 |
-| CAS | [Chemist Intern - Content Operations](https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=edd053a0-276c-4c40-895a-a28c09759e93&utm_source=Simplify&ref=Simplify) | Columbus, OH | 2026-11-21 |
-| Honeywell Aerospace | [AI Software Engineer Intern](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119899?utm_source=Simplify&ref=Simplify) | United States | 2026-11-21 |
-| ↳ | [AI Software Engineer Intern](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119880?utm_source=Simplify&ref=Simplify) | United States | 2026-11-21 |
-| ↳ | [Information Systems Data Science Intern - IT](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120471?utm_source=Simplify&ref=Simplify) | United States | 2026-11-21 |
-| ↳ | [Information Systems Data Science Intern](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120238?utm_source=Simplify&ref=Simplify) | United States | 2026-11-21 |
 | Southwest Power Pool | [Market Monitoring Intern](https://recruiting2.ultipro.com/SOU1052SPPI/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/OpportunityDetail?opportunityId=053a469a-5814-43e3-aff9-af40031df83d&utm_source=Simplify&ref=Simplify) | Little Rock, AR | 2026-11-21 |
 | Constellation Energy | [Powerfolio Data Analyst Intern](https://jobs.constellationenergy.com/jobs/143909?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Houston, TX | 2026-11-21 |
 | Etched | [Signal Integrity and Power Integrity Intern](https://jobs.ashbyhq.com/etched/45639738-0414-43e2-a5e7-b4acc928d62d/application?embed=true&utm_source=Simplify&ref=Simplify) | San Jose, CA | 2026-11-21 |
 | Skyworks | [Radio Frequency Application Co-op](https://careers.skyworksinc.com/job/Woburn-RF-Application-SummerFall-Co-op-MA-01801/1452636200/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Woburn, MA | 2026-11-21 |
 | Ralliant | [Software Design Engineer Intern](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11154?utm_source=Simplify&ref=Simplify) | Beaverton, OR | 2026-11-21 |
-| Honeywell Aerospace | [Embedded Engineer Intern](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120770?utm_source=Simplify&ref=Simplify) | United States | 2026-11-21 |
-| ↳ | [Semiconductor Engineer Intern](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119888?utm_source=Simplify&ref=Simplify) | United States | 2026-11-21 |
-| ↳ | [Semiconductor Engineer Intern](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119865?utm_source=Simplify&ref=Simplify) | United States | 2026-11-21 |
-| ↳ | [Embedded Engineer Intern](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119843?utm_source=Simplify&ref=Simplify) | United States | 2026-11-21 |
 | Airbnb | [Partnerships Enablement Intern](https://careers.airbnb.com/positions/8406333?gh_jid=8406333) | Paris, France | 2026-11-20T11:38:15-05:00 |
 | Wurl | [Data Engineering Intern](https://go.vansh.nyc/1Ep?s=y) | Remote; United States | 2026-11-20 |
 | White Cap Supply Holdings | [Information Security Intern, Corporate](https://go.vansh.nyc/1Ew?s=y) | United States | 2026-11-20 |
@@ -2181,7 +2172,12 @@ one list.
 | ↳ | [Software Engineer Intern](https://go.vansh.nyc/1Fx?s=y) | Baton Rouge, LA | 2026-11-20 |
 | Advance Auto Parts | [Data Science Intern](https://go.vansh.nyc/1Gi?s=y) | Raleigh, NC | 2026-11-20 |
 | Activision Blizzard | [Data Platform Engineering Intern](https://go.vansh.nyc/1Ge?s=y) | Irvine, CA | 2026-11-20 |
-| Microsoft | [Research Intern - AI Software Systems](https://apply.careers.microsoft.com/careers/job/1970393557075527) | Redmond, WA | 2026-11-20 |
+| CAS | [Technology Intern - Databases](https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=8b5cdf5c-af19-431d-b135-9f2c62c4d002&utm_source=Simplify&ref=Simplify) | Columbus, OH | 2026-11-20 |
+| ↳ | [Cheminformatics Scientist Intern](https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=2225e962-d694-4585-a937-82c9c01b6337&utm_source=Simplify&ref=Simplify) | Columbus, OH | 2026-11-20 |
+| ↳ | [Technology Intern - Software Engineering](https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=f9b67716-a1c1-489e-8c95-ed52ab2ca846&utm_source=Simplify&ref=Simplify) | Columbus, OH | 2026-11-20 |
+| Honeywell Aerospace | [Software Engineer Intern](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119718?utm_source=Simplify&ref=Simplify) | United States | 2026-11-20 |
+| ↳ | [Software Engineer Intern](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119821?utm_source=Simplify&ref=Simplify) | United States | 2026-11-20 |
+| Melaleuca | [Software Development Intern](https://recruiting2.ultipro.com/MEL1001MEL/JobBoard/d5ffce96-7247-41c4-831b-454b3454c233/OpportunityDetail?opportunityId=da1623df-5176-4008-9b62-c1c59dda63bf&utm_source=Simplify&ref=Simplify) | Idaho Falls, ID | 2026-11-20 |
 | Lucid Motors | [Infotainment Software Intern](https://lucidmotors.com/careers/search/5290921007?gh_jid=5290921007&utm_source=Simplify&ref=Simplify) | Newark, CA | 2026-11-20 |
 | Symbotic | [Software Engineer Intern - Front-End](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Austin-TX/Intern--Software-Engineer--Front-End_R8567-1?utm_source=Simplify&ref=Simplify) | Austin, TX | 2026-11-20 |
 | Sierra Space | [Software Engineering Intern - Software Engineering](https://sierraspace.wd1.myworkdayjobs.com/en-US/Sierra_Space_External_Career_Site/job/Centennial-CO/XMLNAME-2027-Summer-Internship---Software-Engineering_R26560-1?utm_source=Simplify&ref=Simplify) | 5 locationsMadison, WI; Centennial, CO; Durham, NC; Louisville, CO; Broomfield, CO | 2026-11-20 |
@@ -2189,7 +2185,14 @@ one list.
 | Vertiv | [AI Intern](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20286620?utm_source=Simplify&ref=Simplify) | Westerville, OH; Fort Lauderdale, FL; Huntsville, AL | 2026-11-20 |
 | ↳ | [AI Intern](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20286621?utm_source=Simplify&ref=Simplify) | Westerville, OH; Fort Lauderdale, FL; Huntsville, AL | 2026-11-20 |
 | Deliveroo | [Software Engineer Intern](https://job-boards.greenhouse.io/deliveroo/jobs/8398982?utm_source=Simplify&ref=Simplify) | London, UK | 2026-11-20 |
+| CAS | [Product Management in AI for Chemistry Fellow](https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=f0600bf5-5242-4565-9d1a-021544b8fca1&utm_source=Simplify&ref=Simplify) | Columbus, OH | 2026-11-20 |
+| ↳ | [Product Management Intern](https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=446d0048-3a4f-48d6-afd7-7cc59e589336&utm_source=Simplify&ref=Simplify) | Columbus, OH | 2026-11-20 |
 | CSAA Insurance Group | [Product Strategy & Development Intern](https://aaaie.wd1.myworkdayjobs.com/CSAACareers2/job/Arizona---Home-Teleworkers/PS-D-Innovation-Intern_R8004?utm_source=Simplify&ref=Simplify) | Arizona | 2026-11-20 |
+| CAS | [Chemist Intern - Content Operations](https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=edd053a0-276c-4c40-895a-a28c09759e93&utm_source=Simplify&ref=Simplify) | Columbus, OH | 2026-11-20 |
+| Honeywell Aerospace | [AI Software Engineer Intern](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119899?utm_source=Simplify&ref=Simplify) | United States | 2026-11-20 |
+| ↳ | [AI Software Engineer Intern](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119880?utm_source=Simplify&ref=Simplify) | United States | 2026-11-20 |
+| ↳ | [Information Systems Data Science Intern - IT](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120471?utm_source=Simplify&ref=Simplify) | United States | 2026-11-20 |
+| ↳ | [Information Systems Data Science Intern](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120238?utm_source=Simplify&ref=Simplify) | United States | 2026-11-20 |
 | 🔥 LinkedIn | [AI/ML Engineer Intern 🎓](https://jobs.smartrecruiters.com/LinkedIn3/744000162628808?utm_source=Simplify&ref=Simplify) | Mountain View, CA | 2026-11-20 |
 | ↳ | [AI/ML Engineer Intern - Generative AI 🎓](https://jobs.smartrecruiters.com/LinkedIn3/744000162623639?utm_source=Simplify&ref=Simplify) | Mountain View, CA | 2026-11-20 |
 | ↳ | [Artificial Intelligence/Machine Learning Engineer Intern - Search and Recommender Systems 🎓](https://jobs.smartrecruiters.com/LinkedIn3/744000162623368?utm_source=Simplify&ref=Simplify) | Mountain View, CA | 2026-11-20 |
@@ -2200,6 +2203,10 @@ one list.
 | Barry's | [Undergraduate Summer Scholar Intern - Data Analyst](https://ats.rippling.com/barrys-careers/jobs/1205224b-cfd0-4b9e-afc1-fc041da94c7f?utm_source=Simplify&ref=Simplify) | NYC | 2026-11-20 |
 | Publicis Groupe | [Identity Analytics Intern](https://publicisgroupe.jibeapply.com/jobs/182970?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Chicago, IL | 2026-11-20 |
 | ↳ | [Identity Analytics Intern](https://careers.publicisgroupe.com/jobs/182970?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Chicago, IL | 2026-11-20 |
+| Honeywell Aerospace | [Embedded Engineer Intern](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120770?utm_source=Simplify&ref=Simplify) | United States | 2026-11-20 |
+| ↳ | [Semiconductor Engineer Intern](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119888?utm_source=Simplify&ref=Simplify) | United States | 2026-11-20 |
+| ↳ | [Semiconductor Engineer Intern](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119865?utm_source=Simplify&ref=Simplify) | United States | 2026-11-20 |
+| ↳ | [Embedded Engineer Intern](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119843?utm_source=Simplify&ref=Simplify) | United States | 2026-11-20 |
 | Lucid Motors | [ADAS Systems Integration Intern](https://lucidmotors.com/careers/search/5290790007?gh_jid=5290790007&utm_source=Simplify&ref=Simplify) | Newark, CA | 2026-11-20 |
 | Lawrence Livermore National Laboratory (LLNL) | [Engineering Intern](https://jobs.smartrecruiters.com/LLNL/3743990016986011?utm_source=Simplify&ref=Simplify) | Livermore, CA | 2026-11-20 |
 | Littelfuse | [R&D Engineering Intern](https://littelfuse.wd1.myworkdayjobs.com/Littelfuse-University-Relations/job/Rapid-City/R-D-Engineering-Intern_JR-112833-1?utm_source=Simplify&ref=Simplify) | Rapid City, SD | 2026-11-20 |
@@ -2210,8 +2217,6 @@ one list.
 | ↳ | [System Level Verification Engineer Intern](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11168?utm_source=Simplify&ref=Simplify) | United States | 2026-11-20 |
 | ↳ | [Electrical Design Engineer Intern](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11169?utm_source=Simplify&ref=Simplify) | Beaverton, OR | 2026-11-20 |
 | V2X | [Electrical Engineer Production Support Intern](https://careers.gov2x.com/jobs/63954?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Indianapolis, IN | 2026-11-20 |
-| MSA Safety | [Electrical Engineering Intern/Co-op](https://careers.msasafety.com/jobs/10586?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Cranberry Township, PA | 2026-11-20 |
-| Ai2 | [Research Internship, Climate Modeling](https://www.builtinseattle.com/job/research-internship-climate-modeling/12385049) | Seattle, Washington | 2026-11-20 |
 | Worthington Enterprises | [AI Intern](https://go.vansh.nyc/1Gj?s=y) | Columbus, OH | 2026-11-19 |
 | Vertiv | [AI Intern](https://go.vansh.nyc/1DF?s=y) | Westerville, OH; Fort Lauderdale, FL; Huntsville, AL | 2026-11-19 |
 | TransUnion | [Data Science & Analytics Intern](https://go.vansh.nyc/1Ea?s=y) | Chicago, IL | 2026-11-19 |
@@ -2270,7 +2275,7 @@ one list.
 | ↳ | [Technology Intern, Software Engineering](https://go.vansh.nyc/1E9?s=y) | Columbus, OH | 2026-11-19 |
 | Caesars Entertainment | [SOC Cybersecurity Intern](https://go.vansh.nyc/1QQ?s=y) | Las Vegas, NV | 2026-11-19 |
 | ↳ | [IAM Cybersecurity Intern](https://go.vansh.nyc/1ES?s=y) | Las Vegas, NV | 2026-11-19 |
-| Microsoft | [Research Intern - Firmware Security](https://apply.careers.microsoft.com/careers/job/1970393557075140) | Redmond, WA | 2026-11-19 |
+| Microsoft | [Research Intern - AI Software Systems](https://apply.careers.microsoft.com/careers/job/1970393557075527) | Redmond, WA | 2026-11-19 |
 | SOTI | [Software Developer Intern](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---SOTI-XSight--May-2027-12-Months-_R10718?utm_source=Simplify&ref=Simplify) | Mississauga, ON, Canada | 2026-11-19 |
 | PTC | [Full-Stack Engineer Intern - Cloud Data Management - CAD](https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Creo-Software-Engineering-Intern--Summer-2027-_JR113015?utm_source=Simplify&ref=Simplify) | Boston, MA | 2026-11-19 |
 | Cadence Design Systems | [Software Engineer Intern](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/EDINBURGH-01/Intern-Software-Engineer--Summer-2027--Three-Month-Duration-_R57171-1?utm_source=Simplify&ref=Simplify) | Edinburgh, UK | 2026-11-19 |
@@ -2278,7 +2283,6 @@ one list.
 | Goldman Sachs | [Summer Analyst Intern - Multiple Teams](https://higher.gs.com/roles/189373?type=students&utm_source=Simplify&ref=Simplify) | Albany, NY | 2026-11-19 |
 | Qualcomm | [GPU Compiler Development Intern - Interim Engineering Intern - HW](https://qualcomm.eightfold.ai/careers/job/446722198182?utm_source=Simplify&ref=Simplify) | Markham, ON, Canada | 2026-11-19 |
 | Anduril | [Business Systems Engineer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5300647007?utm_source=Simplify&ref=Simplify) | Costa Mesa, CA | 2026-11-19 |
-| Fanatics | [Product Intern](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4510585009?utm_source=Simplify&ref=Simplify) | London, UK | 2026-11-19 |
 | Toyota Research Institute | [Robotics Intern - Generalist Robot Learning 🎓](https://jobs.lever.co/tri/4cac9569-cc90-4dcd-96b8-d9777c35c943/apply?utm_source=Simplify&ref=Simplify) | Los Altos, CA | 2026-11-19 |
 | TransUnion | [Data Science and Analytics Intern](https://transunion.wd5.myworkdayjobs.com/en-US/TransUnion/job/Chicago-Illinois/Data-Science---Analytics-Internship---Summer-2027_19043450?utm_source=Simplify&ref=Simplify) | Chicago, IL | 2026-11-19 |
 | Schnucks | [Data Science Generative AI Intern 🎓](https://schnucks.wd5.myworkdayjobs.com/SchnucksCareers/job/Schnucks-Store-Support-Center-Corporate-Office/XMLNAME-2027-Data-Science---Generative-AI-Internship_R-0043971?utm_source=Simplify&ref=Simplify) | 4 locationsSt. Louis, MO; Missouri; Indiana; Illinois | 2026-11-19 |
@@ -2286,9 +2290,8 @@ one list.
 | DraftKings | [Data Engineer Intern](https://draftkings.wd1.myworkdayjobs.com/Campus_Career_Portal/job/Boston-MA/Data-Engineer-Intern--Summer-2027-_JR15464?utm_source=Simplify&ref=Simplify) | Boston, MA | 2026-11-19 |
 | Compassion International | [Summer Intern - Data and Software Engineering](https://compassion.wd5.myworkdayjobs.com/compassioncareers/job/USA---Global-Ministry-Center/XMLNAME-2027-Summer-Internship---Data-and-Software-Engineering_R8840?utm_source=Simplify&ref=Simplify) | Colorado Springs, CO | 2026-11-19 |
 | iCapital Network | [Data Solutions Intern](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8945261002?utm_source=Simplify&ref=Simplify) | NYC | 2026-11-19 |
-| Medpace | [Feasibility Informatics Industrial Placement Intern](https://careers.medpace.com/jobs/13130?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | London, UK | 2026-11-19 |
-| ↳ | [Informatics Intern](https://careers.medpace.com/jobs/13079?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | London, UK | 2026-11-19 |
 | Andersen | [PhD Summer Intern 🎓](https://careers.andersen.com/jobs/8348?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Remote in USA | 2026-11-19 |
+| MSA Safety | [Electrical Engineering Intern/Co-op](https://careers.msasafety.com/jobs/10586?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Cranberry Township, PA | 2026-11-19 |
 | Regal Rexnord | [Electronics Co-op](https://regalrexnord.wd1.myworkdayjobs.com/careers/job/Fort-Wayne-Indiana-United-States/Electronics-Co-Op--Summer-2027-_R26_06205?utm_source=Simplify&ref=Simplify) | Fort Wayne, IN | 2026-11-19 |
 | Motorola Solutions | [Electrical Engineer Intern](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Electrical-Engineering-Intern-Summer-2027_R70793-1?utm_source=Simplify&ref=Simplify) | Plantation, FL | 2026-11-19 |
 | MBDA | [Software Work Experience Intern](https://mbda.wd3.myworkdayjobs.com/MBDA-UK/job/Stevenage/Software-Work-Experience---Stevenage-2027_R40714?utm_source=Simplify&ref=Simplify) | Stevenage, UK | 2026-11-19 |
@@ -2314,12 +2317,15 @@ one list.
 | Elevance Health | [Innovation Intern](https://go.vansh.nyc/1LU?s=y) | Indianapolis, IN | 2026-11-18 |
 | Carnival Corporation | [BI Report Developer Intern, Crew Operations](https://go.vansh.nyc/1CV?s=y) | Seattle, WA | 2026-11-18 |
 | Anduril | [Business Systems Engineer Intern](https://go.vansh.nyc/1QI?s=y) | Costa Mesa, CA | 2026-11-18 |
+| Microsoft | [Research Intern - Firmware Security](https://apply.careers.microsoft.com/careers/job/1970393557075140) | Redmond, WA | 2026-11-18 |
+| 🔥 Amazon | [Associate Delivery Consultant Intern - Professional Services A2C Delivery](https://amazon.jobs/en/jobs/10572959/associate-delivery-consultant-intern-professional-services-a2c-delivery-2027?utm_source=Simplify&ref=Simplify) | London, UK | 2026-11-18 |
 | Trainline | [Engineer Intern](https://jobs.ashbyhq.com/trainline/b0174860-8a94-4bd3-a307-373eeab586dd/application?embed=true&utm_source=Simplify&ref=Simplify) | London, UK | 2026-11-18 |
 | Sallie Mae | [Software Engineer Intern](https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/Software-Engineering-Intern_R26_000688?utm_source=Simplify&ref=Simplify) | Newark, DE | 2026-11-18 |
 | Constellation Energy | [IT Software Developer Intern](https://jobs.constellationenergy.com/jobs/143150?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | San Diego, CA | 2026-11-18 |
-| CVS Health | [Store Brands Corporate Internship](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/RI---Woonsocket/Store-Brands-Corporate-Internship---Summer-2027_R1106847?utm_source=Simplify&ref=Simplify) | Woonsocket, RI | 2026-11-18 |
 | 🔥 Uber | [Product Management Intern](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/304983?utm_source=Simplify&ref=Simplify) | SF | 2026-11-18 |
 | APEX Analytix | [Product Management Intern - DevOps](https://ats.rippling.com/apexanalytix-careers/jobs/101ae05c-1f3c-4d80-9f71-216aa078c164?utm_source=Simplify&ref=Simplify) | Greensboro, NC | 2026-11-18 |
+| Medpace | [Feasibility Informatics Industrial Placement Intern](https://careers.medpace.com/jobs/13130?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | London, UK | 2026-11-18 |
+| ↳ | [Informatics Intern](https://careers.medpace.com/jobs/13079?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | London, UK | 2026-11-18 |
 | Sallie Mae | [Data Lifecycle and Governance Intern](https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/Data-Lifecycle-and-Governance-Intern_R26_000697?utm_source=Simplify&ref=Simplify) | Newark, DE | 2026-11-18 |
 | Revelyst | [IT AI Process Innovation Intern - Business Intelligence](https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/IT--Business-Intelligence--AI-Process-Innovation-Intern_R0013666?utm_source=Simplify&ref=Simplify) | Irvine, CA | 2026-11-18 |
 | Great American Insurance Company | [Data Engineer Intern](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Data-Engineer-Developer-Intern---Summer-2027_R9919?utm_source=Simplify&ref=Simplify) | Cincinnati, OH | 2026-11-18 |
@@ -2329,14 +2335,9 @@ one list.
 | 🔥 Microsoft | [Research Intern - Frontier Tuning 🎓](https://apply.careers.microsoft.com/careers/job/1970393557075074?utm_source=Simplify&ref=Simplify) | 7 locationsBoston, MA; SF; Redmond, WA; NYC; Sunnyvale, CA; Mountain View, CA; Baltimore, MD | 2026-11-18 |
 | Anduril | [Machine Learning Engineer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5274037007?utm_source=Simplify&ref=Simplify) | Santa Ana, CA | 2026-11-18 |
 | Attain Partners | [Data Analytics Intern](https://job-boards.greenhouse.io/attainpartners/jobs/5485427008?utm_source=Simplify&ref=Simplify) | McLean, VA | 2026-11-18 |
-| Publicis Groupe | [PhD Data Science Intern 🎓](https://publicisgroupe.jibeapply.com/jobs/182898?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | 5 locationsBoston, MA; Chicago, IL; Westminster, CO; Irving, TX; Atlanta, GA | 2026-11-18 |
-| ↳ | [PhD Data Science Intern 🎓](https://careers.publicisgroupe.com/jobs/182898?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | 5 locationsBoston, MA; Chicago, IL; Westminster, CO; Irving, TX; Atlanta, GA | 2026-11-18 |
-| ↳ | [PhD Data Visualization Intern 🎓](https://publicisgroupe.jibeapply.com/jobs/182963?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | 5 locationsBoston, MA; Chicago, IL; Westminster, CO; Irving, TX; Atlanta, GA | 2026-11-18 |
-| ↳ | [PhD Data Visualization Intern 🎓](https://careers.publicisgroupe.com/jobs/182963?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | 5 locationsBoston, MA; Chicago, IL; Westminster, CO; Irving, TX; Atlanta, GA | 2026-11-18 |
-| Road Commission for Oakland County | [Geographic Information Systems Intern](https://rcoc.bamboohr.com/careers/314/?utm_source=Simplify&ref=Simplify) | Michigan | 2026-11-18 |
-| All Options | [Graduate Quantitative Trader Intern](https://alloptions.bamboohr.com/careers/85/?utm_source=Simplify&ref=Simplify) | Austin, TX | 2026-11-18 |
 | Qualcomm | [AI/Machine Learning Intern - Interim Engineering Intern - SW](https://qualcomm.eightfold.ai/careers/job/446722176432?utm_source=Simplify&ref=Simplify) | Markham, ON, Canada | 2026-11-18 |
-| Deeplocal | [Engineering Intern](https://job-boards.greenhouse.io/deeplocal/jobs/8395842?utm_source=Simplify&ref=Simplify) | Pittsburgh, PA | 2026-11-18 |
+| PayPal | [Software Engineer Intern - Backend](https://paypal.wd1.myworkdayjobs.com/jobs/job/Central-Singapore-Singapore/Software-Engineer-Intern---Backend_R0138931) | Central Singapore, Singapore | 2026-11-18 |
+| PayPal | [Full Stack Software Engineer Intern](https://paypal.wd1.myworkdayjobs.com/jobs/job/Central-Singapore-Singapore/Full-Stack-Software-Engineer-Intern_R0138930) | Central Singapore, Singapore | 2026-11-18 |
 | Cloudflare | [People Team Intern, EMEA Employment Compliance & Manager Enablement (Spring 2027)](https://boards.greenhouse.io/cloudflare/jobs/8383449?gh_jid=8383449) | In-Office | 2026-11-17T06:48:04-05:00 |
 | Point72 | [2027 Asia Summer Internship - Investment Services](https://boards.greenhouse.io/point72/jobs/8931689002?gh_jid=8931689002) | Singapore, Hong Kong | 2026-11-17T06:21:03-05:00 |
 | Warp Sciences | [Member of Technical Staff Intern, Robotics Learning](https://go.vansh.nyc/1Br?s=y) | South San Francisco, CA | 2026-11-17 |
@@ -2365,6 +2366,7 @@ one list.
 | Unum Group | [IT Intern](http://unum.wd1.myworkdayjobs.com/External/job/Chattanooga-Tennessee-USA/IT-Intern--Summer-2027-_836795?utm_source=Simplify&ref=Simplify) | Chattanooga, TN; Columbia, SC; Portland, ME | 2026-11-17 |
 | T.D. Williamson | [Software Engineer Intern](https://tdwilliamson.wd1.myworkdayjobs.com/en-US/TDWCareers/job/USA-OK-Tulsa/Engineering-Intern---Summer-2027_REQ-04014?utm_source=Simplify&ref=Simplify) | Tulsa, OK | 2026-11-17 |
 | State Street | [Software Engineer Intern](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801235?utm_source=Simplify&ref=Simplify) | Quincy, MA | 2026-11-17 |
+| ↳ | [Software Engineer Intern](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801241?utm_source=Simplify&ref=Simplify) | Quincy, MA | 2026-11-17 |
 | McKesson | [CMM Technology Intern](https://mckesson.wd3.myworkdayjobs.com/sourcer_on_req/job/USA-OH-Columbus/CMM-Technology-Intern---Summer-2027_JR0157549?utm_source=Simplify&ref=Simplify) | Columbus, OH | 2026-11-17 |
 | Marvell | [AI Infrastructure Engineer Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/AI-Infrastructure-Engineer-Intern--MS---Summer-2027_2604829?utm_source=Simplify&ref=Simplify) | Santa Clara, CA | 2026-11-17 |
 | AVEVA | [Software Developer Intern](https://aveva.wd3.myworkdayjobs.com/en-US/AVEVA_careers/job/Cambridge-United-Kingdom/Software-Developer-Intern--Core-AI----UK_R015084?utm_source=Simplify&ref=Simplify) | Cambridge, UK | 2026-11-17 |
@@ -2375,20 +2377,23 @@ one list.
 | Duetti | [Product Intern 🎓](https://jobs.lever.co/duetti/cbc1ad6f-ec3d-42d8-8a53-9cd2712787b2/apply?utm_source=Simplify&ref=Simplify) | NYC | 2026-11-17 |
 | GM Financial | [Product Owner Intern](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261247?utm_source=Simplify&ref=Simplify) | Arlington, TX | 2026-11-17 |
 | Bound | [Product Management Intern](https://ats.rippling.com/bound/jobs/40a62113-cdcc-4fad-a3e6-008597702316?utm_source=Simplify&ref=Simplify) | Ames, IA | 2026-11-17 |
-| Addepar | [Technical Product Management Intern - ADX](https://job-boards.greenhouse.io/addepar1/jobs/8910324002?utm_source=Simplify&ref=Simplify) | NYC | 2026-11-17 |
+| Publicis Groupe | [PhD Data Science Intern 🎓](https://publicisgroupe.jibeapply.com/jobs/182898?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | 5 locationsBoston, MA; Chicago, IL; Westminster, CO; Irving, TX; Atlanta, GA | 2026-11-17 |
+| ↳ | [PhD Data Science Intern 🎓](https://careers.publicisgroupe.com/jobs/182898?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | 5 locationsBoston, MA; Chicago, IL; Westminster, CO; Irving, TX; Atlanta, GA | 2026-11-17 |
+| ↳ | [PhD Data Visualization Intern 🎓](https://publicisgroupe.jibeapply.com/jobs/182963?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | 5 locationsBoston, MA; Chicago, IL; Westminster, CO; Irving, TX; Atlanta, GA | 2026-11-17 |
+| ↳ | [PhD Data Visualization Intern 🎓](https://careers.publicisgroupe.com/jobs/182963?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | 5 locationsBoston, MA; Chicago, IL; Westminster, CO; Irving, TX; Atlanta, GA | 2026-11-17 |
+| Road Commission for Oakland County | [Geographic Information Systems Intern](https://rcoc.bamboohr.com/careers/314/?utm_source=Simplify&ref=Simplify) | Michigan | 2026-11-17 |
 | TP-ICAP | [Business Management & Analytics Intern](https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/New-York/Liquidnet-Business-Management---Analytics-Summer-Internship_R6050?utm_source=Simplify&ref=Simplify) | NYC | 2026-11-17 |
 | SAS | [IoT Analytics Intern 🎓](https://careers-sas.icims.com/jobs/42750/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify) | Cary, NC | 2026-11-17 |
 | Basis Research Institute | [Research Intern](https://jobs.ashbyhq.com/basis-research/efc50ca5-c190-4ef7-ab8a-6b7310b5dd0c/application?embed=true&utm_source=Simplify&ref=Simplify) | Cambridge, MA; NYC | 2026-11-17 |
 | Duetti | [Data Intern](https://jobs.lever.co/duetti/9db49695-8ec8-40ad-b780-c73bb4594567/apply?utm_source=Simplify&ref=Simplify) | NYC | 2026-11-17 |
-| JP Morgan Chase | [Consumer & Community Banking Intern 🎓](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807923?utm_source=Simplify&ref=Simplify) | Palo Alto, CA; Columbus, OH; NYC | 2026-11-17 |
-| Octaura | [Data Engineer Intern](https://job-boards.greenhouse.io/octaura/jobs/4662934007?utm_source=Simplify&ref=Simplify) | NYC | 2026-11-17 |
+| All Options | [Graduate Quantitative Trader Intern](https://alloptions.bamboohr.com/careers/85/?utm_source=Simplify&ref=Simplify) | Austin, TX | 2026-11-17 |
 | Dimensional Fund Advisors | [Strategy Research Intern 🎓](https://dimensional.wd5.myworkdayjobs.com/dfa_careers/job/Austin/Internship-in-Strategy-Research--PhD-_2026-9120?utm_source=Simplify&ref=Simplify) | Austin, TX | 2026-11-17 |
+| Deeplocal | [Engineering Intern](https://job-boards.greenhouse.io/deeplocal/jobs/8395842?utm_source=Simplify&ref=Simplify) | Pittsburgh, PA | 2026-11-17 |
 | ASML | [Optical Engineering Intern - Non Product Metrology 🎓](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Optical-Engineering--Non-Product-Metrology_J-00355369?utm_source=Simplify&ref=Simplify) | San Diego, CA | 2026-11-17 |
 | Analog Devices | [Analog Design Engineer Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-TX-Dallas-Tollway/Analog-Design-Engineering-Intern---Summer-2027_R268074?utm_source=Simplify&ref=Simplify) | Dallas, TX | 2026-11-17 |
 | ↳ | [Research Science Engineer Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Research-Science-Engineering-Intern---Summer-2027_R268072?utm_source=Simplify&ref=Simplify) | Wilmington, MA | 2026-11-17 |
 | Ralliant | [Hardware Verification Engineer Co-op](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10491?utm_source=Simplify&ref=Simplify) | Solon, OH | 2026-11-17 |
 | Lightmatter | [Optical Packaging Integration Intern 🎓](https://boards.greenhouse.io/lightmatter/jobs/5478834008?utm_source=Simplify&ref=Simplify) | Mountain View, CA | 2026-11-17 |
-| Integration Innovation (i3) | [Embedded Systems Reverse Engineer Intern](https://i3-corps.jibeapply.com/jobs/5588?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Washington, DC | 2026-11-17 |
 | Zurich Insurance | [Data Analytics & AI Intern](https://go.vansh.nyc/1AD?s=y) | Toronto, Canada | 2026-11-16 |
 | Toyota Research Institute | [Robotics Intern, World Models, Multimodal Sensing](https://go.vansh.nyc/1Au?s=y) | Cambridge, MA | 2026-11-16 |
 | State of Wisconsin Investment Board | [Information Security Intern](https://go.vansh.nyc/1C9?s=y) | Madison, WI | 2026-11-16 |
@@ -2419,7 +2424,6 @@ one list.
 | ↳ | [Software Developer Intern](https://go.vansh.nyc/1AZ?s=y) | Mississauga, Canada | 2026-11-16 |
 | SAS | [Optimization Intern 🎓](https://careers-sas.icims.com/jobs/42754/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify) | Cary, NC | 2026-11-16 |
 | Reliable Robotics | [Displays Software Engineer Intern](https://jobs.ashbyhq.com/reliable-robotics/6112c488-7072-4ce3-8c0f-645faa0e7cf9/application?embed=true&utm_source=Simplify&ref=Simplify) | Mountain View, CA | 2026-11-16 |
-| PTC | [Performance Engineer Intern](https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Onshape-Performance-Engineering-Intern--Summer-2027-_JR112929?utm_source=Simplify&ref=Simplify) | Boston, MA | 2026-11-16 |
 | Michaels Stores | [Digital Software Engineer Intern](https://michaels.wd5.myworkdayjobs.com/external/job/Irving-Irving-Corporate-Office-3939-West-John-Carpenter-Freeway/Intern---Digital-eCommerce-Engineering_R00328727?utm_source=Simplify&ref=Simplify) | Irving, TX | 2026-11-16 |
 | ↳ | [Software Engineer Intern](https://michaels.wd5.myworkdayjobs.com/external/job/Irving-Irving-Corporate-Office-3939-West-John-Carpenter-Freeway/Intern---Software-Engineering_R00328731?utm_source=Simplify&ref=Simplify) | Irving, TX | 2026-11-16 |
 | GlobalFoundries | [Tapeout Engineering Business Products & Engineer Intern](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Tapeout-Engineering-Business-Products---Engineering-Intern--Summer-2027-_JR-2604926?utm_source=Simplify&ref=Simplify) | Austin, TX | 2026-11-16 |
@@ -2471,6 +2475,10 @@ one list.
 | Shield AI | [Software Engineer Intern Co-op](https://jobs.ashbyhq.com/shield/a28e047a-ee12-452c-883b-ecd995d1b6b2/application?embed=true&utm_source=Simplify&ref=Simplify) | Dallas, TX | 2026-11-16 |
 | Constellation Energy | [Renewable Energy Intern](https://jobs.constellationenergy.com/jobs/141851?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Houston, TX | 2026-11-16 |
 | 🔥 Figma | [PhD Intern - Software Engineer - Interaction Design 🎓](https://boards.greenhouse.io/figma/jobs/6241542004?utm_source=Simplify&ref=Simplify) | SF; NYC | 2026-11-16 |
+| Roku | [Software Engineer Intern](https://www.weareroku.com/jobs/8345967?gh_jid=8345967&utm_source=Simplify&ref=Simplify) | Manchester, UK | 2026-11-16 |
+| ↳ | [Software Engineer Intern](https://www.weareroku.com/jobs/8345963?gh_jid=8345963&utm_source=Simplify&ref=Simplify) | Cambridge, UK | 2026-11-16 |
+| ↳ | [AI Engineering Intern](https://www.weareroku.com/jobs/8345954?gh_jid=8345954&utm_source=Simplify&ref=Simplify) | Manchester, UK | 2026-11-16 |
+| ↳ | [AI Engineering Intern](https://www.weareroku.com/jobs/8345947?gh_jid=8345947&utm_source=Simplify&ref=Simplify) | Cambridge, UK | 2026-11-16 |
 | Baird | [Automation & AI Solutions Intern](https://baird.wd1.myworkdayjobs.com/careers/job/WI-Milwaukee/Internship---Automation---AI-Solutions--Milwaukee--WI-_R20261262-1?utm_source=Simplify&ref=Simplify) | Milwaukee, WI | 2026-11-16 |
 | Nex | [Software Engineer Intern - Sports & Fitness - Game Development](https://job-boards.greenhouse.io/nex/jobs/5421056008?utm_source=Simplify&ref=Simplify) | San Jose, CA | 2026-11-16 |
 | HP Inc. | [Software Engineer Intern - Product & Developer Productivity](https://hp.wd5.myworkdayjobs.com/externalcareersite/job/San-Francisco-California-United-States-of-America/Software-Quality-Assurance-Intern_UNI4803-1?utm_source=Simplify&ref=Simplify) | SF | 2026-11-16 |
@@ -2479,7 +2487,6 @@ one list.
 | Wellmark | [Software Engineer Intern - AI Platform Team](https://jobs.smartrecruiters.com/WellmarkInc/744000159260670?utm_source=Simplify&ref=Simplify) | Des Moines, IA | 2026-11-16 |
 | Tria Federal | [Growth Operations Intern](https://triafed.com/jobs/?gh_jid=5470246008&utm_source=Simplify&ref=Simplify) | Arlington County, Arlington, VA | 2026-11-16 |
 | 🔥 NVIDIA | [Math Libraries Intern](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Math-Libraries-Intern--cuEST---Summer-2027_JR2028449?utm_source=Simplify&ref=Simplify) | Canada; Santa Clara, CA; United States | 2026-11-16 |
-| KnowBe4 | [Software Engineer Intern](https://job-boards.greenhouse.io/knowbe4/jobs/8919280002?utm_source=Simplify&ref=Simplify) | Clearwater, FL | 2026-11-16 |
 | 🔥 Amazon | [Software Engineer Intern - Machine Learning/Automated Reasoning](https://amazon.jobs/en/jobs/10593521/software-development-engineer-intern-machine-learning-automated-reasoning-summer-2027?utm_source=Simplify&ref=Simplify) | 9 locationsBoston, MA; Seattle, WA; Austin, TX; Irvine, CA; Arlington County, Arlington, VA; NYC; Bellevue, WA; Sunnyvale, CA; San Diego, CA | 2026-11-16 |
 | Obsidian Entertainment | [Gameplay Engineer Intern](https://obsidian.applytojob.com/apply/zxhj1ePGcR/Gameplay-Engineer-2027-Summer-Internship?utm_source=Simplify&ref=Simplify) | Irvine, CA | 2026-11-16 |
 | Nintendo | [Software Engineer Intern - Performance Tools](https://careers.nintendo.com/?gh_jid=4473568009&utm_source=Simplify&ref=Simplify) | Redmond, WA | 2026-11-16 |
@@ -2501,9 +2508,7 @@ one list.
 | Javelin Global Commodities | [Software Engineering Intern](https://apply.workable.com/javelin-global-commodities/j/CAF64E75BF/apply?utm_source=Simplify&ref=Simplify) | London, UK | 2026-11-16 |
 | Nintendo | [Software Engineer Intern - CPU Profiler](https://careers.nintendo.com/?gh_jid=4469762009&utm_source=Simplify&ref=Simplify) | Redmond, WA | 2026-11-16 |
 | ↳ | [Software Engineer Intern - CPU Debugger - NTD](https://careers.nintendo.com/?gh_jid=4471972009&utm_source=Simplify&ref=Simplify) | Redmond, WA | 2026-11-16 |
-| Garda Capital Partners | [Software Engineer Intern - C#](https://job-boards.greenhouse.io/gardacp/jobs/6238021004?utm_source=Simplify&ref=Simplify) | Wayzata, MN | 2026-11-16 |
 | FUTO | [Software Engineer Intern](https://jobs.lever.co/futo-org/7dd9877a-9009-408d-aa50-623cd5153f70/apply?utm_source=Simplify&ref=Simplify) | Austin, TX | 2026-11-16 |
-| Paccar | [Application Developer Intern](https://jobs.paccar.com/job/Kirkland-Summer-2027-Application-Developer-Intern-(OH)-WA-98033/1451927133/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Chillicothe, OH | 2026-11-16 |
 | Mayo Clinic | [Graduate Engineer Intern - Software Development](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/392190?utm_source=Simplify&ref=Simplify) | Rochester, MN | 2026-11-16 |
 | Great American Insurance Company | [Data Application Engineer Intern](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Data-Application-Development-Intern---Summer-2027_R9796?utm_source=Simplify&ref=Simplify) | Cincinnati, OH | 2026-11-16 |
 | Chatham Financial | [Software Engineer Intern](https://chathamfinancial.wd501.myworkdayjobs.com/ChathamFinancial/job/Denver/XMLNAME-2027-Software-Engineering-Intern_R-100349?utm_source=Simplify&ref=Simplify) | Denver, CO | 2026-11-16 |
@@ -2512,7 +2517,6 @@ one list.
 | Hive Financial Systems | [Software Engineer Intern](https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5274887007?utm_source=Simplify&ref=Simplify) | Atlanta, GA | 2026-11-16 |
 | PTC | [Software Engineer Intern](https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Software-Engineer-Intern--Summer-2027-_JR112943?utm_source=Simplify&ref=Simplify) | Boston, MA | 2026-11-16 |
 | Cohesity | [Software Engineer Intern](https://cohesity.wd5.myworkdayjobs.com/Cohesity_Careers/job/Santa-Clara-CA---USA-Office/Software-Engineering-Intern--Summer-2027-_R04791-2?utm_source=Simplify&ref=Simplify) | Santa Clara, CA | 2026-11-16 |
-| Booz Allen | [Software Developer Intern](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Albuquerque-NM/University---2027-Summer-Games-Software-Developer-Intern---Albuquerque--NM_R0252335?utm_source=Simplify&ref=Simplify) | Albuquerque, NM | 2026-11-16 |
 | 🔥 Amazon | [Software Engineer Intern](https://amazon.jobs/en/jobs/10587999/software-development-engineer-intern-amazon-leo-summer-2027-usa?utm_source=Simplify&ref=Simplify) | Redmond, WA | 2026-11-16 |
 | Intercontinental Exchange | [Integration Intern](https://ice.jibeapply.com/jobs/14071?icims=1&utm_source=Simplify&ref=Simplify) | Jacksonville, FL | 2026-11-16 |
 | ↳ | [Software Engineer Intern - Java](https://ice.jibeapply.com/jobs/14078?icims=1&utm_source=Simplify&ref=Simplify) | Jacksonville, FL | 2026-11-16 |
@@ -2549,6 +2553,7 @@ one list.
 | ↳ | [Software Engineer Intern](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911?utm_source=Simplify&ref=Simplify) | SF; Bellevue, WA | 2026-11-16 |
 | 🔥 Adobe | [AI & Architecture Intern](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---AI---Architecture_R172998?utm_source=Simplify&ref=Simplify) | San Jose, CA | 2026-11-16 |
 | Leonardo | [Software Engineer Placement Intern](https://leonardocompany.wd3.myworkdayjobs.com/LeonardoCareerSite/job/GB---Basildon/Summer-Placement-Software-Engineer_R0034282?utm_source=Simplify&ref=Simplify) | Basildon, UK | 2026-11-16 |
+| Addepar | [Technical Product Management Intern - ADX](https://job-boards.greenhouse.io/addepar1/jobs/8910324002?utm_source=Simplify&ref=Simplify) | NYC | 2026-11-16 |
 | Fanatics | [Product Management Intern](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507819009?utm_source=Simplify&ref=Simplify) | Seattle, WA | 2026-11-16 |
 | ↳ | [Product Intern - Physical Trading Cards](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507757009?utm_source=Simplify&ref=Simplify) | Coppell, TX | 2026-11-16 |
 | Philips | [Upstream Product Management Intern 🎓](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bedford-Massachusetts-United-States/Intern---Upstream-Product-Management--MBA---PhD----Bedford--MA---Summer-2027_593145?utm_source=Simplify&ref=Simplify) | Bedford, MA | 2026-11-16 |
@@ -2585,6 +2590,8 @@ one list.
 | 🔥 NVIDIA | [Product Management MBA Intern - Gaming, Content Creation, And PC AI 🎓](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2026962?utm_source=Simplify&ref=Simplify) | Canada; Santa Clara, CA; United States | 2026-11-16 |
 | Zurn Elkay Water Solutions | [Product Management Intern](https://elkay.wd1.myworkdayjobs.com/Elkay_External/job/Downers-Grove-IL/Product-Management-Intern---Summer-2027_REQ-020065?utm_source=Simplify&ref=Simplify) | Downers Grove, IL | 2026-11-16 |
 | 🔥 NVIDIA | [Product Manager MBA Intern - Enterprise AI 🎓](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Manager-MBA-Intern--Enterprise-AI---Summer-2027_JR2026707?utm_source=Simplify&ref=Simplify) | Santa Clara, CA | 2026-11-16 |
+| JP Morgan Chase | [Consumer & Community Banking Intern 🎓](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807923?utm_source=Simplify&ref=Simplify) | Palo Alto, CA; Columbus, OH; NYC | 2026-11-16 |
+| Octaura | [Data Engineer Intern](https://job-boards.greenhouse.io/octaura/jobs/4662934007?utm_source=Simplify&ref=Simplify) | NYC | 2026-11-16 |
 | ICONIQ Capital | [Data & Analytics Intern](https://job-boards.greenhouse.io/iconiqhandshake/jobs/8391973?utm_source=Simplify&ref=Simplify) | NYC | 2026-11-16 |
 | ↳ | [Data Science Intern - Science](https://job-boards.greenhouse.io/iconiqhandshake/jobs/8391972?utm_source=Simplify&ref=Simplify) | SF | 2026-11-16 |
 | TransUnion | [Data Analyst Intern](https://transunion.wd5.myworkdayjobs.com/en-US/TransUnion/job/Chicago-Illinois/Data-Analysis-Internship---Summer-2027_19042654?utm_source=Simplify&ref=Simplify) | Chicago, IL | 2026-11-16 |
@@ -2602,7 +2609,7 @@ one list.
 | ↳ | [Customer Experience Intern](https://jobs.grainger.com/Canada/job/THORNHILL-GCAN-Customer-Experience-Intern-ON-L3T-7W8/1450621700/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Thornhill, Vaughan, ON, Canada | 2026-11-16 |
 | Addepar | [Product Analyst Intern](https://job-boards.greenhouse.io/addepar1/jobs/8910306002?utm_source=Simplify&ref=Simplify) | NYC | 2026-11-16 |
 | 🔥 TikTok | [Machine Learning Scientist Intern - Local Services 🎓](https://lifeattiktok.com/search/7703925583541979445?utm_source=Simplify&ref=Simplify) | San Jose, CA | 2026-11-16 |
-| 🔥 TikTok | [Machine Learning Engineer Intern](https://lifeattiktok.com/search/7698822572474583301?utm_source=Simplify&ref=Simplify) | San Jose, CA | 2026-11-16 |
+| ↳ | [Machine Learning Engineer Intern](https://lifeattiktok.com/search/7698822572474583301?utm_source=Simplify&ref=Simplify) | San Jose, CA | 2026-11-16 |
 | Zoox | [Data Scientist Intern 🎓](https://jobs.lever.co/zoox/0f42ac76-3821-4805-8b59-446477d1e1db/apply?utm_source=Simplify&ref=Simplify) | Foster City, CA | 2026-11-16 |
 | The Toro Company | [CX and Customer Lifetime Value Intern - Operations Analyst](https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/CX-and-Customer-Lifetime-Value---Operations-Analyst---The-Toro-Company_JR17819?utm_source=Simplify&ref=Simplify) | Bloomington, MN | 2026-11-16 |
 | Nexus Cognitive Technologies | [Data Engineer Intern](https://jobs.ashbyhq.com/nexus-cognitive/22c64819-67fc-48d0-b206-5b41d370f6a5/application?embed=true&utm_source=Simplify&ref=Simplify) | Atlanta, GA | 2026-11-16 |
@@ -2667,7 +2674,7 @@ one list.
 | Vizient | [Research Analytics & Insights Intern 🎓](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Chicago-IL-60607/XMLNAME-2027-Summer-Internship---Research-Analytics---Insights_36064R-2?utm_source=Simplify&ref=Simplify) | Chicago, IL | 2026-11-16 |
 | ↳ | [Product Operations Internship - Metrics & Reporting](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Irving-TX-75062-Vizient-Corporate-HQ/XMLNAME-2027-Summer-Internship---Product-Operations-Metrics---Reporting_36053R-1?utm_source=Simplify&ref=Simplify) | Irving, TX | 2026-11-16 |
 | Trinzic | [Defense & Intel Computer Science Intern](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Chantilly-Virginia/Defense---Intel--D-I----Computer-Science-Internship_R3001231-1?utm_source=Simplify&ref=Simplify) | 11 locationsOrlando, FL; King of Prussia, PA; Colorado Springs, CO; Lexington, MA; Chantilly, VA; Ann Arbor, MI; Lexington Park, MD; Beavercreek, OH; Huntsville, AL; Kihei, HI; El Segundo, CA | 2026-11-16 |
-| 🔥 PayPal | [Machine Learning Engineer PhD Intern 🎓](https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer-PhD-Intern---Summer-2027_R0138579?utm_source=Simplify&ref=Simplify) | San Jose, CA | 2026-11-16 |
+| PayPal | [Machine Learning Engineer PhD Intern - Summer 2027](https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer-PhD-Intern---Summer-2027_R0138579) | San Jose, California, United States of America | 2026-11-16 |
 | 🔥 NVIDIA | [Research and Engineering Intern - Agentic Systems Intelligence 🎓](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-and-Engineering-Intern--Agentic-Systems-Intelligence---Summer-2027_JR2028260?utm_source=Simplify&ref=Simplify) | Austin, TX; Redmond, WA; Santa Clara, CA | 2026-11-16 |
 | Expedia Group | [Machine Learning Science Intern 🎓](https://expedia.wd108.myworkdayjobs.com/private/job/UK---London/Applied-Science-Intern---PhD---2027---London_R-110737-2?utm_source=Simplify&ref=Simplify) | London, UK | 2026-11-16 |
 | Eversource Energy | [Electric Operations Intern](https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Dorchester-MA/XMLNAME-2027-Summer--Electric-Operations-Intern--MA-_R-032507?utm_source=Simplify&ref=Simplify) | Dorchester, Boston, MA | 2026-11-16 |
@@ -2699,6 +2706,7 @@ one list.
 | Applied Materials | [Data Intelligence/Technical Program Manager Intern 🎓](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Data-Intelligence-Technical-Program-Management-Intern--Master-s--Santa-Clara--CA-_R2627705?utm_source=Simplify&ref=Simplify) | Santa Clara, CA | 2026-11-16 |
 | Synopsys | [Technical Engineering Intern 🎓](https://synopsys.avature.net/careers/JobDetail/19536?utm_source=Simplify&ref=Simplify) | Sunnyvale, CA | 2026-11-16 |
 | Molina Healthcare | [Electronic Data Interchange Intern](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040156?utm_source=Simplify&ref=Simplify) | Remote in USA | 2026-11-16 |
+| ↳ | [Data Analytics Intern](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040160?utm_source=Simplify&ref=Simplify) | United States | 2026-11-16 |
 | Divergent Technologies | [Business Intelligence Intern](https://job-boards.greenhouse.io/divergent/jobs/5393519008?utm_source=Simplify&ref=Simplify) | Torrance, CA | 2026-11-16 |
 | 🔥 ByteDance | [Research Scientist Intern - Video and Edge - Multimedia Lab 🎓](https://jobs.bytedance.com/en/position/7702155940239264005/detail?utm_source=Simplify&ref=Simplify) | San Jose, CA | 2026-11-16 |
 | Strada Education Foundation | [Clear Outcomes and Data Science Intern](https://jobs.lever.co/stradaeducation/d8109e92-5156-48e2-879f-c9ea299e971b/apply?utm_source=Simplify&ref=Simplify) | Washington, DC | 2026-11-16 |
@@ -2785,6 +2793,7 @@ one list.
 | ↳ | [Summer Intern - Multiple Teams 🎓](https://careers.withwaymo.com/jobs?gh_jid=8289816&utm_source=Simplify&ref=Simplify) | SF; Mountain View, CA | 2026-11-16 |
 | The Allen Institute for AI | [Research Intern - Robotics 🎓](https://job-boards.greenhouse.io/thealleninstitute/jobs/8293641?utm_source=Simplify&ref=Simplify) | Seattle, WA | 2026-11-16 |
 | ↳ | [Research Intern - AI for Science 🎓](https://job-boards.greenhouse.io/thealleninstitute/jobs/8293615?utm_source=Simplify&ref=Simplify) | Seattle, WA | 2026-11-16 |
+| Johnson & Johnson | [Quality Data Science Co-op](https://jj.wd5.myworkdayjobs.com/JJ/job/Cincinnati-Ohio-United-States-of-America/Quality-Data-Science-Co-Op---Summer-2027_R-103629?utm_source=Simplify&ref=Simplify) | Cincinnati, OH | 2026-11-16 |
 | Creative Artists Agency | [Data Analytics Intern](https://caa.wd1.myworkdayjobs.com/en-US/Careers/job/Denver-CO/CAA-ICON-Data-Analytics-Intern---Summer-2027--Denver--CO-_JR9391?utm_source=Simplify&ref=Simplify) | Denver, CO | 2026-11-16 |
 | Syntax | [Index Analyst Intern](https://jobs.lever.co/syntax/75c16db8-4cfd-4d7c-98b0-c9153e2034fe/apply?utm_source=Simplify&ref=Simplify) | NYC | 2026-11-16 |
 | IMC Trading | [Research Analyst Intern](https://job-boards.eu.greenhouse.io/imc/jobs/4823946101?utm_source=Simplify&ref=Simplify) | Chicago, IL | 2026-11-16 |
@@ -2801,6 +2810,7 @@ one list.
 | ↳ | [Quantitative Engineer Intern 🎓](https://careers-ice.icims.com/jobs/14053/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify) | Atlanta, GA | 2026-11-16 |
 | Constellation Energy | [Structuring & Portfolio Management Intern](https://jobs.constellationenergy.com/jobs/140355?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | San Diego, CA | 2026-11-16 |
 | Graviton | [Quantitative Researcher Intern 🎓](https://job-boards.greenhouse.io/gravitonresearchcapital/jobs/8899671002?utm_source=Simplify&ref=Simplify) | London, UK; Amsterdam, Netherlands; Singapore | 2026-11-16 |
+| Integration Innovation (i3) | [Embedded Systems Reverse Engineer Intern](https://i3-corps.jibeapply.com/jobs/5588?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Washington, DC | 2026-11-16 |
 | GlobalFoundries | [Quantum & Cryogenic Semiconductor Technology PhD Intern 🎓](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Quantum---Cryogenic-Semiconductor-Technology-PhD-Intern--Summer-2027-_JR-2604436?utm_source=Simplify&ref=Simplify) | Malta, NY | 2026-11-16 |
 | Southern States, LLC | [Electrical Engineer Intern](https://southernstatesllc.applytojob.com/apply/NL0wxVo8tr/Summer-2027-Electrical-Engineering-Intern-SATD1?utm_source=Simplify&ref=Simplify) | Hampton, GA | 2026-11-16 |
 | Lightmatter | [Physical Design Intern 🎓](https://boards.greenhouse.io/lightmatter/jobs/5481668008?utm_source=Simplify&ref=Simplify) | Boston, MA | 2026-11-16 |
@@ -2822,7 +2832,6 @@ one list.
 | Astranis | [Embedded Software Developer – Network/Payload Intern](https://job-boards.greenhouse.io/astranis/jobs/4704569006?utm_source=Simplify&ref=Simplify) | SF | 2026-11-16 |
 | Shield AI | [Component Engineer Co-op](https://jobs.ashbyhq.com/shield/0591cbb2-aa91-4421-8746-6074b0c7e5e7/application?embed=true&utm_source=Simplify&ref=Simplify) | Seattle, WA | 2026-11-16 |
 | RTX | [Electrical Components Engineer Intern](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-M10--3360-E-Hemisphere-Loop--BLDG-M10/Electrical-Components-Engineer-Intern--Summer-2027---Onsite-_01888885?utm_source=Simplify&ref=Simplify) | Tucson, AZ | 2026-11-16 |
-| Roche | [Systems & Hardware Development Intern](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Tucson/XMLNAME-2027-Summer-Intern---Systems---Hardware-Development_202610-127280-2?utm_source=Simplify&ref=Simplify) | Tucson, AZ | 2026-11-16 |
 | Hitachi | [Component Engineering Intern](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Pittsburgh-Pennsylvania-United-States/Intern---Component-Engineering_R0149585?utm_source=Simplify&ref=Simplify) | Pittsburgh, PA | 2026-11-16 |
 | Skyworks | [Product Test Engineer Intern](https://careers.skyworksinc.com/job/Austin-Intern-TX-78702/1449344500/?ats=successfactors&utm_source=Simplify&ref=Simplify) | United States | 2026-11-16 |
 | Pivotal Aero | [Electrical Engineering Intern](https://jobs.lever.co/pivotal/442a0450-f911-4ac1-a112-03374217f7fb/apply?utm_source=Simplify&ref=Simplify) | Palo Alto, CA | 2026-11-16 |
@@ -2897,10 +2906,10 @@ one list.
 | ↳ | [Data & AI Solutions Intern](https://go.vansh.nyc/1Ag?s=y) | Miami, FL | 2026-11-15 |
 | ↳ | [Revenue Data Science Intern](https://go.vansh.nyc/1Ah?s=y) | Miami, FL | 2026-11-15 |
 | Addepar | [Technical Product Management Intern, ADX](https://go.vansh.nyc/1A9?s=y) | New York, NY | 2026-11-15 |
-| Microsoft | [Research Intern - MSR Software-Hardware Co-design](https://apply.careers.microsoft.com/careers/job/1970393557073455) | Redmond, WA | 2026-11-15 |
 | NetApp | [Data Analyst Intern](https://go.vansh.nyc/1zX?s=y) | Research Triangle Park, NC | 2026-11-14 |
 | Ericsson | [AI Software Engineer Intern 🛂](https://go.vansh.nyc/1zB?s=y) | Plano, TX | 2026-11-14 |
 | CrowdStrike | [Intelligence Launch Intern](https://go.vansh.nyc/1RL?s=y) | Arlington, VA | 2026-11-14 |
+| Microsoft | [Research Intern - MSR Software-Hardware Co-design](https://apply.careers.microsoft.com/careers/job/1970393557073455) | Redmond, WA | 2026-11-14 |
 | Ramp | [Risk Strategy Intern](https://jobs.ashbyhq.com/ramp/b87e898f-8d8b-447d-b3d5-9073ccf7d109) | New York, NY (HQ) | 2026-11-13T17:31:05.947+00:00 |
 | Robinhood | [Corporate Finance Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8357464?t=gh_src=&gh_jid=8357464) | New York, NY | 2026-11-13T16:14:12-05:00 |
 | Zoox | [Software Engineer Intern, Mobile Developer Experience](https://go.vansh.nyc/1QK?s=y) | Foster City, CA | 2026-11-13 |
@@ -2968,7 +2977,6 @@ one list.
 | ↳ | [Frontend Engineering Intern](https://go.vansh.nyc/1wc?s=y) | United States | 2026-11-12 |
 | ASML | [Data Scientist Intern](https://go.vansh.nyc/1yl?s=y) | Wilton, CT | 2026-11-12 |
 | Addepar | [Product Analyst Intern, Navigator](https://go.vansh.nyc/1zh?s=y) | New York, NY | 2026-11-12 |
-| Meta | [Research Intern — Neural Network Training and Hardware-Software Co-Design](https://www.metacareers.com/jobs/1560905132724186) | Burlingame, CA | 2026-11-12 |
 | Arm | [Intern, Research Scientist, AI](https://www.builtinseattle.com/job/intern-research-scientist-ai/12210049) | Seattle, Washington | 2026-11-12 |
 | Airbnb | [Communications Intern, France](https://careers.airbnb.com/positions/8376005?gh_jid=8376005) | Paris, France | 2026-11-11T10:34:30-05:00 |
 | Airbnb | [Marketing & CRM Intern, Experiences](https://careers.airbnb.com/positions/8376124?gh_jid=8376124) | Paris, France | 2026-11-11T10:34:20-05:00 |
@@ -3023,6 +3031,7 @@ one list.
 | Argonne National Laboratory | [Business Information Systems Intern, Enterprise Software Solutions 🇺🇸](https://go.vansh.nyc/1wt?s=y) | Lemont, IL | 2026-11-11 |
 | Arcesium | [Technology Operations Intern](https://go.vansh.nyc/1vQ?s=y) | New York, NY | 2026-11-11 |
 | AeroVironment | [Software Engineering Intern](https://go.vansh.nyc/1vd?s=y) | Lawrence, KS | 2026-11-11 |
+| Meta | [Research Intern — Neural Network Training and Hardware-Software Co-Design](https://www.metacareers.com/jobs/1560905132724186) | Burlingame, CA | 2026-11-11 |
 | Coinbase | [Strategic Sourcing Intern](https://www.coinbase.com/careers/positions/8376084?gh_jid=8376084) | Hybrid - New York, NY | 2026-11-10T21:25:49-05:00 |
 | Brex | [Operations Intern](https://www.brex.com/careers/8936631002?gh_jid=8936631002) | São Paulo, São Paulo, Brazil | 2026-11-10T17:23:06-05:00 |
 | Palantir | [Software Engineer, Internship - Connectivity Platform and Product](https://jobs.lever.co/palantir/eb496d6a-a960-43d3-a09b-e3843052f54e) | Denver, CO | 2026-11-10T16:40:40.747000+00:00 |
@@ -3126,14 +3135,11 @@ one list.
 | ↳ | [Full-Stack Software Engineer Intern](https://go.vansh.nyc/1om?s=y) | Chantilly, VA; Pittsfield, MA; Scottsdale, AZ | 2026-11-08 |
 | ↳ | [Full-Stack Application Development Intern](https://go.vansh.nyc/1on?s=y) | Chantilly, VA; Pittsfield, MA; Scottsdale, AZ | 2026-11-08 |
 | Ecmtek | [Developer Intern, Python Development](https://go.vansh.nyc/1pE?s=y) | Nashville, TN | 2026-11-08 |
-| TikTok | [Mobile Security Researcher - Intern - TikTok BRIC - 2027 Start](https://lifeattiktok.com/search/7705023349533346101) | San Jose, CA | 2026-11-08 |
-| TikTok | [Agentic AI Decision Platform Software Engineer - Intern - TikTok BRIC - 2027 Start - PhD](https://lifeattiktok.com/search/7705012688944810245) | San Jose, CA | 2026-11-08 |
 | Dayton Freight | [Software Developer Intern](https://go.vansh.nyc/1m9?s=y) | Dayton, OH | 2026-11-07 |
 | ↳ | [Business Intelligence Intern](https://go.vansh.nyc/1ma?s=y) | Dayton, OH | 2026-11-07 |
 | Blackhawk Network | [Technology Intern](https://go.vansh.nyc/1m7?s=y) | Coppell, TX | 2026-11-07 |
 | ↳ | [Technology Intern](https://go.vansh.nyc/1m8?s=y) | Pleasanton, CA | 2026-11-07 |
-| Amazon | [Front-End Engineer Internship - 2027 - US](https://www.amazon.jobs/jobs/10609992/apply) | Seattle, WA | 2026-11-07 |
-| TikTok | [Software Engineer - Intern - TikTok Search - 2027 Start](https://lifeattiktok.com/search/7704696088079010053) | San Jose, CA | 2026-11-07 |
+| TikTok | [Agentic AI Decision Platform Software Engineer - Intern - TikTok BRIC - 2027 Start - PhD](https://lifeattiktok.com/search/7705012688944810245) | San Jose, CA | 2026-11-07 |
 | Pinterest | [Strategy & Operations Intern 2027 (USA)](https://www.pinterestcareers.com/jobs/?gh_jid=8334878) | San Francisco, CA, US; Remote, CA, US | 2026-11-06T14:20:27-05:00 |
 | Point72 | [2027 Economist Intern](https://boards.greenhouse.io/point72/jobs/8932491002?gh_jid=8932491002) | Singapore | 2026-11-06T10:43:19-05:00 |
 | Point72 | [Long/Short Equity Support Research Intern, Hong Kong](https://boards.greenhouse.io/point72/jobs/8899750002?gh_jid=8899750002) | Hong Kong | 2026-11-06T09:29:43-05:00 |
@@ -3157,7 +3163,6 @@ one list.
 | Republic Finance | [React Developer Intern](https://go.vansh.nyc/1Qq?s=y) | Plano, TX | 2026-11-06 |
 | Qualcomm | [Digital Design Engineer Intern, Interim Engineering Systems](https://go.vansh.nyc/1lI?s=y) | Toronto, Canada | 2026-11-06 |
 | ↳ | [Software Validation Engineering Intern](https://go.vansh.nyc/1kR?s=y) | Markham, Canada | 2026-11-06 |
-| PPL | [Information Technology Intern](https://go.vansh.nyc/1Qj?s=y) | Allentown, PA | 2026-11-06 |
 | Parspec | [Applied AI Engineer Intern](https://go.vansh.nyc/1lJ?s=y) | San Mateo, CA | 2026-11-06 |
 | Notion | [Software Engineering Intern, Frontend](https://go.vansh.nyc/1kP?s=y) | New York, NY | 2026-11-06 |
 | ↳ | [Software Engineering Intern, iOS](https://go.vansh.nyc/1kQ?s=y) | New York, NY | 2026-11-06 |
@@ -3177,8 +3182,8 @@ one list.
 | Axiom Consultants | [AI Developer Intern](https://go.vansh.nyc/1mp?s=y) | Rockville, MD | 2026-11-06 |
 | Andersen Corporation | [IT Intern](https://go.vansh.nyc/1R6?s=y) | Oak Park Heights, MN | 2026-11-06 |
 | AFL | [Web Design/Development Intern](https://go.vansh.nyc/1mq?s=y) | Duncan, SC | 2026-11-06 |
-| Figma | [PhD Intern - Software Engineer - Interaction Design - 2027](https://boards.greenhouse.io/figma/jobs/6241542004?gh_jid=6241542004) | San Francisco, CA +1 | 2026-11-06 |
-| Microsoft | [Research Intern - Research in Software Engineering - ML Systems - Agents](https://apply.careers.microsoft.com/careers/job/1970393557054069) | Redmond, WA | 2026-11-06 |
+| Amazon | [Front-End Engineer Internship - 2027 - US](https://www.amazon.jobs/jobs/10609992/apply) | Seattle, WA | 2026-11-06 |
+| TikTok | [Software Engineer - Intern - TikTok Search - 2027 Start](https://lifeattiktok.com/search/7704696088079010053) | San Jose, CA | 2026-11-06 |
 | Stripe | [Product Design Intern](https://stripe.com/jobs/search?gh_jid=8332683) | Toronto | 2026-11-05T18:57:43-05:00 |
 | Stripe | [Product Design Intern](https://stripe.com/jobs/search?gh_jid=8332681) | San Francisco, Seattle, New York City | 2026-11-05T18:57:20-05:00 |
 | Palantir | [Software Engineer, Internship - Sovereign AI Systems](https://jobs.lever.co/palantir/40840cef-bbd7-4557-bb21-cbdcf4be616e) | London, United Kingdom | 2026-11-05T18:34:04.843000+00:00 |
@@ -3240,6 +3245,8 @@ one list.
 | ASM | [Product Intelligence Engineering Intern, AI/ML](https://go.vansh.nyc/1jZ?s=y) | Phoenix, AZ | 2026-11-05 |
 | Apex Technology, Inc. | [Software Engineering Intern, Test & Automation](https://go.vansh.nyc/1Qb?s=y) | Los Angeles, CA | 2026-11-05 |
 | American Family Insurance Group | [Enterprise Data Intern](https://go.vansh.nyc/1hH?s=y) | Madison, WI | 2026-11-05 |
+| Figma | [PhD Intern - Software Engineer - Interaction Design - 2027](https://boards.greenhouse.io/figma/jobs/6241542004?gh_jid=6241542004) | San Francisco, CA +1 | 2026-11-05 |
+| Microsoft | [Research Intern - Research in Software Engineering - ML Systems - Agents](https://apply.careers.microsoft.com/careers/job/1970393557054069) | Redmond, WA | 2026-11-05 |
 | Palantir | [Software Engineer, Internship - Connectivity Platform and Product](https://jobs.lever.co/palantir/130ee501-bd22-4d44-b651-39581ef97743) | New York, NY | 2026-11-04T20:41:30.986000+00:00 |
 | Palantir | [Software Engineer, Internship - Data Connectors](https://jobs.lever.co/palantir/45e4617d-d658-4b30-8dc9-378ca84a027a) | New York, NY | 2026-11-04T20:38:35.114000+00:00 |
 | Pinterest | [Content Enablement Intern 2027 (USA)](https://www.pinterestcareers.com/jobs/?gh_jid=8334884) | San Francisco, CA, US; Remote, US | 2026-11-04T10:54:46-05:00 |
@@ -3685,13 +3692,6 @@ one list.
 | Skydio | [Autonomy Engineer Intern, Deep Learning / Computer Vision](https://go.vansh.nyc/BL?s=y) | San Mateo, CA | 2026-10-24 |
 | Hook Music | [Data Intern](https://go.vansh.nyc/BV?s=y) | New York, NY | 2026-10-24 |
 | Adobe | [Machine Learning Engineer Intern](https://go.vansh.nyc/BO?s=y) | **7 locations**San Jose, CA; Waltham, MA; San Francisco, CA; Austin, TX; Seattle, WA; Lehi, UT; New York, NY | 2026-10-24 |
-| Amazon | [Software Development Engineer Intern - Amazon Leo - Summer 2027 - USA](https://www.amazon.jobs/jobs/10587999/apply) | Redmond, WA | 2026-10-24 |
-| Rivian | [Software Engineering Intern - Vehicle Controls - Summer 2027](https://jobs.ashbyhq.com/rivianvw.tech/cb3559f0-2514-45f1-8d36-a11fa1dded0c) | Palo Alto, CA +1 | 2026-10-24 |
-| Rivian | [Software Engineering Intern - Applications - Infotainment & Mobile - Summer 2027](https://jobs.ashbyhq.com/rivianvw.tech/7cc3dd48-631f-45ec-ae95-46c7cf05b160) | Palo Alto, CA +1 | 2026-10-24 |
-| Rivian | [Software Engineering Intern - Connected Systems - Summer 2027](https://jobs.ashbyhq.com/rivianvw.tech/62e45b20-cbdc-4d16-9466-00bc158b7a7f) | Palo Alto, CA +1 | 2026-10-24 |
-| Rivian | [Software Engineering Intern - Embedded Platforms - Summer 2027](https://jobs.ashbyhq.com/rivianvw.tech/30c3af69-2dfc-4224-9abc-b2d9c0c41048) | Palo Alto, CA +2 | 2026-10-24 |
-| Twitch | [Undergrad Software Engineering Intern - Grad Year: Winter 2027](https://job-boards.greenhouse.io/twitch/jobs/8886605002) | San Francisco, CA | 2026-10-24 |
-| Twitch | [Undergrad Software Engineering Intern - Grad Year: Spring 2028](https://job-boards.greenhouse.io/twitch/jobs/8886748002) | San Francisco, CA | 2026-10-24 |
 | MongoDB | [2027 - Software Engineering Intern, AMER](https://www.mongodb.com/careers/job/?gh_jid=8209134) | Austin; New York City; San Francisco | 2026-10-23T08:57:16-04:00 |
 | MongoDB | [2027 - Summer Software Engineer Intern, Dublin](https://www.mongodb.com/careers/job/?gh_jid=8267099) | Dublin | 2026-10-23T08:36:49-04:00 |
 | TELUS Digital | [Software Engineering Co-op](https://go.vansh.nyc/hb?s=y) | Vancouver, Canada | 2026-10-23 |
@@ -3716,6 +3716,13 @@ one list.
 | ASML | [Platform Software Engineer In Test Intern](https://go.vansh.nyc/hQ?s=y) | San Jose, CA | 2026-10-23 |
 | Americo Financial Life and Annuity | [Artificial Intelligence Intern](https://go.vansh.nyc/Qh?s=y) | Kansas City, MO | 2026-10-23 |
 | ↳ | [Software Development Intern](https://go.vansh.nyc/Qi?s=y) | Kansas City, MO | 2026-10-23 |
+| Amazon | [Software Development Engineer Intern - Amazon Leo - Summer 2027 - USA](https://www.amazon.jobs/jobs/10587999/apply) | Redmond, WA | 2026-10-23 |
+| Rivian | [Software Engineering Intern - Vehicle Controls - Summer 2027](https://jobs.ashbyhq.com/rivianvw.tech/cb3559f0-2514-45f1-8d36-a11fa1dded0c) | Palo Alto, CA +1 | 2026-10-23 |
+| Rivian | [Software Engineering Intern - Connected Systems - Summer 2027](https://jobs.ashbyhq.com/rivianvw.tech/62e45b20-cbdc-4d16-9466-00bc158b7a7f) | Palo Alto, CA +1 | 2026-10-23 |
+| Rivian | [Software Engineering Intern - Applications - Infotainment & Mobile - Summer 2027](https://jobs.ashbyhq.com/rivianvw.tech/7cc3dd48-631f-45ec-ae95-46c7cf05b160) | Palo Alto, CA +1 | 2026-10-23 |
+| Rivian | [Software Engineering Intern - Embedded Platforms - Summer 2027](https://jobs.ashbyhq.com/rivianvw.tech/30c3af69-2dfc-4224-9abc-b2d9c0c41048) | Palo Alto, CA +2 | 2026-10-23 |
+| Twitch | [Undergrad Software Engineering Intern - Grad Year: Winter 2027](https://job-boards.greenhouse.io/twitch/jobs/8886605002) | San Francisco, CA | 2026-10-23 |
+| Twitch | [Undergrad Software Engineering Intern - Grad Year: Spring 2028](https://job-boards.greenhouse.io/twitch/jobs/8886748002) | San Francisco, CA | 2026-10-23 |
 | Palantir | [Forward Deployed Software Engineer, Internship - Warp Speed](https://jobs.lever.co/palantir/b3d81928-6c26-432f-8a0a-36602c2eefcb) | New York, NY | 2026-10-22T21:37:49.924000+00:00 |
 | DoorDash | [Mechanical Engineering, Intern - Labs (Summer 2027)](https://job-boards.greenhouse.io/doordashusa/jobs/8313401) | Oakland, CA | 2026-10-22T11:41:36-04:00 |
 | DoorDash | [Drone Operations, Intern - Labs (Summer 2027)](https://job-boards.greenhouse.io/doordashusa/jobs/8312381) | San Francisco, CA | 2026-10-22T09:31:00-04:00 |
@@ -3811,7 +3818,6 @@ one list.
 | AeroVironment | [Software Engineering Intern 🇺🇸](https://go.vansh.nyc/cy?s=y) | Minneapolis, MN | 2026-10-20 |
 | ↳ | [Machine Learning Engineering Intern 🇺🇸](https://go.vansh.nyc/cz?s=y) | Centreville, VA | 2026-10-20 |
 | Adobe | [Security Engineer Intern](https://go.vansh.nyc/cM?s=y) | San Jose, CA | 2026-10-20 |
-| Salesforce | [Summer 2027 Intern - Software Engineer - Security/Government](https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911-1) | California, USA +2 | 2026-10-20 |
 | Palantir | [Software Engineer, Internship - Query Engines](https://jobs.lever.co/palantir/3e59369e-1392-42f2-8d03-86648e87e963) | London, United Kingdom | 2026-10-19T23:50:13.100000+00:00 |
 | Palantir | [Software Engineer, Internship - Query Engines](https://jobs.lever.co/palantir/da774f81-c98c-4dcf-9b9c-949fd7d90a13) | New York, NY | 2026-10-19T23:47:38.809000+00:00 |
 | Scale AI | [Machine Learning Research Intern (Summer 2027)](https://job-boards.greenhouse.io/scaleai/jobs/4735665005) | New York, NY; San Francisco, CA | 2026-10-19T14:23:09-04:00 |
@@ -3842,6 +3848,7 @@ one list.
 | Adobe | [Security Engineer Intern](https://go.vansh.nyc/bk?s=y) | Lehi, UT | 2026-10-19 |
 | ↳ | [AI & Architecture Intern](https://go.vansh.nyc/bu?s=y) | San Jose, CA | 2026-10-19 |
 | ↳ | [Data, AI & Innovation Intern](https://go.vansh.nyc/bv?s=y) | San Jose, CA | 2026-10-19 |
+| Salesforce | [Summer 2027 Intern - Software Engineer - Security/Government](https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911-1) | California, USA +2 | 2026-10-19 |
 | Two Sigma | [Software Engineering Intern](https://go.vansh.nyc/RS?s=y) | New York, NY | 2026-10-18 |
 | TikTok | [Site Reliability Engineer Intern, Global SRE](https://go.vansh.nyc/RR?s=y) | San Jose, CA | 2026-10-18 |
 | Susquehanna International Group | [Machine Learning Engineering Intern](https://go.vansh.nyc/RM?s=y) | Bala Cynwyd, PA | 2026-10-18 |
@@ -3873,8 +3880,6 @@ one list.
 | Physical Reasoning | [Software Engineering Intern](https://go.vansh.nyc/aC?s=y) | **4 locations**San Francisco, CA; New York, NY; Toronto, Canada; Remote | 2026-10-17 |
 | Eulerity | [AI Intern, Office of CEO & Head of Product](https://go.vansh.nyc/aH?s=y) | New York, NY | 2026-10-17 |
 | AeroVironment | [Software Engineering Intern](https://go.vansh.nyc/ay?s=y) | Moorpark, CA | 2026-10-17 |
-| Microsoft | [Research Intern - Efficient AI Software Systems](https://apply.careers.microsoft.com/careers/job/1970393557041731) | Redmond, WA | 2026-10-17 |
-| Rivian | [Software Engineering Intern - Machine Learning Research - Perception - Spring 2027 Co-Op](https://us-careers-rivian.icims.com/jobs/33801/job) | Palo Alto, CA | 2026-10-17 |
 | Waabi | [Safety Methodologies Co-op](https://go.vansh.nyc/b5?s=y) | Toronto, ON, Canada; SF; Pittsburgh, PA | 2026-10-16 |
 | Qualcomm | [Automotive Engineering Intern](https://go.vansh.nyc/aW?s=y) | Markham, ON, Canada | 2026-10-16 |
 | LLNL | [HPC Cluster Engineer Intern](https://go.vansh.nyc/ak?s=y) | Livermore, CA | 2026-10-16 |
@@ -3889,7 +3894,8 @@ one list.
 | AGCO | [Embedded Software Engineer Intern](https://go.vansh.nyc/b4?s=y) | Hesston, KS; Jackson, MN | 2026-10-16 |
 | ADT | [Hardware Engineering & Connected Devices Intern](https://go.vansh.nyc/b9?s=y) | Boca Raton, FL | 2026-10-16 |
 | 84 Lumber | [Business Intelligence Intern](https://go.vansh.nyc/1Qm?s=y) | Eighty Four, PA | 2026-10-16 |
-| Amazon | [Software Development Engineer Intern - Machine Learning/Automated Reasoning- Summer 2027](https://www.amazon.jobs/jobs/10593521/apply) | Seattle, WA | 2026-10-16 |
+| Microsoft | [Research Intern - Efficient AI Software Systems](https://apply.careers.microsoft.com/careers/job/1970393557041731) | Redmond, WA | 2026-10-16 |
+| Rivian | [Software Engineering Intern - Machine Learning Research - Perception - Spring 2027 Co-Op](https://us-careers-rivian.icims.com/jobs/33801/job) | Palo Alto, CA | 2026-10-16 |
 | Tower Research Capital | [Machine Learning Intern](https://go.vansh.nyc/9U?s=y) | Montreal, QC | 2026-10-15 |
 | TikTok | [Software Engineer Intern, Recommendation Performance Efficiency](https://go.vansh.nyc/aQ?s=y) | San Jose, CA | 2026-10-15 |
 | SiTime | [ASIC Digital Verification Engineer Intern](https://go.vansh.nyc/1nc?s=y) | Ottawa, Canada | 2026-10-15 |
@@ -3910,6 +3916,7 @@ one list.
 | Capital de Recherche Tower | [Machine Learning Intern](https://go.vansh.nyc/1te?s=y) | Montreal, Canada | 2026-10-15 |
 | Ardian | [Data Scientist Intern](https://go.vansh.nyc/9B?s=y) | New York, NY | 2026-10-15 |
 | AiDASH | [Software Engineering Intern, Backend](https://go.vansh.nyc/gk?s=y) | Palo Alto, CA | 2026-10-15 |
+| Amazon | [Software Development Engineer Intern - Machine Learning/Automated Reasoning- Summer 2027](https://www.amazon.jobs/jobs/10593521/apply) | Seattle, WA | 2026-10-15 |
 | Point72 | [2027 Summer Internship – Software Engineer](https://boards.greenhouse.io/point72/jobs/8885733002?gh_jid=8885733002) | New York, NY | 2026-10-14T10:20:41-04:00 |
 | Point72 | [2027 Summer Internship - Sector Analyst, Proprietary Research](https://boards.greenhouse.io/point72/jobs/8885715002?gh_jid=8885715002) | New York, NY | 2026-10-14T10:19:56-04:00 |
 | Point72 | [2027 Summer Internship - Fundamental Researcher, Canvas](https://boards.greenhouse.io/point72/jobs/8885693002?gh_jid=8885693002) | New York, NY | 2026-10-14T10:19:03-04:00 |
@@ -3941,7 +3948,6 @@ one list.
 | Astreya | [AI Infrastructure DC Design Intern](https://go.vansh.nyc/90?s=y) | Remote (US) | 2026-10-14 |
 | ↳ | [AI Infrastructure DC Design Intern](https://go.vansh.nyc/91?s=y) | Remote (US) | 2026-10-14 |
 | American Family Insurance Group | [Enterprise Data Intern, Enablement, Service & Support](https://go.vansh.nyc/CE?s=y) | Madison, WI | 2026-10-14 |
-| Netflix | [Software Engineer Intern - Summer 2027](https://explore.jobs.netflix.net/careers/job/790318904468) | Los Gatos, CA | 2026-10-14 |
 | WTW | [Risk & Analytics Core Intern 🛂](https://go.vansh.nyc/8T?s=y) | New York, NY | 2026-10-13 |
 | ↳ | [Risk & Analytics Enterprise Risk Consulting Intern 🛂](https://go.vansh.nyc/8U?s=y) | New York, NY | 2026-10-13 |
 | TikTok | [Machine Learning Engineer Intern, E-Commerce User Growth](https://go.vansh.nyc/Cn?s=y) | Seattle, WA | 2026-10-13 |
@@ -3963,6 +3969,7 @@ one list.
 | Anduril | [Firmware Engineer Intern](https://go.vansh.nyc/Cl?s=y) | Costa Mesa, CA | 2026-10-13 |
 | Amazon | [Hardware Development Engineer Intern](https://go.vansh.nyc/1PY?s=y) | North Reading, MA; Hawthorne, CA; Sunnyvale, CA | 2026-10-13 |
 | ADT | [Data, Analytics & AI Intern 🛂](https://go.vansh.nyc/CW?s=y) | Boca Raton, FL | 2026-10-13 |
+| Netflix | [Software Engineer Intern - Summer 2027](https://explore.jobs.netflix.net/careers/job/790318904468) | Los Gatos, CA | 2026-10-13 |
 | DoorDash | [Electrical Engineer, Intern - Labs (Summer 2027)](https://job-boards.greenhouse.io/doordashusa/jobs/8274095) | Oakland, CA | 2026-10-12T12:00:56-04:00 |
 | Unity | [Machine Learning Engineer Intern](https://go.vansh.nyc/C5?s=y) | Mountain View, CA | 2026-10-12 |
 | UL Solutions | [Cyber Security Intern](https://go.vansh.nyc/CU?s=y) | Northbrook, IL | 2026-10-12 |
@@ -3987,11 +3994,11 @@ one list.
 | ↳ | [VLSI Logic Design Intern](https://go.vansh.nyc/GR?s=y) | Chippewa Falls, WI | 2026-10-11 |
 | ↳ | [VLSI Design Verification Intern](https://go.vansh.nyc/GS?s=y) | Fort Collins, CO | 2026-10-11 |
 | ↳ | [VLSI Logic Design Intern](https://go.vansh.nyc/GT?s=y) | Fort Collins, CO | 2026-10-11 |
-| Rivian | [Software Engineering - Summer 2027 Internships](https://us-careers-rivian.icims.com/jobs/34303/job) | Palo Alto, CA | 2026-10-11 |
-| Rivian | [Controls - Automation & Embedded Software - Summer 2027 Internships](https://us-careers-rivian.icims.com/jobs/34310/job) | Palo Alto, CA | 2026-10-11 |
-| Rivian | [Electrical & Software Systems - Summer 2027 Internships](https://us-careers-rivian.icims.com/jobs/34308/job) | Palo Alto, CA | 2026-10-11 |
-| Rivian | [Computer Vision Software - Summer 2027 Internships](https://us-careers-rivian.icims.com/jobs/34315/job) | Palo Alto, CA | 2026-10-11 |
 | Affirm | [IT Engineer Intern](https://go.vansh.nyc/7U?s=y) | San Francisco, CA | 2026-10-10 |
+| Rivian | [Computer Vision Software - Summer 2027 Internships](https://us-careers-rivian.icims.com/jobs/34315/job) | Palo Alto, CA | 2026-10-10 |
+| Rivian | [Controls - Automation & Embedded Software - Summer 2027 Internships](https://us-careers-rivian.icims.com/jobs/34310/job) | Palo Alto, CA | 2026-10-10 |
+| Rivian | [Electrical & Software Systems - Summer 2027 Internships](https://us-careers-rivian.icims.com/jobs/34308/job) | Palo Alto, CA | 2026-10-10 |
+| Rivian | [Software Engineering - Summer 2027 Internships](https://us-careers-rivian.icims.com/jobs/34303/job) | Palo Alto, CA | 2026-10-10 |
 | Databricks | [Product Design Intern (2027 Start)](https://databricks.com/company/careers/open-positions/job?gh_jid=8787352002) | San Francisco, California; Seattle, Washington | 2026-10-09T19:07:09-04:00 |
 | Affirm | [IT Engineer Intern (Summer 2027), Early Career](https://job-boards.greenhouse.io/affirm/jobs/8011375003) | San Francisco, California, United States | 2026-10-09T17:47:29-04:00 |
 | Coinbase | [Forward Deployed Engineer Intern (HR Technology)](https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510) | Hybrid - New York, NY | 2026-10-09T12:51:20-04:00 |
@@ -4023,7 +4030,6 @@ one list.
 | ↳ | [Linux Software Development Intern](https://go.vansh.nyc/1nz?s=y) | San Antonio, TX | 2026-10-08 |
 | ↳ | [Embedded Software Engineer Intern](https://go.vansh.nyc/Ge?s=y) | Walnut Creek, CA | 2026-10-08 |
 | ↳ | [Software Engineer Intern](https://go.vansh.nyc/Gf?s=y) | Walnut Creek, CA | 2026-10-08 |
-| Amazon | [Software Development Engineer - Embedded Systems Intern - Amazon Leo - Summer 2027 - USA](https://www.amazon.jobs/jobs/10571374/apply) | Redmond, WA | 2026-10-08 |
 | Upstart | [Applied Scientist Intern](https://go.vansh.nyc/1m4?s=y) | Remote; United States | 2026-10-07 |
 | Tenstorrent | [AI Software Intern](https://go.vansh.nyc/FU?s=y) | Austin, TX; Santa Clara, CA | 2026-10-07 |
 | PDT Partners | [Systems Engineering Intern](https://go.vansh.nyc/QK?s=y) | New York, NY | 2026-10-07 |
@@ -4038,6 +4044,7 @@ one list.
 | Badger Meter | [Software Engineering Intern](https://go.vansh.nyc/G0?s=y) | Escondido, CA | 2026-10-07 |
 | Amazon | [Business Intelligence Engineer Intern](https://go.vansh.nyc/PX?s=y) | Seattle, WA | 2026-10-07 |
 | AeroVironment | [Autonomy & Robotics Engineer Intern](https://go.vansh.nyc/G2?s=y) | **14 locations**Germantown, MD; Dayton, OH; Pottstown, PA; Albuquerque, NM; Sunrise, FL; Arlington, VA; Melbourne, FL; Petaluma, CA; Minneapolis, MN; Herndon, VA; Huntsville, AL; San Diego, CA; Moorpark, CA; Simi Valley, CA | 2026-10-07 |
+| Amazon | [Software Development Engineer - Embedded Systems Intern - Amazon Leo - Summer 2027 - USA](https://www.amazon.jobs/jobs/10571374/apply) | Redmond, WA | 2026-10-07 |
 | Lyft | [PhD Machine Learning Software Engineer Intern (Summer 2027)](https://app.careerpuck.com/job-board/lyft/job/8817974002?gh_jid=8817974002) | San Francisco, CA | 2026-10-06T16:01:21-04:00 |
 | Tradeweb | [Data Management Intern](https://go.vansh.nyc/Fy?s=y) | New York, NY | 2026-10-06 |
 | Tenstorrent | [AI Software Intern, Cloud, Infrastructure & Data Centre Deployment](https://go.vansh.nyc/Ha?s=y) | Toronto, Canada | 2026-10-06 |
@@ -4107,7 +4114,6 @@ one list.
 | Databricks | [Product Management Intern (2027) - Belgrade](https://databricks.com/company/careers/open-positions/job?gh_jid=8863328002) | Belgrade, Serbia | 2026-10-02T10:38:23-04:00 |
 | Bedrock Robotics | [Behavior ML Engineer Intern, Learned Manipulation Policies](https://go.vansh.nyc/1eQ?s=y) | San Francisco, CA | 2026-10-02 |
 | Affirm | [Software Engineer Intern](https://go.vansh.nyc/1Qo?s=y) | San Francisco, CA | 2026-10-02 |
-| Amazon | [Software Development Engineer Intern - AWS Database - 2027 - US](https://www.amazon.jobs/jobs/10565667/apply) | Seattle, WA | 2026-10-02 |
 | Pinterest | [Software Engineering Intern 2027 (Dublin)](https://www.pinterestcareers.com/jobs/?gh_jid=8138034) | Dublin, IE | 2026-10-01T13:03:29-04:00 |
 | Pinterest | [Software Engineering Intern 2027 (Toronto)](https://www.pinterestcareers.com/jobs/?gh_jid=8138039) | Toronto, ON, CA | 2026-10-01T13:03:18-04:00 |
 | Pinterest | [Software Engineering Intern 2027 (Zurich)](https://www.pinterestcareers.com/jobs/?gh_jid=8214745) | Zurich, CH | 2026-10-01T13:02:55-04:00 |
@@ -4134,7 +4140,7 @@ one list.
 | Bedrock Robotics | [Product Intern](https://go.vansh.nyc/1Qn?s=y) | San Francisco, CA | 2026-10-01 |
 | Amazon | [Software Engineer Intern](https://go.vansh.nyc/Eh?s=y) | **4 locations**Seattle, WA; Jessup, MD; Arlington, VA; Denver, CO | 2026-10-01 |
 | ↳ | [Software Development Engineer Intern, Embedded Systems](https://go.vansh.nyc/g0?s=y) | Seattle, WA | 2026-10-01 |
-| Amazon | [PhD Economics Intern - Structural IO - Summer 2027](https://www.amazon.jobs/jobs/10564110/apply) | Seattle, WA | 2026-10-01 |
+| Amazon | [Software Development Engineer Intern - AWS Database - 2027 - US](https://www.amazon.jobs/jobs/10565667/apply) | Seattle, WA | 2026-10-01 |
 | Stripe | [High School Internship, Software Engineering (Summer 2027)](https://stripe.com/jobs/search?gh_jid=8241260) | Seattle, San Francisco | 2026-09-30T11:38:09-04:00 |
 | The Federal Reserve System | [Computer Science and Software Engineering Intern](https://go.vansh.nyc/1oa?s=y) | Chicago, IL | 2026-09-30 |
 | RTX | [Cyber Intern 🇺🇸](https://go.vansh.nyc/H1?s=y) | Cambridge, MA | 2026-09-30 |
@@ -4146,7 +4152,7 @@ one list.
 | General Motors | [AI/ML Engineer Intern, Autonomous Vehicle Simulation](https://go.vansh.nyc/1od?s=y) | Sunnyvale, CA | 2026-09-30 |
 | Election Systems & Software | [DevOps Intern](https://go.vansh.nyc/fY?s=y) | Omaha, NE | 2026-09-30 |
 | Cisco | [Software Consulting Engineer I Intern](https://go.vansh.nyc/fX?s=y) | Research Triangle Park, NC | 2026-09-30 |
-| Amazon | [Software Development Engineer Intern - Embedded Systems - Summer 2027 - USA](https://www.amazon.jobs/jobs/10567914/apply) | Seattle, WA | 2026-09-30 |
+| Amazon | [PhD Economics Intern - Structural IO - Summer 2027](https://www.amazon.jobs/jobs/10564110/apply) | Seattle, WA | 2026-09-30 |
 | SAS | [Data Science Research Intern](https://go.vansh.nyc/H0?s=y) | Bloomington, MN | 2026-09-29 |
 | Oceaneering | [Cybersecurity SOC Intern](https://go.vansh.nyc/GZ?s=y) | Houston, TX | 2026-09-29 |
 | Marvell | [Firmware Engineer Intern](https://go.vansh.nyc/E1?s=y) | Santa Clara, CA; Westlake Village, CA | 2026-09-29 |
@@ -4156,6 +4162,7 @@ one list.
 | Honeywell | [Software Engineering Co-op](https://go.vansh.nyc/1o4?s=y) | United States | 2026-09-29 |
 | DotDash Meredith | [Cloud Platform Engineering Intern](https://go.vansh.nyc/GX?s=y) | Edmonton, Canada; Remote; Canada | 2026-09-29 |
 | Acuity | [Finance AI Engineering Intern](https://go.vansh.nyc/DX?s=y) | Atlanta, GA | 2026-09-29 |
+| Amazon | [Software Development Engineer Intern - Embedded Systems - Summer 2027 - USA](https://www.amazon.jobs/jobs/10567914/apply) | Seattle, WA | 2026-09-29 |
 | Lyft | [Industrialization Engineer Intern (Summer 2027)](https://app.careerpuck.com/job-board/lyft/job/8817930002?gh_jid=8817930002) | Longueuil, Canada | 2026-09-28T18:08:48-04:00 |
 | Lyft | [Applied Scientist Intern, PhD (Summer 2027)](https://app.careerpuck.com/job-board/lyft/job/8843341002?gh_jid=8843341002) | San Francisco, CA | 2026-09-28T17:44:14-04:00 |
 | Lyft | [Business Systems Engineer Intern, Finance Technology (Summer 2027)](https://app.careerpuck.com/job-board/lyft/job/8802222002?gh_jid=8802222002) | Toronto, Canada | 2026-09-28T17:33:25-04:00 |
@@ -4174,17 +4181,16 @@ one list.
 | IAT Insurance Group | [Data Engineering & Visualization Intern](https://go.vansh.nyc/JL?s=y) | Raleigh, NC | 2026-09-27 |
 | General Motors | [Data Governance Engineer Intern](https://go.vansh.nyc/Q1?s=y) | Warren, MI | 2026-09-27 |
 | AVARINT | [Software Engineer Intern, DIADS](https://go.vansh.nyc/fN?s=y) | United States | 2026-09-27 |
-| Meta | [Software Engineer Intern - Systems and Infrastructure - PhD](https://www.metacareers.com/jobs/945520495299801) | Bellevue, WA +1 | 2026-09-27 |
-| Rivian | [Embedded Systems Software Engineering Intern at UIUC Research Park - January- August 2027](https://jobs.ashbyhq.com/rivianvw.tech/f421a524-72da-4dd6-a549-bbee9e98622e) | Champaign, IL | 2026-09-27 |
-| Amazon | [Software Development Engineer Intern - Summer 2027 - USA - Amazon Dedicated Cloud - ADC](https://www.amazon.jobs/jobs/10559746/apply) | Seattle, WA | 2026-09-26 |
+| Meta | [Software Engineer Intern - Systems and Infrastructure - PhD](https://www.metacareers.com/jobs/945520495299801) | Bellevue, WA +1 | 2026-09-26 |
+| Rivian | [Embedded Systems Software Engineering Intern at UIUC Research Park - January- August 2027](https://jobs.ashbyhq.com/rivianvw.tech/f421a524-72da-4dd6-a549-bbee9e98622e) | Champaign, IL | 2026-09-26 |
 | DoorDash | [Machine Learning Intern (PhD) - Summer 2027](https://job-boards.greenhouse.io/doordashusa/jobs/8233953) | San Francisco, CA;  Sunnyvale, CA ; New York City, NY; Seattle, WA | 2026-09-25T15:20:26-04:00 |
 | onsemi | [Validation Engineer Intern](https://go.vansh.nyc/1nW?s=y) | Nampa, ID | 2026-09-25 |
 | Keysight Technologies | [DevOps Intern](https://go.vansh.nyc/K1?s=y) | Colorado Springs, CO | 2026-09-25 |
 | Bedrock Robotics | [Safety Engineer Intern, Agentic Safety Case Assessment](https://go.vansh.nyc/1Qp?s=y) | San Francisco, CA | 2026-09-25 |
 | ↳ | [State Estimation Intern, Learned Mapping & Semantic SLAM](https://go.vansh.nyc/1nX?s=y) | San Francisco, CA | 2026-09-25 |
+| Amazon | [Software Development Engineer Intern - Summer 2027 - USA - Amazon Dedicated Cloud - ADC](https://www.amazon.jobs/jobs/10559746/apply) | Seattle, WA | 2026-09-25 |
 | Stripe | [Financial Data Analyst Intern, Technical Operations](https://stripe.com/jobs/search?gh_jid=8186442) | Singapore | 2026-09-24T17:24:36-04:00 |
 | Lyft | [Content Design Intern (Summer 2027)](https://app.careerpuck.com/job-board/lyft/job/8817900002?gh_jid=8817900002) | Toronto, Canada | 2026-09-24T15:18:38-04:00 |
-| Ramp | [Software Engineering Intern, iOS](https://jobs.ashbyhq.com/ramp/b66be397-240b-41a6-9b05-493299b270a9) | New York, NY (HQ) | 2026-09-24T01:01:49.394+00:00 |
 | Ramp | [Software Engineering Intern, Android](https://jobs.ashbyhq.com/ramp/fcf118cc-521a-4a62-9d13-945e5b6e3cb8) | New York, NY (HQ) | 2026-09-24T00:55:33.807+00:00 |
 | Ramp | [Software Engineering Intern, Frontend](https://jobs.ashbyhq.com/ramp/a13ae586-f4cb-4385-8822-c42b9b54ed74) | New York, NY (HQ) | 2026-09-24T00:40:15.975+00:00 |
 | Zurn Elkay Water Solutions | [Embedded Hardware Intern](https://go.vansh.nyc/MW?s=y) | Milwaukee, WI | 2026-09-24 |
@@ -4196,6 +4202,7 @@ one list.
 | ↳ | [Firmware Engineer Intern, Robotics and Surgery Engineering](https://go.vansh.nyc/QH?s=y) | South San Francisco, CA | 2026-09-24 |
 | Mill | [Computer Vision Intern, Multiple Teams](https://go.vansh.nyc/Jx?s=y) | San Bruno, CA | 2026-09-24 |
 | Arista Networks | [Hardware Engineering Intern](https://go.vansh.nyc/1tu?s=y) | Nashua, NH | 2026-09-24 |
+| Ramp | [Software Engineering Intern - iOS](https://jobs.ashbyhq.com/ramp/b66be397-240b-41a6-9b05-493299b270a9) | New York City, NY | 2026-09-24 |
 | DoorDash | [Machine Learning Intern (Masters) - Summer 2027](https://job-boards.greenhouse.io/doordashusa/jobs/8204111) | San Francisco, CA;  Sunnyvale, CA ; New York City, NY; Seattle, WA | 2026-09-23T20:09:57-04:00 |
 | Semtech | [Firmware Intern](https://go.vansh.nyc/Jr?s=y) | Ottawa, Canada | 2026-09-23 |
 | ↳ | [Digital IC Design Intern](https://go.vansh.nyc/Js?s=y) | Ottawa, Canada | 2026-09-23 |
@@ -4203,8 +4210,6 @@ one list.
 | Qualcomm | [Firmware Development Intern, PAL](https://go.vansh.nyc/Jq?s=y) | Markham, Canada | 2026-09-23 |
 | Domino Data Lab | [Software Engineer Intern, Campus Recruiting](https://go.vansh.nyc/1q4?s=y) | New York, NY | 2026-09-23 |
 | Astranis | [FPGA Intern](https://go.vansh.nyc/Jw?s=y) | San Francisco, CA | 2026-09-23 |
-| Rivian | [Software Engineering Intern - Enterprise Applications - Spring 2027 Co-Op](https://us-careers-rivian.icims.com/jobs/33804/job) | Plymouth, MI | 2026-09-23 |
-| Rivian | [Software Engineering Intern - Product Lifecycle Management - Spring 2027 Co-Op](https://us-careers-rivian.icims.com/jobs/33746/job) | Palo Alto, CA | 2026-09-23 |
 | William Blair | [Agentic AI Development Intern](https://go.vansh.nyc/1t8?s=y) | Chicago, IL | 2026-09-22 |
 | Udig | [Software Engineer Intern](https://go.vansh.nyc/1t7?s=y) | Nashville, TN; Richmond, VA | 2026-09-22 |
 | Two Sigma | [Hardware Engineering Intern](https://go.vansh.nyc/Jg?s=y) | New York, NY | 2026-09-22 |
@@ -4212,6 +4217,8 @@ one list.
 | Insulet Corporation | [DevOps Engineer Intern 🛂](https://go.vansh.nyc/JZ?s=y) | San Diego, CA | 2026-09-22 |
 | Astranis | [Flight Software Intern](https://go.vansh.nyc/Jo?s=y) | San Francisco, CA | 2026-09-22 |
 | Analog Devices | [Embedded Software Engineer Intern](https://go.vansh.nyc/Jm?s=y) | Toronto, Canada; Vancouver, Canada | 2026-09-22 |
+| Rivian | [Software Engineering Intern - Product Lifecycle Management - Spring 2027 Co-Op](https://us-careers-rivian.icims.com/jobs/33746/job) | Palo Alto, CA | 2026-09-22 |
+| Rivian | [Software Engineering Intern - Enterprise Applications - Spring 2027 Co-Op](https://us-careers-rivian.icims.com/jobs/33804/job) | Plymouth, MI | 2026-09-22 |
 | Coinbase | [Tax Information Reporting Intern](https://www.coinbase.com/careers/positions/8221241?gh_jid=8221241) | Hybrid - New York, NY | 2026-09-21T22:02:12-04:00 |
 | Tyler Technologies | [Software Development Intern](https://go.vansh.nyc/J2?s=y) | Plano, TX | 2026-09-21 |
 | Propio | [Software Engineering Intern](https://go.vansh.nyc/JY?s=y) | Overland Park, KS | 2026-09-21 |
@@ -4245,7 +4252,6 @@ one list.
 | Cyvl | [Data Operations Intern](https://go.vansh.nyc/IA?s=y) | Boston, MA; Somerville, MA | 2026-09-16 |
 | Bedrock Robotics | [Software Engineer Intern, Fleet Platform](https://go.vansh.nyc/1eL?s=y) | New York, NY | 2026-09-16 |
 | Abundant | [Research Intern Fellow](https://go.vansh.nyc/Iy?s=y) | San Francisco, CA | 2026-09-16 |
-| Figma | [Software Engineer Intern - Summer 2027](https://boards.greenhouse.io/figma/jobs/6143238004?gh_jid=6143238004) | San Francisco, CA +1 | 2026-09-16 |
 | Ramp | [Applied Scientist Intern](https://jobs.ashbyhq.com/ramp/b39ceb08-a0a7-4f8b-a760-2fb88e209956) | New York, NY (HQ) | 2026-09-15T01:44:04.643+00:00 |
 | SimVentions | [Software Development Intern](https://go.vansh.nyc/Ir?s=y) | Fredericksburg, VA | 2026-09-15 |
 | Qualcomm | [Sensors Subsystem Engineering Intern, Multiple Teams](https://go.vansh.nyc/Iw?s=y) | Markham, Canada | 2026-09-15 |
@@ -4257,6 +4263,7 @@ one list.
 | Gecko Robotics | [Embedded Software Engineer Intern, RoboSPLAT Field Infra](https://go.vansh.nyc/It?s=y) | Pittsburgh, PA | 2026-09-15 |
 | F&G | [IT Software Engineer Intern](https://go.vansh.nyc/1sU?s=y) | Des Moines, IA | 2026-09-15 |
 | AfterQuery | [Research Scholar Intern](https://go.vansh.nyc/Iu?s=y) | San Francisco, CA | 2026-09-15 |
+| Figma | [Software Engineer Intern - Summer 2027](https://boards.greenhouse.io/figma/jobs/6143238004?gh_jid=6143238004) | San Francisco, CA +1 | 2026-09-15 |
 | DoorDash | [Software Engineer, Intern (Summer 2027) - US](https://job-boards.greenhouse.io/doordashusa/jobs/8171041) | New York, NY; San Francisco, CA; Sunnyvale, CA; Los Angeles, CA; Seattle, WA | 2026-09-14T18:51:00-04:00 |
 | Scale AI | [Software Engineering Intern (Summer 2027)](https://job-boards.greenhouse.io/scaleai/jobs/4730834005) | Doha, Qatar  | 2026-09-14T09:13:08-04:00 |
 | Robinhood | [Crypto Partnership Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8193710?t=gh_src=&gh_jid=8193710) | New York, NY | 2026-09-14T08:00:09-04:00 |
@@ -4267,10 +4274,9 @@ one list.
 | Dell Technologies | [Hardware Engineering Intern, Infrastructure Solutions Group](https://go.vansh.nyc/In?s=y) | Round Rock, TX; Hopkinton, MA | 2026-09-14 |
 | ↳ | [AI Solutions Intern, Product & Content Management](https://go.vansh.nyc/Io?s=y) | Round Rock, TX | 2026-09-14 |
 | Awardco | [Back-End Software Engineer Intern](https://go.vansh.nyc/Ip?s=y) | Lindon, UT | 2026-09-14 |
-| Microsoft | [Software Engineering Intern - CTJ - TS](https://apply.careers.microsoft.com/careers/job/1970393556983223) | Reston, VA | 2026-09-13 |
-| Microsoft | [Software Engineering Intern - CTJ - TS](https://apply.careers.microsoft.com/careers/job/1970393556983221) | Redmond, WA | 2026-09-13 |
 | SESCO | [Quantitative Research and Trading Intern](https://go.vansh.nyc/1gg?s=y) | Pittsburgh, PA | 2026-09-12 |
-| Meta | [Software Engineer Intern - Machine Learning - PhD](https://www.metacareers.com/jobs/2180490782513668) | Sunnyvale, CA +4 | 2026-09-12 |
+| Microsoft | [Software Engineering Intern - CTJ - TS](https://apply.careers.microsoft.com/careers/job/1970393556983221) | Redmond, WA | 2026-09-12 |
+| Microsoft | [Software Engineering Intern - CTJ - TS](https://apply.careers.microsoft.com/careers/job/1970393556983223) | Reston, VA | 2026-09-12 |
 | Lyft | [Software Engineer Intern, Machine Learning (Summer 2027 - Toronto)](https://app.careerpuck.com/job-board/lyft/job/8802332002?gh_jid=8802332002) | Toronto, Canada | 2026-09-11T15:58:05-04:00 |
 | Lyft | [UX Research Intern (Summer 2027)](https://app.careerpuck.com/job-board/lyft/job/8797069002?gh_jid=8797069002) | Toronto, Canada | 2026-09-11T13:50:25-04:00 |
 | Lyft | [Software Engineer Intern, Frontend (Summer 2027)](https://app.careerpuck.com/job-board/lyft/job/8797819002?gh_jid=8797819002) | Mexico City, Mexico | 2026-09-11T12:50:07-04:00 |
@@ -4295,7 +4301,7 @@ one list.
 | Baidu USA | [Forward Deployed Engineer Intern](https://go.vansh.nyc/1fZ?s=y) | Mountain View, CA | 2026-09-11 |
 | Amazon | [Machine Learning Systems Software Development Engineer Intern, Annapurna Labs](https://go.vansh.nyc/MP?s=y) | Toronto, Canada | 2026-09-11 |
 | AfterQuery | [AI/ML Research Intern](https://go.vansh.nyc/1lt?s=y) | San Francisco, CA | 2026-09-11 |
-| Amazon | [Software Development Engineer Intern - Summer 2027 - USA](https://www.amazon.jobs/jobs/10552937/apply) | Seattle, WA | 2026-09-11 |
+| Meta | [Software Engineer Intern - Machine Learning - PhD](https://www.metacareers.com/jobs/2180490782513668) | Sunnyvale, CA +4 | 2026-09-11 |
 | Wellmark | [Cyber Security Intern](https://go.vansh.nyc/1to?s=y) | Des Moines, IA | 2026-09-10 |
 | The Toro Company | [Spatial Data R&D Intern](https://go.vansh.nyc/MI?s=y) | Bloomington, MN | 2026-09-10 |
 | Garmin | [Software Engineer Intern](https://go.vansh.nyc/MG?s=y) | Cary, NC | 2026-09-10 |
@@ -4303,13 +4309,14 @@ one list.
 | Emerson Electric | [Software Engineer Co-op](https://go.vansh.nyc/MM?s=y) | Eden Prairie, MN | 2026-09-10 |
 | Danaher Corporation | [IT Security Intern](https://go.vansh.nyc/N9?s=y) | Coralville, IA | 2026-09-10 |
 | Bedrock Robotics | [Behavior Machine Learning Engineer Intern, World Models](https://go.vansh.nyc/1eF?s=y) | San Francisco, CA | 2026-09-10 |
-| Meta | [Software Engineering Intern](https://www.metacareers.com/jobs/1952991802037374) | Bellevue, WA +3 | 2026-09-10 |
+| Amazon | [Software Development Engineer Intern - Summer 2027 - USA](https://www.amazon.jobs/jobs/10552937/apply) | Seattle, WA | 2026-09-10 |
 | The Toro Company | [Hardware and Software Engineering Intern](https://go.vansh.nyc/MD?s=y) | Perry, OK | 2026-09-09 |
 | Silabs | [Design Engineering Intern](https://go.vansh.nyc/JM?s=y) | Austin, TX | 2026-09-09 |
 | Navy Federal | [Associate Intern, Security Automation](https://go.vansh.nyc/N7?s=y) | Vienna, VA | 2026-09-09 |
 | ↳ | [Business Intelligence Analyst Associate Intern](https://go.vansh.nyc/Mx?s=y) | Vienna, VA | 2026-09-09 |
 | ↳ | [Security Workflow Engineer Intern](https://go.vansh.nyc/My?s=y) | Vienna, VA | 2026-09-09 |
 | Barnes & Thornburg | [Information Security Intern](https://go.vansh.nyc/N8?s=y) | Indianapolis, IN | 2026-09-09 |
+| Meta | [Software Engineering Intern](https://www.metacareers.com/jobs/1952991802037374) | Bellevue, WA +3 | 2026-09-09 |
 | Coinbase | [Sales Intern](https://www.coinbase.com/careers/positions/8187551?gh_jid=8187551) | Hybrid - New York, NY | 2026-09-08T20:55:07-04:00 |
 | Coinbase | [Policy Intern](https://www.coinbase.com/careers/positions/8175556?gh_jid=8175556) | Hybrid - New York, NY | 2026-09-08T20:06:39-04:00 |
 | Coinbase | [Payment Risk Intern](https://www.coinbase.com/careers/positions/8175447?gh_jid=8175447) | Hybrid - New York, NY | 2026-09-08T19:16:37-04:00 |
@@ -4339,14 +4346,14 @@ one list.
 | ↳ | [Fab Software Engineering Intern](https://go.vansh.nyc/1lq?s=y) | Austin, TX; San Francisco, CA | 2026-09-05 |
 | ↳ | [Embedded Software Engineering Intern](https://go.vansh.nyc/1lr?s=y) | Austin, TX; San Francisco, CA | 2026-09-05 |
 | ↳ | [Automation Software Engineering Intern](https://go.vansh.nyc/1ls?s=y) | Austin, TX; San Francisco, CA | 2026-09-05 |
-| Amazon | [Software Development Engineer Intern/Co-Op - ROBOTICS - 2027](https://www.amazon.jobs/jobs/10529525/apply) | North Reading, MA | 2026-09-05 |
 | Scale AI | [Software Engineering Intern (Summer 2027)](https://job-boards.greenhouse.io/scaleai/jobs/4730845005) | San Francisco, CA | 2026-09-04T12:00:19-04:00 |
 | Solidigm | [Software Development & Firmware Engineering Intern](https://go.vansh.nyc/Mi?s=y) | Rancho Cordova, CA; Longmont, CO; Sacramento, CA | 2026-09-04 |
-| Adobe | [2027 Intern - Software Engineer](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Software-Engineer_R171666) | San Francisco, CA +4 | 2026-09-04 |
+| Amazon | [Software Development Engineer Intern/Co-Op - ROBOTICS - 2027](https://www.amazon.jobs/jobs/10529525/apply) | North Reading, MA | 2026-09-04 |
 | DoorDash | [Product Design, Intern (Summer 2027)](https://job-boards.greenhouse.io/doordashusa/jobs/8176863) | San Francisco, CA; New York, NY | 2026-09-03T11:58:00-04:00 |
 | Springs Window Fashions | [AI Intern, Information Technology](https://go.vansh.nyc/N4?s=y) | Middleton, WI | 2026-09-03 |
 | Marvell | [Functional Validation Intern](https://go.vansh.nyc/Mb?s=y) | Santa Clara, CA; Boise, ID; Westborough, MA | 2026-09-03 |
 | Amazon | [Software Development Engineer Intern, Robotics](https://go.vansh.nyc/Mg?s=y) | **7 locations**Seattle, WA; Nashville, TN; Austin, TX; North Reading, MA; Arlington, VA; Bellevue, WA; Westborough, MA | 2026-09-03 |
+| Adobe | [2027 Intern - Software Engineer](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Software-Engineer_R171666) | San Francisco, CA +4 | 2026-09-03 |
 | Universal Health Services | [Software Engineer Intern, Data Analytics](https://go.vansh.nyc/M0?s=y) | King of Prussia, PA | 2026-09-02 |
 | Hewlett Packard Enterprise | [Pre-Silicon Diagnostics Intern](https://go.vansh.nyc/M4?s=y) | Fort Collins, CO | 2026-09-02 |
 | Hadrian | [Robotics Engineer Intern 🇺🇸](https://go.vansh.nyc/1em?s=y) | Los Angeles, CA | 2026-09-02 |
@@ -4374,14 +4381,14 @@ one list.
 | Aerospace Corporation | [Cyber Security Intern 🛂](https://go.vansh.nyc/MY?s=y) | United States | 2026-08-31 |
 | CACI | [Software Engineer Co-op](https://go.vansh.nyc/OE?s=y) | Danbury, CT | 2026-08-30 |
 | Hewlett Packard Enterprise | [Data Science Intern](https://go.vansh.nyc/OD?s=y) | **10 locations**Andover, MA; Bloomington, MN; San Jose, CA; Spring, TX; Durham, NC; Westford, MA; Chippewa Falls, WI; Fort Collins, CO; Sunnyvale, CA; Roseville, CA | 2026-08-29 |
-| Amazon | [Software Development Engineer Intern - Annapurna Labs - 2027](https://www.amazon.jobs/jobs/10517567/apply) | Cupertino, CA | 2026-08-29 |
-| Amazon | [Cloud Hardware Development Engineer Intern - Annapurna Labs - 2027](https://www.amazon.jobs/jobs/10517649/apply) | Austin, TX | 2026-08-29 |
-| Salesforce | [Summer 2027 Intern - Software Engineer](https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer_JR340771-1) | California, USA +9 | 2026-08-29 |
 | Juniper Networks | [Cloud Engineer Intern](https://go.vansh.nyc/OO?s=y) | **10 locations**Spring, TX; Westford, MA; Ft. Collins, CO; Chippewa Falls, WI; Durham, NC; Sunnyvale, CA; Roseville, CA; San Jose, CA; Bloomington, MN; Andover, MA | 2026-08-28 |
 | Aerospace Corporation | [Semiconductor Engineering Intern 🇺🇸](https://go.vansh.nyc/Q9?s=y) | United States | 2026-08-28 |
 | ↳ | [Software Engineering Intern 🇺🇸](https://go.vansh.nyc/OP?s=y) | United States | 2026-08-28 |
 | ↳ | [Embedded Engineering Intern 🇺🇸](https://go.vansh.nyc/OQ?s=y) | United States | 2026-08-28 |
 | ↳ | [Software AI Intern 🇺🇸](https://go.vansh.nyc/OR?s=y) | United States | 2026-08-28 |
+| Amazon | [Cloud Hardware Development Engineer Intern - Annapurna Labs - 2027](https://www.amazon.jobs/jobs/10517649/apply) | Austin, TX | 2026-08-28 |
+| Amazon | [Software Development Engineer Intern - Annapurna Labs - 2027](https://www.amazon.jobs/jobs/10517567/apply) | Cupertino, CA | 2026-08-28 |
+| Salesforce | [Summer 2027 Intern - Software Engineer](https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer_JR340771-1) | California, USA +9 | 2026-08-28 |
 | PennState University | [Cyber Security Engineer Intern 🇺🇸](https://go.vansh.nyc/ON?s=y) | University Park, PA | 2026-08-27 |
 | Honeywell Aerospace | [Software Engineering Intern 🛂](https://go.vansh.nyc/1wq?s=y) | United States | 2026-08-27 |
 | ↳ | [Software AI Intern 🛂](https://go.vansh.nyc/1wr?s=y) | United States | 2026-08-27 |
@@ -4397,7 +4404,6 @@ one list.
 | DV Trading | [Futures & Options Trading Analyst Intern](https://go.vansh.nyc/Ow?s=y) | New York, NY | 2026-08-25 |
 | Compeer Financial | [Engineering Intern](https://go.vansh.nyc/Ov?s=y) | Sun Prairie, WI; Mankato, MN; Bloomington, IL | 2026-08-25 |
 | Google | [Software Engineering Intern - PhD - Summer 2027](https://www.google.com/about/careers/applications/jobs/results/91436104816698054) | Mountain View, CA +29 | 2026-08-25 |
-| TikTok | [Software Engineer Intern - TikTok AI Search & Visual Search Infra Team - 2027 Summer](https://lifeattiktok.com/search/7676276048527214901) | San Jose, CA | 2026-08-22 |
 | Vertiv | [Product Management Intern, MBA 🛂](https://go.vansh.nyc/7y?s=y) | Delaware, OH | 2026-08-21 |
 | TikTok | [AI Product Manager Intern, Product Social](https://go.vansh.nyc/Om?s=y) | San Jose, CA | 2026-08-21 |
 | The Nuclear Company | [AI Applied Research Intern 🛂](https://go.vansh.nyc/6N?s=y) | Washington, DC | 2026-08-21 |
@@ -4416,17 +4422,14 @@ one list.
 | ↳ | [AI Engineer Intern, Enterprise Technology Services](https://go.vansh.nyc/7b?s=y) | Sunrise, FL | 2026-08-21 |
 | ↳ | [AI Engineer Intern, Enterprise Technology Services 🛂](https://go.vansh.nyc/78?s=y) | New York, NY | 2026-08-21 |
 | ↳ | [AI Engineer Intern, Enterprise Technology Services 🛂](https://go.vansh.nyc/77?s=y) | Sunrise, FL | 2026-08-21 |
+| TikTok | [Software Engineer Intern - TikTok AI Search & Visual Search Infra Team - 2027 Summer](https://lifeattiktok.com/search/7676276048527214901) | San Jose, CA | 2026-08-21 |
 | Auto-Owners Insurance | [Predictive Modeler Intern](https://go.vansh.nyc/Oh?s=y) | Lansing, MI | 2026-08-20 |
-| NVIDIA | [NVIDIA Spring 2027 Internships: Developer and Performance Technology](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/NVIDIA-Spring-2027-Internships--Developer-and-Performance-Technology_JR2023499) | Santa Clara, CA | 2026-08-20 |
-| NVIDIA | [NVIDIA 2027 Internships: Systems Software Engineering](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Systems-Software-Engineering_JR2023492) | Santa Clara, CA | 2026-08-20 |
-| NVIDIA | [NVIDIA 2027 Internships: Software Engineering](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Software-Engineering_JR2023495) | Santa Clara, CA | 2026-08-20 |
-| TikTok | [Software Engineer Intern - TikTok Search Architecture - 2027 Fall](https://lifeattiktok.com/search/7675524738811218229) | San Jose, CA | 2026-08-20 |
-| TikTok | [Software Engineer Intern - TikTok Search Architecture - 2027 Summer](https://lifeattiktok.com/search/7675517686256863541) | San Jose, CA | 2026-08-20 |
 | Palantir Technologies | [Software Engineer, Internship - Production Infrastructure](https://www.builtinseattle.com/job/software-engineer-internship-production-infrastructure/9973126) | Seattle, Washington | 2026-08-20 |
-| TikTok | [Software Engineer Intern - Recommendation Infra - Performance Efficiency - 2027 Fall](https://lifeattiktok.com/search/7675163472469444917) | San Jose, CA | 2026-08-19 |
-| TikTok | [Software Engineer Intern - Recommendation Infra - Performance Efficiency - 2027 Summer](https://lifeattiktok.com/search/7675159726676101381) | San Jose, CA | 2026-08-19 |
-| TikTok | [Software Engineer Intern - TikTok Search Data Infra - 2027 Fall](https://lifeattiktok.com/search/7675129440242010421) | San Jose, CA | 2026-08-19 |
-| TikTok | [Software Engineer Intern - TikTok Search Data Infra - 2027 Summer](https://lifeattiktok.com/search/7675128776856029445) | San Jose, CA | 2026-08-19 |
+| NVIDIA | [NVIDIA Spring 2027 Internships: Developer and Performance Technology](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/NVIDIA-Spring-2027-Internships--Developer-and-Performance-Technology_JR2023499) | Santa Clara, CA | 2026-08-19 |
+| NVIDIA | [NVIDIA 2027 Internships: Systems Software Engineering](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Systems-Software-Engineering_JR2023492) | Santa Clara, CA | 2026-08-19 |
+| NVIDIA | [NVIDIA 2027 Internships: Software Engineering](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Software-Engineering_JR2023495) | Santa Clara, CA | 2026-08-19 |
+| TikTok | [Software Engineer Intern - TikTok Search Architecture - 2027 Summer](https://lifeattiktok.com/search/7675517686256863541) | San Jose, CA | 2026-08-19 |
+| TikTok | [Software Engineer Intern - TikTok Search Architecture - 2027 Fall](https://lifeattiktok.com/search/7675524738811218229) | San Jose, CA | 2026-08-19 |
 | Stripe | [Software Engineer, Intern (Summer or Winter)](https://stripe.com/jobs/search?gh_jid=8097801) | Dublin | 2026-08-17T09:46:14-04:00 |
 | Palantir | [Forward Deployed Software Engineer, Internship - Commercial](https://jobs.lever.co/palantir/2ad0ab10-34c3-410d-883b-8052864a95cd) | Seoul, South Korea | 2026-08-10T13:49:27.811000+00:00 |
 | ByteDance | [Applied Machine Learning Production Engineer Intern](https://go.vansh.nyc/6C?s=y) | San Jose, CA | 2026-08-06 |
@@ -4604,59 +4607,60 @@ one list.
 | Innovative Defense Technologies | [AI Software Engineer Intern - JobID-0364](https://zapply.jobs/l/d/pinpoint-idtus-633567?s=gh-internships-2027) | Arlington, Virginia | — |
 | APEX Analytix | [Application Developer Internship](https://zapply.jobs/l/d/rippling-apexanalytix-careers-e3635442-1882-49d9-b0d3-b8343a7c062a?s=gh-internships-2027) | Greensboro, NC | — |
 | APEX Analytix | [Product Management (DevOps) Intern - Summer 2027](https://zapply.jobs/l/d/rippling-apexanalytix-careers-101ae05c-1f3c-4d80-9f71-216aa078c164?s=gh-internships-2027) | Greensboro, NC | — |
-| APEX Analytix | [Software Engineering Intern, Platform Tooling](https://zapply.jobs/l/d/rippling-apexanalytix-careers-0ab75bb7-08ee-403a-bbe5-3937bb948b19?s=gh-internships-2027) | Greensboro, NC | — |
 | Lunar Outpost | [Embedded Software Engineering Intern - Summer 2027](https://zapply.jobs/l/d/bamboohr-lunaroutpost-392?s=gh-internships-2027) | Golden, Colorado | — |
 | Lunar Outpost | [Test Engineering Intern - Summer 2027](https://zapply.jobs/l/d/bamboohr-lunaroutpost-399?s=gh-internships-2027) | Golden, Colorado | — |
 | Lunar Outpost | [DevOps Intern - Summer 2027](https://zapply.jobs/l/d/bamboohr-lunaroutpost-420?s=gh-internships-2027) | Golden, Colorado | — |
 | Canyon AeroConnect | [Test Engineering Intern](https://zapply.jobs/l/d/bamboohr-canyonaeroconnect-166?s=gh-internships-2027) | Prescott, Arizona | — |
+| Plexus | [Intern - Process Quality Engineer (Summer 2027)](https://zapply.jobs/l/d/workday-plexus-plexus-careers-R040377?s=gh-internships-2027) | Neenah, WI | — |
+| OCLC | [Software Engineer Intern](https://zapply.jobs/l/d/workday-oclc-oclc-careers-R0003996?s=gh-internships-2027) | Dublin, OH / Hybrid | — |
 | APEX Analytix | [AI Engineer Intern](https://zapply.jobs/l/d/rippling-apexanalytix-careers-bf0a87a4-6760-454e-adad-3c6164cfacc7?s=gh-internships-2027) | Greensboro, NC | — |
 | APEX Analytix | [Data Engineering Intern (Summer 2027)](https://zapply.jobs/l/d/rippling-apexanalytix-careers-52353bce-cb36-423f-ae0a-f2057ef3b5d9?s=gh-internships-2027) | Greensboro, NC | — |
 | APEX Analytix | [Data Science Intern (Summer 2027)](https://zapply.jobs/l/d/rippling-apexanalytix-careers-0cfde729-9d23-4186-91a7-464a4b87af53?s=gh-internships-2027) | Greensboro, NC | — |
-| Symbotic | [Intern - Physical AI Engineering](https://zapply.jobs/l/d/workday-symbotic-symbotic-R8202?s=gh-internships-2027) | USA Wilmington,  MA - | — |
-| Marvell | [Business Analyst Intern, BS - Summer 2027](https://zapply.jobs/l/d/workday-marvell-marvellcareers-2603783?s=gh-internships-2027) | Burlington, VT | — |
-| Lilly USA | [AI PhD Discovery Data Science Intern](https://zapply.jobs/l/d/workday-lilly-cmp-R-115761?s=gh-internships-2027) | US, Indianapolis IN | — |
-| RaceTrac | [Data Science Intern](https://zapply.jobs/l/d/workday-racetrac-ssc-R10021041?s=gh-internships-2027) | 200 Galleria Parkway SE Suite... | — |
-| RaceTrac | [Enterprise Analytics Intern](https://zapply.jobs/l/d/workday-racetrac-ssc-R10021040?s=gh-internships-2027) | 200 Galleria Parkway SE Suite... | — |
+| Intel | [SCPO Supply Chain Planning and AI Intern](https://zapply.jobs/l/d/workday-intel-external-JR0288879?s=gh-internships-2027) | California Folsom | — |
 | KLA | [Installation OpEx Intern - Systems Modernization & AI Analytics](https://zapply.jobs/l/d/workday-kla-search-2643745?s=gh-internships-2027) | Ann Arbor, MI | — |
 | Cigna | [Business Analytics Intern](https://zapply.jobs/l/d/workday-cigna-cignacareers-26012472?s=gh-internships-2027) | Bloomfield, CT | — |
-| Generac | [Intern AI Engineering](https://zapply.jobs/l/d/workday-generac-external-JR17511?s=gh-internships-2027) | Waukesha, WI - USA | — |
 | Samsung Research America Internship | [2027 Summer Intern, ML Research Engineer (AI Agent Security)](https://zapply.jobs/l/d/greenhouse-samsungresearchamericainternship-8971522002?s=gh-internships-2027) | 665 Clyde Avenue, Mountain... | — |
-| HPE | [Supply Planning & Analytics Intern](https://zapply.jobs/l/d/workday-hpe-jobsathpe-1213085?s=gh-internships-2027) | Sunnyvale, California, United... | — |
 | Waymo | [2027 Summer Intern, BS/MS, Machine Learning Engineer](https://zapply.jobs/l/d/greenhouse-waymo-8464008?s=gh-internships-2027) | Mountain View, California | — |
 | Intel | [Data Science and Analytics Graduate Intern New 2027](https://zapply.jobs/l/d/workday-intel-external-JR0287857?s=gh-internships-2027) | US, Oregon, Hillsboro | — |
 | Lucid Motors | [Intern, IT AI Engineering, Summer 2027](https://zapply.jobs/l/d/greenhouse-lucidmotors-5290776007?s=gh-internships-2027) | Newark, CA | — |
+| Symbotic | [Intern - Physical AI Engineering](https://zapply.jobs/l/d/workday-symbotic-symbotic-R8202?s=gh-internships-2027) | USA Wilmington,  MA - | — |
+| RaceTrac | [Data Science Intern](https://zapply.jobs/l/d/workday-racetrac-ssc-R10021041?s=gh-internships-2027) | 200 Galleria Parkway SE Suite... | — |
+| RaceTrac | [Enterprise Analytics Intern](https://zapply.jobs/l/d/workday-racetrac-ssc-R10021040?s=gh-internships-2027) | 200 Galleria Parkway SE Suite... | — |
+| Lilly USA | [AI PhD Discovery Data Science Intern](https://zapply.jobs/l/d/workday-lilly-cmp-R-115761?s=gh-internships-2027) | US, Indianapolis IN | — |
 | Leidos | [Data Engineer Intern](https://zapply.jobs/l/d/workday-leidos-external-R-00198704?s=gh-internships-2027) | Fort Belvoir, VA | — |
-| Proofpoint | [Professional Services Operations Business Analyst Intern](https://zapply.jobs/l/d/workday-proofpoint-proofpointcareers-R15096?s=gh-internships-2027) | Sunnyvale, CA | — |
-| Lilly USA | [AI PhD ML Engineering Intern](https://zapply.jobs/l/d/workday-lilly-cmp-R-110863?s=gh-internships-2027) | US, Indianapolis IN | — |
-| ASML | [Internship – Production Data Analyst](https://zapply.jobs/l/d/workday-asml-asmlext1-J-00358884?s=gh-internships-2027) | Wilton, CT, USA | — |
-| ASML | [Internship/Co-op: Data Engineer](https://zapply.jobs/l/d/workday-asml-asmlext1-J-00360239?s=gh-internships-2027) | San Diego, CA, USA | — |
-| Marmon Holdings | [Business Analyst Intern](https://zapply.jobs/l/d/workday-marmon-marmon-internships-JR0000047446?s=gh-internships-2027) | Chicago, IL | — |
+| HPE | [Supply Planning & Analytics Intern](https://zapply.jobs/l/d/workday-hpe-jobsathpe-1213085?s=gh-internships-2027) | Sunnyvale, California, United... | — |
+| Generac | [Intern AI Engineering](https://zapply.jobs/l/d/workday-generac-external-JR17511?s=gh-internships-2027) | Waukesha, WI - USA | — |
 | KLA | [AI/ML Engineering Intern – Model Evaluation, Scalability & Agentic AI](https://zapply.jobs/l/d/workday-kla-search-2641389?s=gh-internships-2027) | Milpitas, CA | — |
 | PNC Financial Services | [Data, Modeling, and Analytics Undergraduate Intern](https://zapply.jobs/l/d/workday-pnc-external-R243877?s=gh-internships-2027) | NJ East Brunswick | — |
-| Cisco | [Business Analyst I (Intern) United States](https://zapply.jobs/l/d/workday-cisco-cisco-careers-2024552?s=gh-internships-2027) | San Jose California US | — |
 | Woven by Toyota | [Machine Learning Engineer, Vehicle Pose Sensor Fusion (Internship)](https://zapply.jobs/l/d/lever-woven-by-toyota-11749443-9b77-4ab9-8f88-3a60a73fcbcd?s=gh-internships-2027) | Palo Alto, CA | — |
 | Cisco | [Business Analyst I (Intern) United States](https://zapply.jobs/l/d/phenom-cisco-2024552?s=gh-internships-2027) | San Jose, California | — |
 | Waymo | [2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer](https://zapply.jobs/l/d/greenhouse-waymo-8458009?s=gh-internships-2027) | Mountain View, California | — |
 | CACI | [Finance Operations, Automation and AI Intern - Summer 2027](https://zapply.jobs/l/d/workday-caci-external-335566?s=gh-internships-2027) | Reston, VA, US | — |
 | Northrop Grumman | [2027 AI and Data Analyst Intern - Falls Church VA](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263262?s=gh-internships-2027) | United States-Virginia-Falls Church | — |
 | iCapital Network | [Data Governance, Engineering and Analytics - Summer 2027 Intern](https://zapply.jobs/l/d/greenhouse-icapitalnetwork-8958773002?s=gh-internships-2027) | New York, New York, United States | — |
-| RTX | [Statistics & Data Analytics Intern - Summer 2027](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01891089?s=gh-internships-2027) | CT-EAST HARTFORD-ETC | — |
+| Marmon Holdings | [Business Analyst Intern](https://zapply.jobs/l/d/workday-marmon-marmon-internships-JR0000047446?s=gh-internships-2027) | Chicago, IL | — |
+| Lilly USA | [AI PhD ML Engineering Intern](https://zapply.jobs/l/d/workday-lilly-cmp-R-110863?s=gh-internships-2027) | US, Indianapolis IN | — |
+| Cisco | [Business Analyst I (Intern) United States](https://zapply.jobs/l/d/workday-cisco-cisco-careers-2024552?s=gh-internships-2027) | San Jose California US | — |
+| ASML | [Internship – Production Data Analyst](https://zapply.jobs/l/d/workday-asml-asmlext1-J-00358884?s=gh-internships-2027) | Wilton, CT, USA | — |
+| ASML | [Internship/Co-op: Data Engineer](https://zapply.jobs/l/d/workday-asml-asmlext1-J-00360239?s=gh-internships-2027) | San Diego, CA, USA | — |
 | RAVE Aerospace | [Intern - Engineering Analytics](https://zapply.jobs/l/d/workable-raveaerospace-181611F66A?s=gh-internships-2027) | Brea, California | — |
+| RTX | [Statistics & Data Analytics Intern - Summer 2027](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01891089?s=gh-internships-2027) | CT-EAST HARTFORD-ETC | — |
 | Seven Research | [Machine Learning Engineer - Summer Intern](https://zapply.jobs/l/d/greenhouse-sevenresearch-5503416008?s=gh-internships-2027) | New York | — |
-| Bloom Energy | [Data Science Intern, Edge AI / Model Optimization (MS/PhD)](https://zapply.jobs/l/d/workday-bloomenergy-bloomenergycareers-JR-25614?s=gh-internships-2027) | San Jose, California | — |
-| Lilly USA | [AI PhD Visual Analytics PhD Intern](https://zapply.jobs/l/d/workday-lilly-cmp-R-115758?s=gh-internships-2027) | US, Indianapolis IN | — |
 | NVIDIA | [Agentic AI Engineer Intern - Summer 2027](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2028524?s=gh-internships-2027) | US, CA, Santa Clara | — |
-| Marmon Holdings | [Data Science and Business Analytics Intern](https://zapply.jobs/l/d/workday-marmon-marmon-internships-JR0000047415?s=gh-internships-2027) | Manchester, NH | — |
-| Marmon Holdings | [Data Scientist Intern](https://zapply.jobs/l/d/workday-marmon-marmon-internships-JR0000047387?s=gh-internships-2027) | Hartselle, AL | — |
 | Parsons | [Data Science Intern (Summer 2027)](https://zapply.jobs/l/d/workday-parsons-search-R189304?s=gh-internships-2027) | AL, Huntsville, R189304 | — |
 | Tactile Medical | [Data Analytics & Enablement Intern](https://zapply.jobs/l/d/greenhouse-tactilemedical-4531456009?s=gh-internships-2027) | Minneapolis, Minnesota | — |
 | Stanley Black & Decker | [Intern, Data Analyst & BI, Summer 2027](https://zapply.jobs/l/d/workday-sbdinc-stanley-black-decker-career-site-REQ-1000052481?s=gh-internships-2027) | Towson, MD, United States | — |
 | Xometry | [Marketing Analytics Intern](https://zapply.jobs/l/d/greenhouse-xometry-5317432007?s=gh-internships-2027) | North Bethesda, MD | — |
 | USAFacts | [Graduate Research & Data Analyst Intern](https://zapply.jobs/l/d/greenhouse-usafacts-4532708009?s=gh-internships-2027) | Bellevue, WA | — |
+| Marmon Holdings | [Data Science and Business Analytics Intern](https://zapply.jobs/l/d/workday-marmon-marmon-internships-JR0000047415?s=gh-internships-2027) | Manchester, NH | — |
+| Marmon Holdings | [Data Scientist Intern](https://zapply.jobs/l/d/workday-marmon-marmon-internships-JR0000047387?s=gh-internships-2027) | Hartselle, AL | — |
+| Lilly USA | [AI PhD Visual Analytics PhD Intern](https://zapply.jobs/l/d/workday-lilly-cmp-R-115758?s=gh-internships-2027) | US, Indianapolis IN | — |
 | Baxter International | [Associate Data Scientist Co-op](https://zapply.jobs/l/d/workday-baxter-baxter-JR-207560?s=gh-internships-2027) | Skaneateles, NY | — |
 | JLL | [Data Analytics Summer 2027 Internship - Atlanta, GA](https://zapply.jobs/l/d/workday-jll-jllcareers-REQ549413?s=gh-internships-2027) | Atlanta, GA | — |
-| Graco | [Environment, Health and Safety (EHS) Data Analytics Intern](https://zapply.jobs/l/d/workday-graco-graco-careers-R0023530?s=gh-internships-2027) | Dayton, Minnesota, USA | — |
-| Arkansas Blue Cross | [Data Engineer Intern](https://zapply.jobs/l/d/workday-arkbluecross-abcbs-external-careers-R0013896?s=gh-internships-2027) | Little Rock, AR | — |
+| Motorola Solutions | [Data Scientist Intern (Summer 2027 Internship Program)](https://zapply.jobs/l/d/workday-motorolasolutions-careers-R71024?s=gh-internships-2027) | Schaumburg, IL | — |
+| Oshkosh Corporation | [Supply Chain Data Analytics Intern (Year Round)](https://zapply.jobs/l/d/workday-oshkoshcorporation-oshkosh-R49907?s=gh-internships-2027) | Greenville, Wisconsin, United... | — |
+| KLA | [Internship: Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and...](https://zapply.jobs/l/d/workday-kla-search-2642804?s=gh-internships-2027) | Ann Arbor, MI | — |
+| Honeywell | [Data Science Engineer (PhD Coop)](https://zapply.jobs/l/d/oracle-honeywell-159328?s=gh-internships-2027) | Atlanta, GA, United States | — |
 | Parsons | [Transportation Engineering Intern](https://zapply.jobs/l/d/workday-parsons-search-R189678?s=gh-internships-2027) | CA, San Diego, R189678 | — |
 | Schweitzer Engineering Laboratories | [Process Engineering Intern](https://zapply.jobs/l/d/workday-selinc-sel-2026-26145?s=gh-internships-2027) | Idaho - Moscow | — |
 | Franklin Electric | [Fall 2027 Mechanical Engineering Co-op](https://zapply.jobs/l/d/pinpoint-franklin-electric-579556?s=gh-internships-2027) | Fort Wayne, Indiana | — |
@@ -4670,79 +4674,95 @@ one list.
 | Lunar Outpost | [Business Development Engineering Intern - Summer 2027](https://zapply.jobs/l/d/bamboohr-lunaroutpost-397?s=gh-internships-2027) | Golden, Colorado | — |
 | Canyon AeroConnect | [Electrical Engineering Intern](https://zapply.jobs/l/d/bamboohr-canyonaeroconnect-165?s=gh-internships-2027) | Prescott, Arizona | — |
 | Canyon AeroConnect | [Mechanical Engineering Intern](https://zapply.jobs/l/d/bamboohr-canyonaeroconnect-179?s=gh-internships-2027) | Prescott, Arizona | — |
+| Schweitzer Engineering Laboratories | [Electrical Engineering Intern](https://zapply.jobs/l/d/workday-selinc-sel-2026-25911?s=gh-internships-2027) | Minnesota Cloquet | — |
 | Specter Aerospace | [Vehicle Design Co-Op - Spring 2027](https://zapply.jobs/l/d/bamboohr-specteraerospace-116?s=gh-internships-2027) | Boston, Massachusetts | — |
 | Specter Aerospace | [Propulsion Design Engineering Co-op - Spring 2027](https://zapply.jobs/l/d/bamboohr-specteraerospace-118?s=gh-internships-2027) | Peabody, Massachusetts | — |
 | ByteDance | [Research Intern (GPU Resource Efficiency) - 2027 Start (PhD)](https://zapply.jobs/l/d/bytedance-7717151149572540725?s=gh-internships-2027) | Seattle, Washington | — |
 | ByteDance | [Research Intern (GPU Resource Efficiency) - 2027 Start (PhD)](https://zapply.jobs/l/d/bytedance-7717149832154614069?s=gh-internships-2027) | San Jose, California | — |
+| Bose | [Audio Machine Learning Research Intern   Summer 2027](https://zapply.jobs/l/d/workday-boseallaboutme-bose-careers-R29446?s=gh-internships-2027) | US, MA - Framingham | — |
+| Plexus | [Intern - Design Assurance (Summer 2027)](https://zapply.jobs/l/d/workday-plexus-plexus-careers-R044366?s=gh-internships-2027) | Raleigh, NC | — |
+| Plexus | [Intern - User Centered Design (Summer 2027)](https://zapply.jobs/l/d/workday-plexus-plexus-careers-R041132?s=gh-internships-2027) | Neenah, WI | — |
+| Trane Technologies | [Mechanical Design Intern](https://zapply.jobs/l/d/workday-tranetechnologies-trane-technologies-car-JR-14126?s=gh-internships-2027) | La Crosse, Wisconsin | — |
+| Bristol Myers Squibb | [Undergraduate Intern, Computational Chemistry: Predictive Molecular Design](https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1609307?s=gh-internships-2027) | San Diego - CA - US | — |
+| Bristol Myers Squibb | [Radiopharmaceutical Engineering and Design - Fall Co-op](https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1609417?s=gh-internships-2027) | Indianapolis - RayzeBio - IN | — |
+| AstraZeneca | [Summer 2027 Research Assistant – AI Drug Discovery in Preclinical Hematology](https://zapply.jobs/l/d/workday-astrazeneca-careers-R-266232?s=gh-internships-2027) | Cambridge Kendall SQ - MA | — |
+| AstraZeneca | [Summer 2027 Research Assistant – Novel Hematological Cancer Drug Research](https://zapply.jobs/l/d/workday-astrazeneca-careers-R-266229?s=gh-internships-2027) | Cambridge Kendall SQ - MA | — |
 | NVIDIA | [Research Intern, MONAI-Physio — Summer 2027](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2030436?s=gh-internships-2027) | US, NC, Durham | — |
-| Draper | [Systems Concepts and Design Intern (Summer 2027)](https://zapply.jobs/l/d/workday-draper-draper-careers-JR003219?s=gh-internships-2027) | Cambridge, MA | — |
 | NVIDIA | [Product Marketing Manager for Local AI MBA Intern, Summer 2027](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2029396?s=gh-internships-2027) | US, CA, Santa Clara | — |
-| ASML | [Internship- Design Engineer](https://zapply.jobs/l/d/workday-asml-asmlext1-J-00359216?s=gh-internships-2027) | San Jose, CA, USA | — |
-| RaceTrac | [Architecture & Design Intern](https://zapply.jobs/l/d/workday-racetrac-ssc-R10021032?s=gh-internships-2027) | 200 Galleria Parkway SE Suite... | — |
-| Rocket Companies | [Workplace Strategy Interior Design Intern - Summer 2027](https://zapply.jobs/l/d/workday-quickenloans-rocket-careers-R-084789?s=gh-internships-2027) | Detroit, MI | — |
 | Amentum | [Intern - Digital & Logic Design Engineer Spring Intern](https://zapply.jobs/l/d/workday-pae-amentum-careers-R0177459?s=gh-internships-2027) | AL-Huntsville | — |
 | Zoox | [UX Researcher Intern, Rider Experience \[Summer 2027\]](https://zapply.jobs/l/d/lever-zoox-0bb7b3e0-d003-4c08-a00e-c21f6a697c6d?s=gh-internships-2027) | Foster City, CA | — |
 | T-Mobile | [Summer 2027 Product Owner Internship](https://zapply.jobs/l/d/workday-tmobile-external-REQ383605?s=gh-internships-2027) | Bellevue Washington | — |
 | Samsung Research America Internship | [2027 Summer Intern, Computational Designer, 3D Specialist](https://zapply.jobs/l/d/greenhouse-samsungresearchamericainternship-8963051002?s=gh-internships-2027) | 201 Spear Street, San... | — |
 | Samsung Research America Internship | [2027 Summer Intern, Computational Designer](https://zapply.jobs/l/d/greenhouse-samsungresearchamericainternship-8975329002?s=gh-internships-2027) | 201 Spear Street, San... | — |
+| RaceTrac | [Architecture & Design Intern](https://zapply.jobs/l/d/workday-racetrac-ssc-R10021032?s=gh-internships-2027) | 200 Galleria Parkway SE Suite... | — |
+| Draper | [Systems Concepts and Design Intern (Summer 2027)](https://zapply.jobs/l/d/workday-draper-draper-careers-JR003219?s=gh-internships-2027) | Cambridge, MA | — |
 | Tactile Medical | [Product Marketing Intern](https://zapply.jobs/l/d/greenhouse-tactilemedical-4539604009?s=gh-internships-2027) | Minneapolis, Minnesota | — |
+| ASML | [Internship- Design Engineer](https://zapply.jobs/l/d/workday-asml-asmlext1-J-00359216?s=gh-internships-2027) | San Jose, CA, USA | — |
+| Booz Allen Hamilton | [University - Summer 2027 Quantum Computing Research Intern](https://zapply.jobs/l/d/workday-bah-bah-jobs-R0254832?s=gh-internships-2027) | Washington, DC | — |
 | Leidos | [Network Site Design Intern](https://zapply.jobs/l/d/workday-leidos-external-R-00195057?s=gh-internships-2027) | 6314 Remote/Teleworker US | — |
-| Copart | [Technology Product Analyst Intern](https://zapply.jobs/l/d/workday-copart-copart-JR113116?s=gh-internships-2027) | Dallas, TX - Headquarters | — |
-| Marvell | [RTL Design Intern, BS - Summer 2027](https://zapply.jobs/l/d/workday-marvell-marvellcareers-2604006?s=gh-internships-2027) | Santa Clara, CA | — |
-| Draper | [Systems Concepts & Design Intern (Summer 2027)](https://zapply.jobs/l/d/workday-draper-draper-careers-JR003210?s=gh-internships-2027) | Cambridge, MA | — |
-| ASML | [Internship - Thermal design](https://zapply.jobs/l/d/workday-asml-asmlext1-J-00360184?s=gh-internships-2027) | San Jose, CA, USA | — |
-| Snap | [Research Intern 2027](https://zapply.jobs/l/d/workday-snapchat-snap-H127RI?s=gh-internships-2027) | Bellevue, Washington | — |
 | Amazon | [Applied Scientist Intern, Prime Air Flight Sciences — Vehicle Design, Modeling, & Test,  Vehicle...](https://zapply.jobs/l/d/amazon-f3c67447-d6b9-456e-adf6-e08b7fd66e22?s=gh-internships-2027) | Seattle, WA | — |
 | NBCUniversal | [Universal Studios Hollywood, Universal Creative, Placemaking Design Internship – Summer 2027](https://zapply.jobs/l/d/sr-NBCUniversal3-744000165859829?s=gh-internships-2027) | Universal City, CALIFORNIA | — |
 | XPENG Motors | [Research Scientist Intern — Foundation Models, World Models, and Closed-Loop RL](https://zapply.jobs/l/d/greenhouse-xpengmotors-8975276002?s=gh-internships-2027) | Santa Clara, CA | — |
 | Crusoe | [Digital Design Intern](https://zapply.jobs/l/d/ashby-crusoe-904d72f0-abf2-4c83-9819-8deb52f9c8a8?s=gh-internships-2027) | San Francisco, CA - US | — |
-| Booz Allen Hamilton | [University - Summer 2027 Quantum Computing Research Intern](https://zapply.jobs/l/d/workday-bah-bah-jobs-R0254832?s=gh-internships-2027) | Washington, DC | — |
-| Analog Devices | [PCB Design Co-Op (Jan-June)](https://zapply.jobs/l/d/workday-analogdevices-external-R269870?s=gh-internships-2027) | US, MA, Chelmsford, Elizabeth | — |
 | Duolingo | [Motion Designer Thrive Intern](https://zapply.jobs/l/d/greenhouse-duolingo-8974212002?s=gh-internships-2027) | Detroit, MI | — |
 | AbbVie | [2027 Drug Product Design and Development Intern (PhD)](https://zapply.jobs/l/d/sr-AbbVie-3743990017282886?s=gh-internships-2027) | North Chicago, IL | — |
+| Copart | [Technology Product Analyst Intern](https://zapply.jobs/l/d/workday-copart-copart-JR113116?s=gh-internships-2027) | Dallas, TX - Headquarters | — |
+| Snap | [Research Intern 2027](https://zapply.jobs/l/d/workday-snapchat-snap-H127RI?s=gh-internships-2027) | Bellevue, Washington | — |
+| Analog Devices | [PCB Design Co-Op (Jan-June)](https://zapply.jobs/l/d/workday-analogdevices-external-R269870?s=gh-internships-2027) | US, MA, Chelmsford, Elizabeth | — |
+| ASML | [Internship - Thermal design](https://zapply.jobs/l/d/workday-asml-asmlext1-J-00360184?s=gh-internships-2027) | San Jose, CA, USA | — |
 | Nokia | [Bell Labs Platform & ASIC Research Intern](https://zapply.jobs/l/d/oracle-nokia-41797?s=gh-internships-2027) | United States | — |
 | Moog | [Intern, Design Engineering](https://zapply.jobs/l/d/workday-moog-moog-external-career-site-R-26-19981?s=gh-internships-2027) | Torrance, CA | — |
-| Marmon Holdings | [Market Research Intern](https://zapply.jobs/l/d/workday-marmon-marmon-internships-JR0000047396?s=gh-internships-2027) | Hartselle, AL | — |
 | Peak Energy | [Mechanical Design Intern (Summer 2027)](https://zapply.jobs/l/d/greenhouse-peakenergy-5317339007?s=gh-internships-2027) | Burlingame, California | — |
-| Marvell | [Hardware & Design Verification Intern, BS - Summer 2027](https://zapply.jobs/l/d/workday-marvell-marvellcareers-2603865?s=gh-internships-2027) | Santa Clara, CA | — |
-| Intel | [SOC Design Verification Intern (2026 intern)](https://zapply.jobs/l/d/workday-intel-external-JR0287640?s=gh-internships-2027) | US, California, Santa Clara | — |
-| Rocket Companies | [Philanthropy and Research Intern - Summer 2027](https://zapply.jobs/l/d/workday-quickenloans-rocket-careers-R-084602?s=gh-internships-2027) | Detroit, MI | — |
-| HP Inc | [Product Marketing / Portfolio Strategy Intern : Insight & Strategy (Agentic AI Focus)](https://zapply.jobs/l/d/workday-hp-externalcareersite-UNI4756?s=gh-internships-2027) | Spring, Texas, United States of... | — |
+| Marmon Holdings | [Market Research Intern](https://zapply.jobs/l/d/workday-marmon-marmon-internships-JR0000047396?s=gh-internships-2027) | Hartselle, AL | — |
 | Jabil | [Mold Design Co-op / Internship](https://zapply.jobs/l/d/workday-jabil-jabil-careers-J2473289?s=gh-internships-2027) | Clinton, MA | — |
 | ByteDance | [Research Intern (AI Compute Inference Infra) - 2027 Start (PhD)](https://zapply.jobs/l/d/bytedance-7714950684203092277?s=gh-internships-2027) | Seattle, Washington | — |
 | Analog Devices | [Design Evaluation Engineer Intern - Summer 2027](https://zapply.jobs/l/d/workday-analogdevices-external-R268555?s=gh-internships-2027) | US, MA, Wilmington | — |
-| Nike | [NIKE, Inc. Footwear Design Internship](https://zapply.jobs/l/d/workday-nike-nke-R-97436?s=gh-internships-2027) | Beaverton, Oregon | — |
-| Nike | [NIKE, Inc. Apparel Design Internship](https://zapply.jobs/l/d/workday-nike-nke-R-97433?s=gh-internships-2027) | Beaverton, Oregon | — |
-| Nike | [NIKE, Inc. Product Graphics Design Internship](https://zapply.jobs/l/d/workday-nike-nke-R-97437?s=gh-internships-2027) | Beaverton, Oregon | — |
-| Sony | [Research Intern on Generative and Protective AI for Content Creation](https://zapply.jobs/l/d/workday-sonyglobal-sonyglobalcareers-JR-119975?s=gh-internships-2027) | California | — |
+| HP Inc | [Product Marketing / Portfolio Strategy Intern : Insight & Strategy (Agentic AI Focus)](https://zapply.jobs/l/d/workday-hp-externalcareersite-UNI4756?s=gh-internships-2027) | Spring, Texas, United States of... | — |
+| Intel | [SOC Design Verification Intern (2026 intern)](https://zapply.jobs/l/d/workday-intel-external-JR0287640?s=gh-internships-2027) | US, California, Santa Clara | — |
+| Applied Materials | [2027 Instructional Systems Designer Intern/Co-Op-Bachelor's (Austin, TX)](https://zapply.jobs/l/d/workday-amat-external-R2633963?s=gh-internships-2027) | Austin,TX | — |
 | Stantec | [Applied Research Intern - Water (Spring/Summer 2027)](https://zapply.jobs/l/d/oracle-hdhl-1009139?s=gh-internships-2027) | Denver, CO, United States | — |
 | Eulerity | [Product Marketing Intern - AI & Automation](https://zapply.jobs/l/d/greenhouse-eulerity-4733509006?s=gh-internships-2027) | New York, NY | — |
 | GlobalFoundries | [Circuit Design Intern, Master's or PhD (Summer 2027)](https://zapply.jobs/l/d/workday-globalfoundries-external-JR-2604363?s=gh-internships-2027) | USA - Texas - Austin | — |
 | Lockheed Martin | [AI Research Engineer Intern](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477477483?s=gh-internships-2027) | Virtual Three, MI | — |
-| Applied Materials | [2027 Instructional Systems Designer Intern/Co-Op-Bachelor's (Austin, TX)](https://zapply.jobs/l/d/workday-amat-external-R2633963?s=gh-internships-2027) | Austin,TX | — |
+| Sony | [Research Intern on Generative and Protective AI for Content Creation](https://zapply.jobs/l/d/workday-sonyglobal-sonyglobalcareers-JR-119975?s=gh-internships-2027) | California | — |
+| SageSure | [UX Research Intern](https://zapply.jobs/l/d/greenhouse-sagesure-4728685006?s=gh-internships-2027) | Jersey City, New Jersey, United... | — |
+| Nike | [NIKE, Inc. Footwear Design Internship](https://zapply.jobs/l/d/workday-nike-nke-R-97436?s=gh-internships-2027) | Beaverton, Oregon | — |
+| Nike | [NIKE, Inc. Apparel Design Internship](https://zapply.jobs/l/d/workday-nike-nke-R-97433?s=gh-internships-2027) | Beaverton, Oregon | — |
+| Nike | [NIKE, Inc. Product Graphics Design Internship](https://zapply.jobs/l/d/workday-nike-nke-R-97437?s=gh-internships-2027) | Beaverton, Oregon | — |
+| KLA | [Research Scientist Intern](https://zapply.jobs/l/d/workday-kla-search-2643516?s=gh-internships-2027) | Milpitas, CA | — |
+| Calico Labs | [Intern, Machine Learning for Molecule Design (MS or PhD)](https://zapply.jobs/l/d/greenhouse-calicolabs-8967962002?s=gh-internships-2027) | South San Francisco, CA | — |
+| Snorkel AI | [Research Internship — RL](https://zapply.jobs/l/d/greenhouse-snorkelai-6277005004?s=gh-internships-2027) | San Francisco, CA (Hybrid) | — |
 | RNGD | [Marketing Internship (Paid) - Summer 2027](https://zapply.jobs/l/d/bamboohr-rngd-582?s=gh-internships-2027) | Metairie, Louisiana | — |
 | Franklin Electric | [Summer 2027 - IT Operations Intern](https://zapply.jobs/l/d/pinpoint-franklin-electric-604400?s=gh-internships-2027) | Fort Wayne, Indiana | — |
 | Franklin Electric | [Indirect Sourcing & Procurement Intern](https://zapply.jobs/l/d/pinpoint-franklin-electric-617287?s=gh-internships-2027) | Fort Wayne, Indiana | — |
 | Franklin Electric | [Marketing Intern](https://zapply.jobs/l/d/pinpoint-franklin-electric-631079?s=gh-internships-2027) | Madison, Wisconsin | — |
 | Lunar Outpost | [Marketing Intern - Summer 2027](https://zapply.jobs/l/d/bamboohr-lunaroutpost-421?s=gh-internships-2027) | Golden, Colorado | — |
 | Canyon AeroConnect | [Marketing Internship](https://zapply.jobs/l/d/bamboohr-canyonaeroconnect-173?s=gh-internships-2027) | Prescott, Arizona | — |
-| LexisNexis Risk Solutions | [Vehicle Intelligence Marketing Intern](https://zapply.jobs/l/d/workday-relx-risksolutions-R119009?s=gh-internships-2027) | Alpharetta GA Alderman | — |
-| AstraZeneca | [Lung Cancer Marketing Intern](https://zapply.jobs/l/d/workday-astrazeneca-careers-R-266076?s=gh-internships-2027) | Gaithersburg - MD | — |
+| Ardian | [Corporate Finance Intern - January 2027   NYC](https://zapply.jobs/l/d/workday-ardian-ardiancareers-JR1002367?s=gh-internships-2027) | New York | — |
+| AbbVie | [2027 Technical Operations Intern - Drug Product Pilot Plant](https://zapply.jobs/l/d/sr-AbbVie-3743990017340236?s=gh-internships-2027) | North Chicago, IL | — |
+| Lockheed Martin | [Global Supply Chain - Intern](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478364281?s=gh-internships-2027) | Fort Worth, TX | — |
+| HP Inc | [Strategy Intern](https://zapply.jobs/l/d/workday-hp-externalcareersite-UNI4673?s=gh-internships-2027) | Spring, Texas, United States of... | — |
+| HNTB | [Returning Corporate Communications Intern - Winter 2026/2027 (For Current/Former HNTB Interns Only)](https://zapply.jobs/l/d/workday-hntb-hntb-careers-R-32711?s=gh-internships-2027) | Kansas City, MO | — |
+| AstraZeneca | [Summer 2027 Workplace Services Operations Intern](https://zapply.jobs/l/d/workday-astrazeneca-careers-R-266235?s=gh-internships-2027) | Cambridge Kendall SQ - MA | — |
 | Lucid Motors | [Intern, Supply Chain - Summer 2027](https://zapply.jobs/l/d/greenhouse-lucidmotors-5320727007?s=gh-internships-2027) | Southfield, MI | — |
 | BAE Systems | [Supply Chain Intern III, Summer 2027 (Onsite)](https://zapply.jobs/l/d/phenom-bae-systems-130711BR?s=gh-internships-2027) | Fort Wayne, Indiana | — |
 | T-Mobile | [Summer 2027 Broadband Commercial Strategy Internship](https://zapply.jobs/l/d/workday-tmobile-external-REQ385155?s=gh-internships-2027) | Bellevue, Washington | — |
 | Bosch Group | [Logistics and Supply Chain intern](https://zapply.jobs/l/d/sr-BoschGroup-744000166046894?s=gh-internships-2027) | Fort Lauderdale, FL | — |
 | DV Trading | [Accounting Intern - Summer 2027](https://zapply.jobs/l/d/greenhouse-dvtrading-4761840005?s=gh-internships-2027) | Chicago | — |
 | Bosch Group | [Technical Marketing Intern - NPD - Summer 2027 - Diablo Tools](https://zapply.jobs/l/d/sr-BoschGroup-744000166045809?s=gh-internships-2027) | Atlanta, GA | — |
+| AstraZeneca | [Lung Cancer Marketing Intern](https://zapply.jobs/l/d/workday-astrazeneca-careers-R-266076?s=gh-internships-2027) | Gaithersburg - MD | — |
+| LexisNexis Risk Solutions | [Vehicle Intelligence Marketing Intern](https://zapply.jobs/l/d/workday-relx-risksolutions-R119009?s=gh-internships-2027) | Alpharetta GA Alderman | — |
 | Leidos | [Finance and Business Operations Intern](https://zapply.jobs/l/d/workday-leidos-external-R-00198612?s=gh-internships-2027) | Huntsville, AL | — |
 | MongoDB | [2027 - Finance Intern, San Francisco](https://zapply.jobs/l/d/greenhouse-mongodb-8462946?s=gh-internships-2027) | San Francisco | — |
 | Minitab | [Marketing Intern- EMEA](https://zapply.jobs/l/d/greenhouse-minitab-8228415003?s=gh-internships-2027) | Chicago, Illinois, United States | — |
-| Proofpoint | [Accounting Intern](https://zapply.jobs/l/d/workday-proofpoint-proofpointcareers-R15108?s=gh-internships-2027) | Sunnyvale, CA | — |
-| Proofpoint | [Services Sales Operations Intern](https://zapply.jobs/l/d/workday-proofpoint-proofpointcareers-R15090?s=gh-internships-2027) | Sunnyvale, CA | — |
-| Marvell | [Brand Strategy Intern, MBA - Summer 2027](https://zapply.jobs/l/d/workday-marvell-marvellcareers-2603989?s=gh-internships-2027) | Santa Clara, CA | — |
-| DriveTime | [Human Resources Systems Intern (Summer 2027)](https://zapply.jobs/l/d/workday-drivetime-drivetime-R16795?s=gh-internships-2027) | 1720 W Rio Salado Pkwy Tempe,... | — |
-| Clarios | [Logistics Procurement Intern (Summer 2027)](https://zapply.jobs/l/d/workday-clarios-clarioscareers-WD51538?s=gh-internships-2027) | WI | — |
-| Clarios | [Operations Intern - St Joseph, MO DAP (Summer 2027)](https://zapply.jobs/l/d/workday-clarios-clarioscareers-WD51527?s=gh-internships-2027) | MO | — |
-| Marmon Holdings | [Human Resources Intern](https://zapply.jobs/l/d/workday-marmon-marmon-internships-JR0000047443?s=gh-internships-2027) | Chicago, IL | — |
-| Marmon Holdings | [HR Intern (Learning & Development)](https://zapply.jobs/l/d/workday-marmon-marmon-internships-JR0000047376?s=gh-internships-2027) | Hartselle, AL | — |
+| Caterpillar | [Supply Chain Co-Op (Spring 2027)](https://zapply.jobs/l/d/workday-cat-caterpillarcareers-R0000408596?s=gh-internships-2027) | Clayton North Carolina | — |
+| BAE Systems | [Supply Chain Intern III (Summer 2027) - Wayne, NJ](https://zapply.jobs/l/d/phenom-bae-systems-131955BR?s=gh-internships-2027) | Wayne, New Jersey | — |
+| Capital One | [Investment Banking Summer Internship Analyst - Capital Markets, Financing - Summer 2028](https://zapply.jobs/l/d/workday-capitalone-capital-one-R1006805?s=gh-internships-2027) | New York, NY | — |
+| Crusoe | [Content and Social Media Marketing Intern](https://zapply.jobs/l/d/ashby-crusoe-c73e5d49-fcc0-4a27-97aa-020183b9002c?s=gh-internships-2027) | San Francisco, CA - US | — |
+| Crusoe | [Communications Intern](https://zapply.jobs/l/d/ashby-crusoe-a236e2b1-3dc9-4e0a-a616-64cf2cc5af7d?s=gh-internships-2027) | San Francisco, CA - US | — |
+| Capital One | [Investment Banking Summer Internship Analyst - TripleTree - Summer 2028](https://zapply.jobs/l/d/workday-capitalone-capital-one-R1006810?s=gh-internships-2027) | Bloomington, MN | — |
+| Austin Sensing Company | [Supply Chain Intern](https://zapply.jobs/l/d/ashby-austinsensing-9cd4f698-790a-4c90-886d-3c1696400f6b?s=gh-internships-2027) | Austin, TX | — |
+| Austin Sensing Company | [Finance Intern](https://zapply.jobs/l/d/ashby-austinsensing-a027cff6-a1ac-4938-9453-8e0c23e44d61?s=gh-internships-2027) | Austin, TX | — |
+| Austin Sensing Company | [Social Media Marketing Intern](https://zapply.jobs/l/d/ashby-austinsensing-99374ddc-17b7-40be-9f8e-0826b879bab7?s=gh-internships-2027) | Austin, TX | — |
+| Varda Space | [Supply Chain Internship - Summer 2027](https://zapply.jobs/l/d/greenhouse-vardaspace-8222826003?s=gh-internships-2027) | El Segundo, California, United... | — |
 <!-- JOBS_TABLE_END -->
